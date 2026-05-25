@@ -45,7 +45,7 @@ Features showcased:
 ## Global Architecture
 
 <p align="center">
-  <img src="architecture/system-architecture.png" width="100%" alt="System Architecture"/>
+  <img src="screenshots/system-architecture.png" width="100%" alt="System Architecture"/>
 </p>
 
 The architecture is composed of:
@@ -78,7 +78,7 @@ The backend pipeline follows these stages:
 ## Classification Architecture
 
 <p align="center">
-  <img src="architecture/classification-model.png" width="80%" alt="Classification Architecture"/>
+  <img src="screenshots/classification-model.png" width="80%" alt="Classification Architecture"/>
 </p>
 
 ### Goal
@@ -106,7 +106,7 @@ Predict the tumor category from MRI scans.
 ## Segmentation Architecture
 
 <p align="center">
-  <img src="architecture/segmentation-model.png" width="80%" alt="Segmentation Architecture"/>
+  <img src="screenshots/segmentation-model.png" width="80%" alt="Segmentation Architecture"/>
 </p>
 
 ### Goal
@@ -132,7 +132,7 @@ Precisely localize tumor regions inside MRI images.
 ## RAG Architecture
 
 <p align="center">
-  <img src="architecture/rag-system.png" width="85%" alt="RAG Architecture"/>
+  <img src="screenshots/rag-system.png" width="85%" alt="RAG Architecture"/>
 </p>
 
 ### Goal
