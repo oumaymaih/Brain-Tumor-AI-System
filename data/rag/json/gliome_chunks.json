@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "c5530b61-6af9-4db4-a2ae-db1b7d995442",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis and screening, integrated histo­molecular diagnostics, therapy and follow-​up mon- itoring of adult patients with diffuse gliomas. Aspects such as differential"
+  },
+  {
+    "id": "f4b117ef-8383-44c3-afa8-27695b170022",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis, adverse effects of treat- ment, and supportive and palliative care are beyond the scope of this guideline document."
+  },
+  {
+    "id": "8bc21bf6-2bc2-47b8-b476-553307df75c1",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis and care of adults with glioma and reflects the multinational character of EANO. References were retrieved from the PubMed database using the search terms ‘glioma’, ‘ana- plastic’, ‘astrocytoma’, ‘oligodendroglioma’, ‘glioblastoma’, ‘trial’, ‘"
+  },
+  {
+    "id": "0f269463-9025-4c8e-9f56-a2e455e1cea7",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical’, ‘surgery’, ‘radiotherapy’ and ‘chemother- apy’ between January 2011 and July 2020. Publications were also identified through searches of the authors’ own libraries. Only publications in English were reviewed. Data available only in"
+  },
+  {
+    "id": "515a64df-5f13-4eaf-8c47-892243f97b65",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials, the European Association of Neuro-​Oncology (EANO) recognized the need to provide updated guidelines for the"
+  },
+  {
+    "id": "3179f3d3-cdb5-4d70-bd6d-c8d522c6c15e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment and follow-​up of adult patients with diffuse gliomas. The diagnostic component is based on the 2016 update of the WHO Classification of Tumors of the Central Nervous System and the subsequent"
+  },
+  {
+    "id": "0af0bde0-24e2-4056-86c4-be466f36a50b",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations of the Consortium to Inform Molecular and Practical Approaches to CNS Tumour Taxonomy — Not Officially WHO (cIMPACT-​NOW). With regard to therapy, we formulated"
+  },
+  {
+    "id": "65eb3f2a-0458-409b-bb88-dae0cec728c3",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials and also provide guidance for neuropathological and neuroradiological assessment. In these guidelines, we define the role of the major"
+  },
+  {
+    "id": "e33845f9-1562-4aed-90cb-f609a7eeb877",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment modalities of surgery, radiotherapy and systemic pharmacotherapy, covering current advances and cognizant that unnecessary interventions and expenses should be avoided. This document is intended to be a source of reference for professionals involved in the"
+  },
+  {
+    "id": "7694c30c-453c-4eb3-b147-f8bac67be4e8",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations were achieved through repeated circulation of manuscript drafts and telephone conferences involving members of the task force to discuss the most controversial areas. The key"
+  },
+  {
+    "id": "8e2a0b94-24cb-4bdb-ae7a-a68045b0f771",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis and man- agement of diffuse gliomas of adulthood, with their class of evidence (C) and level of recommendation (L)6 are reported at the end of each corresponding paragraph."
+  },
+  {
+    "id": "45a69d4e-0c05-4756-af45-d4c745da9b36",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical examination The evolution of neurological symptoms and signs enables the estimation of the growth dynamics of glio- mas: tumours that cause symptoms only weeks before"
+  },
+  {
+    "id": "045f7d70-cbc7-4299-8b47-993ffb9488d2",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis are usually fast growing whereas those that cause symptoms for years before being diagnosed are usually slow growing. In most individuals, the symp- toms and signs reported the year before"
+  },
+  {
+    "id": "46664ca9-ce4c-4af3-b0e6-829892ff65cb",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations on when and how to involve family members and caregiv- ers and how to assess the medical decision-​making capacity in patients with brain tumours remain to be developed12. Characteristic modes of"
+  },
+  {
+    "id": "b48e7e6c-3d73-441b-9e2c-00cbb830ba47",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] Recommendations. • Karnofsky performance score (KPS), neurologi- cal function, age, and individual risks and benefits should be considered for"
+  },
+  {
+    "id": "181c5295-29c1-48e1-9d67-0d3532951a79",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] clinical decision-​making. C: IV; L: A. • Screening and prevention have no major role for patients with gliomas. C: IV; L: C. • Patients with relevant germline variants or suspected hereditary cancer syndromes should receive genetic counselling and might subsequently be referred for molecular genetic testing. C: IV; L: C. Author addresses 1Department of Neurology,"
+  },
+  {
+    "id": "162f7544-2d06-4d53-aa7b-a18044821949",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Neuroscience Center, University Hospital and University of Zurich, Zurich, Switzerland. 2Brain Tumor Center at Erasmus MC Cancer Institute, University Medical Center Rotterdam, Rotterdam, Netherlands. 3Division of Oncology, Department of Medicine I, of Vienna, Vienna, Austria. 4Department of Neurosurgery,"
+  },
+  {
+    "id": "d5dc1d64-7772-45da-a5b3-4fea72496a3d",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Neuroscience Center, University Hospital and University of Zurich, Zurich, Switzerland. 5University of Lille, U1192, Lille, France. 6Centre Hospitalier Universitaire (CHU) Lille, Neuro-​Oncology, General and Stereotaxic Neurosurgery Service, Lille, France. 7Oscar Lambret Center, Neurology, Lille, France. 8Department of Neurosurgery, University Hospital Munich LMU, Munich, Germany"
+  },
+  {
+    "id": "35ff1155-98a3-40a6-ab0f-f3553a6a7fc4",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . 8Department of Neurosurgery, University Hospital Munich LMU, Munich, Germany. 9Radiation Oncology Unit, Department of Medicine, Surgery and Neurosciences, University of Siena, Siena, Italy. 10Department of Neuroradiology, University Hospital Heidelberg, Heidelberg, Germany. 11Catalan Institute of Oncology (ICO), Hospital Germans Trias i Pujol, Badalona, Spain"
+  },
+  {
+    "id": "62c0604f-19a3-4929-9dc8-f3963432a1ba",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . 11Catalan Institute of Oncology (ICO), Hospital Germans Trias i Pujol, Badalona, Spain. 12Aix-​Marseille Université, Assistance Publique–Hôpitaux de Marseille (APHM), CHU Timone, Department of Neuro-​Oncology, Marseille, France. 13Department of Neurology, Medical Center, Leiden, Netherlands. 14Department of Neurology, Haaglanden Medical Center, The Hague, Netherlands. 15Department of Neurology, Erasmus MC, Rotterdam, Netherlands. 16Department of"
+  },
+  {
+    "id": "5b4dd86a-8921-4b13-8629-725a595f58ec",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Neurosciences, University Hospital Lausanne, Lausanne, Switzerland. 17Department of Neurosurgery, Hospital, Gothenburg, Sweden. 18Institute of Neuroscience and Physiology, Department of"
+  },
+  {
+    "id": "337b766e-52e1-491b-a74c-e9f0f754e5f7",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Neuroscience, Sahlgrenska Academy, Gothenburg, Sweden. 19Department of Neurology, Medical Faculty Mannheim, Mannheim Center for Translational Neuroscience (MCTN), , Mannheim, Germany. 20German Consortium of Translational Cancer Research (DKTK),"
+  },
+  {
+    "id": "c4b47ef9-eedb-4676-8e24-6325b957ca67",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Cooperation Unit Neuroimmunology and Brain Tumor Immunology, German Cancer Research Center (DKFZ), Heidelberg, Germany. 21Department of Neuro-​Oncology, University Hospital, Turin, Italy. 22Leeds Institute of Medical Research, St James’s University Hospital, Leeds, UK. 23Department of Radiology and Nuclear Medicine, Erasmus MC, University Medical Center Rotterdam, Rotterdam, Netherlands. 24Department for Neuropathology, University Hospital Heidelberg, Heidelberg, Germany. 25DKTK and"
+  },
+  {
+    "id": "0451c993-9fe4-429d-aad0-ab762e63cf81",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Cooperation Unit Neuropathology, DKFZ, Heidelberg, Germany. 26Department of Neurosurgery, University Hospital Hamburg, Hamburg, Germany. 27Department of Neuropathology, Heinrich Düsseldorf, Düsseldorf, Germany. 28DKTK partner site Essen/Düsseldorf, Düsseldorf, Germany. 29Neurology Clinic and National Center for Tumor Diseases, University Hospital Heidelberg, Heidelberg, Germany. 30DKTK and"
+  },
+  {
+    "id": "2507fbf1-00b2-4abc-b794-35aa6ac66cc7",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] Clinical Cooperation Unit Neurooncology, DKFZ, Heidelberg, Germany. evidence-Based guidelines | 171 Preoperative diagnostics Brain MRI, including T2-​weighted, T2-​weighted fluid-​attenuated inversion recovery (FLAIR) sequences and 3D T1-​weighted sequences before and after applica- tion of a gadolinium-​based contrast agent, is the diagnos- tic gold standard to detect a brain tumour17"
+  },
+  {
+    "id": "ad75e940-285f-4fd9-9b86-4b69c354bd85",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Perfusion MRI and amino acid PET can help to define metabolic hotspots for specific tumour tissue sampling, a technique that can be particularly useful if biopsy rather than open resection is considered18. Electroencephalography can be helpful in the monitoring of tumour-​associated epilepsy and in determining the cause of altered consciousness"
+  },
+  {
+    "id": "96a1e48e-a2ac-4595-bb2d-7778d66dc084",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . A large number of studies has shown that cell-​free tumour DNA can be detected in the plasma and cerebro- spinal fluid of patients with glioma; however, the benefits of using liquid biopsies for the screening, early detec- tion or preoperative work-​up of patients with gliomas remain to be proven19."
+  },
+  {
+    "id": "2eba1727-8239-443f-944d-ddad66566094",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis should be avoided unless the risk of adverse outcomes from biopsy sampling is considered too high or if the prognosis is likely to be very unfavourable, for example, in patients with a high burden of comorbidities, large lesions with a typical radiological appearance of glioblas- toma and rapid neurological deterioration. Definitive histological diagnoses aid in the counselling of patients and caregivers, even when no further tumour-​specific therapy is recommended. When microsurgical resection is not safely feasi- ble (for example, owing to the tumour location or the impaired"
+  },
+  {
+    "id": "2f03708b-2e0d-455d-b5b9-433d873620ba",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] clinical condition of the patient), a stereotactic biopsy should be performed. Frame-​based or frame-​less stereotactic biopsy sampling is associated with a low risk of morbidity and a high level of diagnostic accuracy22,23. Serial samples of the tumour mass should be acquired along the trajectory of the biopsy needle in order to avoid sampling bias. Experienced teams can derive ade- quate tissue specimens for molecular profiling using these techniques22"
+  },
+  {
+    "id": "d1883b3a-0564-42c9-8c35-323bd8832e65",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . IDH mutations and 1p/19q code- letion as disease-​defining markers as well as MGMT promoter methylation24 are homogeneously present within tumours and, thus, the risk of sampling error for these markers is low. However, for additional markers of interest for which homogeneity has not been shown, sampling has to include different areas of the tumour; this principle applies for both stereotactic and open procedures"
+  },
+  {
+    "id": "df11b29e-d6d6-4c1c-8b10-5862af3d41f5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Intraoperative use of the fluorescent dye 5-​aminolevulinic acid can be helpful to ensure adequate sampling during stereotactic biopsies25. Some centres prefer open biopsy approaches to ensure that sufficient tissue is obtained for any molecular studies that might be required to guide"
+  },
+  {
+    "id": "b9a33923-7384-4b32-be6a-09b29c6c55fc",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis should be considered only in very exceptional situations. C: IV; L: not applicable. Box 1 | Key new developments in the"
+  },
+  {
+    "id": "1e004053-0480-4cca-8c6b-e703e2b45be0",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials (such as CODEL83 and EORTC 1635 ) are enrolling patients with tumours of both grades. • In the CATNON trial89, the combination of maintenance temozolomide with radiotherapy prolonged survival only in patients with IDH-​mutant gliomas of WHO grade 3 and not in those with tumours diagnosed as IDH-​wild-​type anaplastic gliomas. • The prolongation of maintenance temozolomide from 6 to 12 cycles extends neither progression-​free survival nor overall survival106"
+  },
+  {
+    "id": "37d31d54-57b2-464a-b0a9-2a137c154d39",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . • Bevacizumab does not prolong progression-​free survival nor overall survival in patients with 1p/19q-​intact recurrent WHO grade 2 or 3 glioma14. • Nivolumab is not superior to bevacizumab in patients with recurrent glioblastoma119. • Nivolumab is not superior to temozolomide in patients with newly diagnosed glioblastoma without MGMT promoter methylation100"
+  },
+  {
+    "id": "400996f9-810a-43e2-8280-b14763f82d87",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . evidence-Based guidelines 172 | March 2021 | Integrated histomolecular classification Intraoperative assessment of cytological specimens or frozen sections ensures that sufficient tumour tissue is obtained to establish a"
+  },
+  {
+    "id": "8d15bf27-e916-47f6-b26e-e1b7e19616aa",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis. Tumour tissue is for- malin fixed and embedded in paraffin for histological and immunohistochemical staining as well as for molec­ ular genetic and cytogenetic studies. If possible, some tumour tissue should be cryopreserved for molecular assessments that require high-​quality DNA and RNA samples. The diagnostic process should follow the WHO classification of 2016 and the subsequent recom- mendations from cIMPACT-​NOW2–4"
+  },
+  {
+    "id": "e0ef038d-32a4-4a2b-90c6-19ac57e388f3",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . Accordingly, gli- oma classification integrates histological tumour typing and grading as well as analyses of molecular markers ( duced to refer to gliomas that were not tested for mark- ers relevant to the"
+  },
+  {
+    "id": "1d5f7856-99bb-47a2-8e50-69bdb9b7eb47",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis of specific subtypes or for which testing was inconclusive1. Diffuse astrocytic or oligodendroglial glioma IDH-mutant Histology IDH ATRX 1p/19q H3.3 G34R/V H3 K27M Integrated"
+  },
+  {
+    "id": "efff54cf-979e-4823-8599-e8950e0193e0",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis CDKN2A/B TERT, EGFR and/or +7/-10 Nuclear ATRX retained CDKN2A/B retained CDKN2A/B homozygously deleted TERT-mutant, EGFR-ampliﬁed and/or +7/-10 H3 K27M- mutant (+ loss of H3K27me3) Nuclear ATRX retained Nuclear ATRX > retained Nuclear ATRX lost H3.3 G34R/V- mutant Nuclear ATRX lost IDH-mutant IDH wild type 1p/19q codel Oligodendroglioma, IDH-mutant and 1p/19q-codeleted, WHO grade 2 or 3 Astrocytoma, IDH-mutant, WHO grade 2 or 3 Astrocytoma, IDH-mutant, WHO grade 4 Glioblastoma, IDH wild type, WHO grade 4 Diffuse hemispheric glioma, H3"
+  },
+  {
+    "id": "83b77638-ebd1-466b-be86-a0c15fdd9427",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] .3 G34-mutant, WHO grade 4 Diffuse midline glioma, H3 K27M-mutant, WHO grade 4 Necrosis and/or MVP H3.3 G34 wild type H3.3 G34 wild type Necrosis and/or MVP TERT- mutant 1p/19q intact IDH wild type IDH wild type Midline location MGMT promoter methylation obtained through biopsy sampling in patients with diffuse gliomas are routinely assessed by immunohistochemistry for the presence of R132H-​mutant IDH1 and loss of nuclear ATRX"
+  },
+  {
+    "id": "04ff196e-d285-444b-a051-44976269cbc6",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | diagnosis] . In patients aged >55 years with a histologically typical glioblastoma, without a pre-​existing lower grade glioma, with a non-​midline tumour location and with retained nuclear ATRX expression, immunohistochemical negativity for IDH1 R132H suffices for the classification as IDH-​wild-​type glioblastoma1. In all other instances of diffuse gliomas, a lack of IDH1 R132H immunopositivity should be followed by IDH1 and IDH2 DNA sequencing to detect or exclude the presence of non-​canonical mutations"
+  },
+  {
+    "id": "a1afcbbb-42c8-47d2-bb42-65e1a00aeb2a",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | diagnosis] . IDH-​wild-​type diffuse astrocytic gliomas without microvascular proliferation or necrosis should be tested for EGFR amplification, TERT promoter mutation and a +7/–10 cytogenetic signature as molecular characteristics of IDH-​wild-​type glioblastomas2. In addition, the presence of histone H3.3 G34R/V mutations should be assessed by immunohistochemistry or DNA sequencing to identify H3.3 G34-​mutant diffuse hemispheric gliomas, in particular in young patients with IDH-​wild-​type gliomas (such as those <50 years of age with nuclear ATRX loss in tumour cells)"
+  },
+  {
+    "id": "f2eaa054-72b7-4812-94dc-e53e46ff4f58",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 4,
+    "priority": "high",
+    "text": "[gliome | diagnosis] . Diffuse gliomas of the thalamus, brainstem or spinal cord should be evaluated for histone H3 K27M mutations and loss of nuclear K27-​trimethylated histone H3 (H3K27me3) to identify H3 K27M-​mutant diffuse midline gliomas. The presence and absence of the diagnostically most relevant molecular alterations for each tumour type are highlighted with red and green boxes. MVP, microvascular proliferation. evidence-Based guidelines | 173 On the basis of the 2016 WHO classification and cIMPACT-​NOW"
+  },
+  {
+    "id": "f84003b3-f087-4a01-ab48-9776d64eba29",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations, the following molecular biomarkers are central to categorizing diffuse gliomas in adults: IDH mutation, 1p/19q co-​deletion, his- tone H3 K27M mutation, histone H3"
+  },
+  {
+    "id": "f19f1f87-f5cc-43f8-8e9d-9695acea5bf6",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] .3 G34R/V muta­tion, TERT promoter mutation, EGFR gene amplifi­cation, chromosome 7 gain combined with chromosome 10 loss (the +7/–10 signature), and homozygous deletions on 9p21 involving the CDKN2A and CDKN2B gene loci (CDKN2A/B homozygous deletion) ( mutations in codon 132 of IDH1 or codon 172 of"
+  },
+  {
+    "id": "a1227910-e22c-421d-b55c-00ff2ab8f7a3",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] ( mutations in codon 132 of IDH1 or codon 172 of IDH2 are the defining molecular feature of IDH-​mutant astro- cytomas and are associated with the glioma CpG island methylator phenotype (G-​CIMP)"
+  },
+  {
+    "id": "f3c33a2c-5b82-41fe-bc30-a8b0c447ff57",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Diffuse gliomas cor- responding histologically to WHO grade 2 or 3 that are immunohistochemically negative for IDH1 R132H should be sequenced for less common IDH1 and for IDH2 mutations"
+  },
+  {
+    "id": "9cae25dc-914f-439e-b735-943bbd2045c6",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 4,
+    "priority": "high",
+    "text": "[gliome | recommendations] . IDH-​mutant astrocytomas usually also have loss of nuclear expression of ATRX and mutations in TP53 but, by definition, lack 1p/19q codeletion1. Indeed, the detection of nuclear ATRX loss in an IDH-​mutant glioma is sufficient for the"
+  },
+  {
+    "id": "98e00050-b7e9-47eb-bfd4-4e60ee24f283",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis of an astrocytic lineage tumour without the need for 1p/19q codeletion analysis. By contrast, retained nuclear ATRX positivity in an IDH-​mutant glioma should prompt analysis for 1p/19q codeletion in order to distinguish IDH-​mutant astrocytoma from IDH-​mutant and 1p/19q-​codeleted oligodendroglioma. ATRX immuno­histochemistry is not necessary if IDH mutation and 1p/19q codeletion status are captured within one more extensive mole­c­ ular marker panel assay"
+  },
+  {
+    "id": "9bfa6d6b-93eb-4a5c-be5a-36a7ef5e0ee1",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . IDH-​mutant astrocytomas are now stratified into three WHO grades: astrocytoma, IDH-​mutant, WHO grade 2; astrocytoma, IDH-​mutant, WHO grade 3 (instead of anaplastic astrocytoma, IDH-​mutant, WHO grade 3); and astrocytoma, IDH-​ mutant, WHO grade 4 (replacing the former term ‘glio- blastoma, IDH-​mutant, WHO grade 4’)3. The term ‘glio­blastoma’ is no longer used to refer to IDH-​mutant astrocytic gliomas because these tumours are biologically distinct from the much more common IDH-​wild-​type glioblastomas, although their histological appearance is similar3"
+  },
+  {
+    "id": "e910f159-1569-48d4-acd3-444bc23d704b",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . In addition to the established histological fea- tures, such as the presence of necrosis and/or microvas- cular proliferation, homozygous CDKN2A/B deletion is indicative of a poor prognosis26 and is a marker of WHO grade 4 IDH-​mutant astrocytomas3"
+  },
+  {
+    "id": "a51c160d-3bbd-49e7-8270-fe44040ef879",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | diagnosis] . As the diagnostic Molecular marker Biological function of affected genes Diagnostic roles IDH1 R132 or IDH2 R172 mutation Gain-​of-​function mutation Distinguishes diffuse gliomas with IDH mutation from IDH-​wild-​type glioblastomas and other IDH-​wild-​type gliomas 1p/19q codeletion Inactivation of putative tumour suppressor genes on 1p (such as FUBP1) and 19q (such as CIC) Distinguishes oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted from astrocytoma, IDH-​mutant Loss of nuclear ATRX Cell proliferation and promotion of cellular longevity by alternative lengthening of telomeres Loss of"
+  },
+  {
+    "id": "fc78cbf2-edc7-4cb9-b265-8bfb58a8f281",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] proliferation and promotion of cellular longevity by alternative lengthening of telomeres Loss of nuclear ATRX in an IDH-​mutant glioma is diagnostic for astrocytic lineage tumours Histone H3 K27M mutation Histone H3"
+  },
+  {
+    "id": "c8a72170-4913-48f0-a7a9-a324dbea6b80",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] .3 (H3F3A) or histone H3.1 (HIST1H3B/C) missense mutation affecting epigenetic regulation of gene expression Defining molecular feature of diffuse midline glioma, H3 K27M-​mutant Histone H3.3 G34R/V mutation Histone mutation affecting epigenetic regulation of gene expression Defining molecular feature of diffuse hemispheric glioma, H3"
+  },
+  {
+    "id": "004aa4c7-1283-4fee-9618-553a4ed8fb42",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] .3 G34-​mutant MGMT promoter methylation DNA repair None, but is a predictive biomarker of benefit from alkylating chemotherapy in patients with IDH-​wild-​type glioblastoma Homozygous deletion of CDKN2A/CDKN2B Encode cyclin-​dependent kinase inhibitors 2A and 2B and tumour suppressor ARF, which function as regulators of Rb1 and p53-​dependent signalling A marker of poor outcome and WHO grade 4 disease in IDH-​mutant astrocytomas EGFR amplification Cell proliferation, invasion and resistance to induction of apoptosis EGFR amplification occurs in ~40–50% of glioblastoma, IDH wild type Molecular"
+  },
+  {
+    "id": "8edc1ef7-018d-4e20-aae5-3e1d05eb0fef",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 7,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] of apoptosis EGFR amplification occurs in ~40–50% of glioblastoma, IDH wild type Molecular marker of glioblastoma, IDH wild type, WHO grade 4 TERT promotor mutation Cell proliferation; promotes cellular longevity by increasing TERT expression TERT promoter mutation occurs in ~70% of glioblastoma, IDH wild type and >95% of oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted Molecular marker of glioblastoma, IDH wild type, WHO grade 4 +7/–10 cytogenetic signature Gain of chromosome 7 (harbouring genes encoding, among others, PDGFA and EGFR) combined with loss of chromosome 10 (harbouring genes"
+  },
+  {
+    "id": "9b1e20c8-76a3-4eb5-82f7-4dc19327e9e2",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 8,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] genes encoding, among others, PDGFA and EGFR) combined with loss of chromosome 10 (harbouring genes including PTEN and MGMT) Molecular marker of glioblastoma, IDH wild type, WHO grade 4 BRAFV600E mutation Oncogenic driver mutation leading to MAPK pathway activation Rare in adult diffuse gliomas but amenable to pharmacological intervention evidence-Based guidelines 174 | March 2021 | term ‘astrocytoma, IDH-​mutant’ can be associated with different tumour grades and the roman numerals II and III are easily confused, cIMPACT-​NOW recommended the use of Arabic numerals for the WHO-​based grad-"
+  },
+  {
+    "id": "02566694-59d0-4e7d-803d-402afb1ccc37",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations4, in these evidence-​based guidelines we use Arabic numerals for WHO grades. Special attention should be given to diffuse astro- cytomas in the brainstem or cerebellum with his­ to­logies corresponding to WHO grades 2, 3 and 4"
+  },
+  {
+    "id": "51857881-d8e5-40c1-9070-27534b77861d",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Among infratentorial astrocytomas, the frequency of non-​canonical IDH mutations is ~80%, in contrast with <10% in those of the supratentorial compartment27,28"
+  },
+  {
+    "id": "f417e23e-7d6a-4fc9-a54b-38ab1f7960b5",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Infratentorial diffuse gliomas therefore tend to be clas- sified incorrectly if examined by IDH1 R132H immuno- histochemistry only; accordingly, DNA sequencing for rare mutations in IDH1 and IDH2 is required"
+  },
+  {
+    "id": "93fcd447-87e1-4dba-b1e4-77d431f0bdd5",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | recommendations] . In addi- tion, infratentorial IDH-​mutant astrocytomas have a loss of nuclear ATRX expression as well as MGMT promoter methylation in only ~50% of patients27,28"
+  },
+  {
+    "id": "bf9c62f2-531f-40ac-9bcc-c2cb7aeb845d",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 4,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Oligodendroglial tumours are defined as IDH-​mutant gliomas that also harbour 1p/19q codeletion1 and are stratified into WHO grade 2 or 3 tumours based on the absence or presence of histological features of anapla- sia"
+  },
+  {
+    "id": "251ee0a7-3d07-4102-b4a5-9e5c0aadce58",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 5,
+    "priority": "high",
+    "text": "[gliome | recommendations] . The role of molecular alterations in the grading of these tumours has not been defined. However, similar to IDH-​mutant diffuse astrocytomas, the homozy- gous deletion of CDKN2A at 9p21 has been associated with shorter survival durations29"
+  },
+  {
+    "id": "3001ae22-18c2-412a-a018-b4aa96930ea0",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 6,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Oligoastrocytomas lack characteristic genetic profiles and are no longer considered as a distinct glioma subtype. Astrocytic gliomas with a wild-​type IDH and histone H3 status and with necrosis and/or microvascular pro- liferation are classified as IDH-​wild-​type, WHO grade 4 glioblastomas1"
+  },
+  {
+    "id": "41d5aab5-57c4-4683-80f1-cec2155ec294",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 7,
+    "priority": "high",
+    "text": "[gliome | recommendations] . In the absence of necrosis or microvascu- lar proliferation, such tumours should be evaluated for glioblastoma-​associated genetic alterations, in particular EGFR gene amplifications, TERT promoter mutations and/or the +7/–10 signature2"
+  },
+  {
+    "id": "4f4b4f26-a756-4f31-92b0-09612be80900",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 8,
+    "priority": "high",
+    "text": "[gliome | recommendations] . If one or more of these alterations is detected, these tumours are classified as IDH-​wild-​type glioblastomas given their association with a poor prognosis, even in the absence of necro- sis and microvascular proliferation1,30"
+  },
+  {
+    "id": "ceaec87c-5a92-451a-95f5-06241306556e",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 9,
+    "priority": "high",
+    "text": "[gliome | recommendations] . IDH-​wild-​type diffuse astrocytomas without any of these alterations, which cannot be assigned to other entities (for example, on the basis of DNA methylation profiling) are more often seen in paediatric, adolescent or young adult patients and constitute rare glioma variants that require further"
+  },
+  {
+    "id": "774f0b37-26a8-40cf-95bf-8cd9038c14e6",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 11,
+    "priority": "high",
+    "text": "[gliome | recommendations] . H3 K27M-​mutant, WHO grade 4 diffuse midline gliomas are defined as a diffuse glioma located in mid- line structures, such as the thalamus, pons, brainstem and spinal cord, and carrying a lysine-​to-​methionine mutation at amino acid 27 of histone H3.3 (encoded by H3F3A) or histone H3"
+  },
+  {
+    "id": "fc4467bc-8337-4ba0-9fb5-81088f0b40ea",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 13,
+    "priority": "high",
+    "text": "[gliome | recommendations] . H3 K27M-​mutant diffuse midline glio- mas are typically positive for nuclear immunostaining of H3 K27M with the corresponding loss of nuclear stain­ing for K27-​trimethylated histone H3 (H3K27me3), which together serve as immunohistochemical markers of this tumour type. H3"
+  },
+  {
+    "id": "29e21afd-c20a-4e74-ba88-56a89fc10700",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 14,
+    "priority": "high",
+    "text": "[gliome | recommendations] . H3.3 G34-​mutant, WHO grade 4 diffuse hemispheric glioma has been proposed as a new sub- type of malignant glioma, characterized by missense mutations affecting codon 34 of H3F3A4,31. MGMT promoter methylation has limited diagnostic value but can guide"
+  },
+  {
+    "id": "6e04f5d3-875b-4441-9157-6456b8dc8101",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment decisions on the use of chemotherapy with alkylating agents for patients with glioblastoma or other IDH-​wild-​type gliomas32. As out- lined below, MGMT promoter methylation enables the prediction of benefit from alkylating agents in patients with these tumours. MGMT promoter methylation sta- tus should be tested using methylation-​specific PCR, pyrosequencing or methylation arrays (such as the MGMT-​STP27 model)33"
+  },
+  {
+    "id": "b76e43e2-41ca-4ee7-8193-fa7bb173eafe",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . However, challenges remain, including: (1) establishing reliable MGMT promoter methylation status assays that can be used with high interlaboratory agreement, and (2) estimating the effect of limited MGMT promoter methylation, an intermedi- ate state between the non-​methylated and methylated phenotypes, on outcomes33. Immunocytochemistry is not an adequate method to determine the MGMT promoter methylation status34. Next-​generation sequencing-​based gene pan- els could enable the assessment of all or most genetic and chromosomal aberrations relevant for"
+  },
+  {
+    "id": "786dc27f-5371-41d3-9dc0-7d624e100edc",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis using a single assay35,36. In addition, array-​based DNA methylation profiling has emerged as a powerful novel diagnostic method that is independent of histology and useful in the routine diagnostic work-​up37. Moreover, RNA sequencing-​based approaches present a prom- ising approach for the detection of oncogenic gene fusions with diagnostic and/or predictive value that can be found in rare subsets of diffuse gliomas, mainly IDH-​wild-​type glioblastomas38,39"
+  },
+  {
+    "id": "b8c4c8e7-d0f6-4e06-9d43-e37b8a31fa97",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | diagnosis] . Overall, molecular diagnostic algorithms for patients with glioma ( should be standardized and should not result in delays in the administration of radiotherapy or tumour-​specific pharmacotherapy."
+  },
+  {
+    "id": "f90b8de8-5c2b-4530-be9e-641ebbee3b8a",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] Recommendations. • Glioma classification should follow the most recent WHO Classification of Tumors of the Central Nervous System1, complemented by cIMPACT-​NOW updates2–4. C: IV; L: B"
+  },
+  {
+    "id": "86dc97c2-64f0-4f0a-a245-73225f260217",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . C: IV; L: B. • Immunohistochemistry for mutant IDH1 R132H protein and nuclear expression of ATRX should be performed routinely in the diagnostic assessment of diffuse gliomas. C: IV; L: B"
+  },
+  {
+    "id": "8127ad41-c3d8-4112-b3f2-6acc21fa2095",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] . • If immunohistochemistry for IDH1 R132H is nega- tive, sequencing of IDH1 codon 132 and IDH2 codon 172 should be conducted in all WHO grade 2 and 3 diffuse astrocytic and oligodendroglial gliomas as well as in all glioblastomas of patients aged <55 years to enable integrated diagnoses according"
+  },
+  {
+    "id": "5b25490b-646b-440f-a406-7d5a8c03808c",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment decisions. C: IV; L: B. • 1p/19q codeletion status should be determined in all IDH-​mutant gliomas with retained nuclear expression of ATRX. C: II; L: B. • MGMT promoter methylation status should be determined in glioblastoma, notably in elderly or frail patients, to aid in decision-​making for the use of temozolomide. C: I; L: B. evidence-Based guidelines | 175 • CDKN2A/B homozygous deletions should be explored in IDH-​mutant astrocytomas. C: IV; L: B"
+  },
+  {
+    "id": "b3ad11e7-a2fc-477b-a524-7a5270b189eb",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | treatment] . C: IV; L: B. • Combined chromosome 7 gain and chromosome 10 loss (+7/–10 signature), EGFR amplification and TERT promoter mutation should be tested in IDH-​wild-​type diffuse gliomas lacking microvas- cular proliferation and necrosis as histological fea- tures of WHO grade 4 to allow for a"
+  },
+  {
+    "id": "f72a652d-9412-4c8e-aa29-364e0d3192a2",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis of IDH-​wild-​type glioblastoma. C: IV; L: B. • Assessment of H3 K27M status should be done in diffuse gliomas involving the midline. C: IV; L: B. • BRAFV600 mutations might be assessed in IDH-wild-type diffuse gliomas. C: IV; L: C. Therapy — general"
+  },
+  {
+    "id": "cf0c18a0-9c86-4a61-b0fe-6c8194d3832d",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis are major therapy-​independent prog- nostic factors associated with favourable outcomes in adults with glioma7. Furthermore, molecular genetic factors, notably 1p/19q codeletion and IDH mutation status, had a strong prognostic value in the classifica- tion of gliomas in the past but, since 2016, have become disease-​defining features and are therefore no longer prognostic within a given disease subtype"
+  },
+  {
+    "id": "3381cf77-2b3d-4fe2-bfb5-bdc59b0418d5",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . As a result, MGMT promoter methylation status has become the single most important prognostic factor in an era in which the vast majority of adults with glioma are treated with alkylating agent-​based chemotherapy. Surgical therapy. The therapeutic goal of surgery is to remove as much tumour tissue as safely feasible using microsurgical techniques, without compromising neuro- logical function. Several tools, including surgical naviga- tion systems housing functional MRI or diffusion tensor"
+  },
+  {
+    "id": "d4b63c79-5e75-4013-9d43-649512274d71",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment and health-​related QOL is of high priority to patients and their caregivers43. The extent of resec- tion should be assessed within 24–48 hours of surgery through MRI (or CT if MRI is not possible), without and with contrast; MRI should include diffusion-​weighted sequences to enable the detection of perioperative ischaemia44"
+  },
+  {
+    "id": "1144ea70-7318-455a-a04e-23aebfc2a87e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The role of the extent of resection and residual tumour volume as prognostic factors remains contro- versial within the neuro-​oncology community because randomized controlled trials (RCTs) addressing this question are very difficult to perform, and almost no such trials exist. A lesser extent of resection and larger post-​surgical residual tumour volumes are neg- ative prognostic factors across gliomas of all grades and subtypes45,46. These observations have resulted in the multitude of technical developments to maxi­ mize the extent of resection summarized above"
+  },
+  {
+    "id": "8d754b50-6d35-4802-a299-76ac9d8163de",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Nevertheless, whether and why the extent of resection truly matters remain controversial questions. First, rather than the percentage of extent of resection, cli- nicians might need to consider the absolute volume of remaining tumour tissue, including both enhancing and non-​enhancing tumour tissue45–47. Second, early (<3 weeks) as opposed to later (3–5 weeks) initiation of postsurgical radiotherapy does not correlate with improved overall survival (OS)48"
+  },
+  {
+    "id": "eac24e92-2a5f-4727-b606-7a07dacb47de",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | treatment] . This finding is unex- pected because one might predict that a longer time interval between surgery and start of radiotherapy would favour regrowth of the tumour and thus confer a survival disadvantage47. Third, evidence indicates that resectable tumours have a different biology that is overall less malignant than that of non-​resectable tumours, which challenges the causal relationship between extent of surgery and survival"
+  },
+  {
+    "id": "5d4b4ba2-a4b6-428a-a5c0-dcb2d486f863",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[gliome | treatment] . For exam- ple, in a prospective evaluation of the effect of sur- gical resection on survival after controlling for IDH status, the rate of gross total resection was higher in patients with IDH-​mutant tumours than in those with IDH-​wild-​type tumours49. Indeed, retrospective data indicate that biopsy is more often the type of first sur- gery in patients with IDH-​wild-​type tumours than in patients with IDH-​mutant tumours47"
+  },
+  {
+    "id": "d8313d8b-3af2-4273-b242-49630245b4ef",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Attributing the longer survival durations associated with IDH-​mutant versus IDH-​wild-​type tumours to the rate of gross total resection would therefore probably not be the correct"
+  },
+  {
+    "id": "058d02df-ffb5-4405-bfcc-25a185e3db1b",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] Recommendations. • The extent of resection is a prognostic factor and thus, efforts at obtaining complete resections are justified across all glioma entities. C: IV; L: B"
+  },
+  {
+    "id": "a34ceeb9-5612-4caf-afe8-f6b11bf7b348",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . C: IV; L: B. • In the current surgical approach to gliomas, the prevention of new permanent neurological deficits has higher priority than the extent of resection. C: IV; L: C. Radiotherapy. The goal of radiotherapy is to improve local control without inducing neurotoxicity"
+  },
+  {
+    "id": "b4358ca0-7c6f-4a3d-928f-3d316abdcb8b",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] clinical trials conducted in the past century50,51. The timing, dosing and schedul- ing of radiotherapy are determined by the disease subtype evidence-Based guidelines 176 | March 2021 | and prognostic factors, including age, KPS and resid- ual tumour volume. Radiotherapy should start within 3–5 weeks after surgery48 and is commonly administered at 50–60 Gy in 1.8–2 Gy daily fractions"
+  },
+  {
+    "id": "3da97758-0141-4582-a29e-00e8c03c3cdc",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] .8–2 Gy daily fractions. No evidence sug- gests additional benefit from high-​dose versus low-​dose radiation in patients with WHO grade 2 gliomas52 and, for those with higher WHO grade tumours, no data from randomized studies support the use of doses >60 Gy . Hypofractionated radiotherapy with a higher dose per fraction and a lower total dose (for example, 15 × 2"
+  },
+  {
+    "id": "f1e86c74-9e4c-44b0-ab8a-e921a62ab484",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] .67 Gy) is appropriate in older patients (>65–70 years of age) and in those with a poor prognosis (typically defined by a KPS of <70)54. The area of the surgical bed plus the residual tumour area identified on T1-​weighted, T2-​weighted and FLAIR MRI sequences is defined as the gross tumour volume. To account for microscopic invasion, a margin of 1.0–2.0 cm is added to create the"
+  },
+  {
+    "id": "dfdc6a77-c2f6-48c9-b886-b5e7b2e277a5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical target volume, which is generally modified to include abnormalities visualized on the basis of T2-​weighted or FLAIR signals (for example, oedema) and con- strained to anatomical barriers such as ventricles, tentorium and falx. Finally, another margin, usually of 0.3–0.5 cm, is added to enable for uncertainties in patient set-​up and"
+  },
+  {
+    "id": "cdd217b7-b002-4e0f-ae78-c41478d7ad30",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment delivery, generating the planning target volume55. The use of amino acid PET using tracers such as [11C-​methyl]-l-​methionine or O-(2-[18F]-​fluoroethyl)-l-tyrosine to improve target delineation for radiotherapy has been evaluated in clin- ical trials but is not currently part of standard practice18. Structures at higher risk of toxicity from radiother- apy, including the optic nerves, optic chiasm, retinae, lenses, brainstem, pituitary, cochleae and hippocampi, should be delineated"
+  },
+  {
+    "id": "27fca875-1044-40b8-8702-3000b3ce0dd6",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Modern, highly conformal radi- ation techniques, including intensity-​modulated radio­ therapy for newly diagnosed tumours and stereotactic radiotherapy and radiosurgery for recurrent tumours, could provide superior target coverage and sparing of non-​malignant brain tissue"
+  },
+  {
+    "id": "e852b7a9-2433-422e-afe7-acfbb9b792bf",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Proton or heavy ion radio- therapy might be options to consider for patients with tumours close to brain regions at risk or in those with a favourable prognosis in order to avoid delayed toxici- ties, but RCTs are required to determine the tolerability, safety and efficacy of these approaches compared with standard radiotherapy56,57. Accurate patient positioning is required for all highly conformal approaches and is achieved with reproducible immobilization and digital"
+  },
+  {
+    "id": "c4356ae7-24d8-467b-a7c0-a5b491084a06",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment. Interstitial brachytherapy approaches have been investigated over many years as an alternative to external beam"
+  },
+  {
+    "id": "72fdf5f0-ea8f-41c3-b61f-2a6af11e385e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment but have not yet been shown to have an application in routine practice58. An MRI scan scheduled 3–4 weeks after completion of radiotherapy provides a new baseline to monitor the further course of disease. Pharmacotherapy. Haematology, hepatic and renal lab- oratory values within the normal physiological ranges and exclusion of major lung or heart disease or infection are required prior to and during most pharmacological"
+  },
+  {
+    "id": "c0f7b55b-c7c1-4ab6-86bd-5a608996091e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatments for patients with glioma. Most patients with glioma receive chemotherapy with alkylating agents at some point in their disease course. Temozolomide, an oral DNA alkylating agent that penetrates the blood– brain barrier, is the most commonly used drug in gli- oma"
+  },
+  {
+    "id": "2e94cb7c-ab5a-43c2-b092-8507431265a1",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment. This agent has a favourable safety profile, with myelosuppression, notably thrombocytopenia, as its main dose-​limiting toxicity59. Hepatic function also needs to be monitored regularly in patients receiving temozolomide. In contrast to temozolomide, alkylating agents from the nitrosourea class, such as lomustine, carmustine, nimustine or fotemustine, cause delayed (4–6 weeks) rather than early (2–3 weeks) and more often cumulative leukopenia and thrombocytopenia. Notably, the latter can necessitate"
+  },
+  {
+    "id": "f42f597b-5f3e-4388-8ad2-17bfb82aac67",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatments. Pulmonary fibrosis has been observed mainly with carmustine and is rare with lomustine60. Lomustine is often combined with procar- bazine and vincristine in a regimen referred to as PCV"
+  },
+  {
+    "id": "6a2fba4d-2acc-42b1-8b72-7f09e412c704",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Lomustine is often combined with procar- bazine and vincristine in a regimen referred to as PCV. Carmustine wafers implanted into the post-​surgical cavity provided a modest OS benefit in patients with newly diagnosed WHO grade 3 or 4 gliomas or recur- rent glioblastoma61,62; however, in the pivotal trial of this approach, patient outcomes were not statistically significantly different after patients with WHO grade 3 tumours (the majority of which are now known to be IDH-​mutant) were excluded from the survival analy- sis"
+  },
+  {
+    "id": "6c9ff9e8-51a8-47c8-ae4b-74b3577d6904",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The benefit from alkylating agent chemotherapy demonstrated in various RCTs (described later) has to be weighed against the potential long-​term toxicities and the risk of inducing a hypermutator phenotype that is associated with a more malignant phenotype, in par- ticular in patients with IDH-​mutant gliomas, who have a longer life expectancy63,64. Bevacizumab, an anti-​VEGF antibody, is approved for the"
+  },
+  {
+    "id": "4b27fec7-7990-4e7e-9e1d-ccb2be48136b",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment of recurrent glioblastoma in the USA, Canada, Switzerland and several other countries out- side the European Union, but no OS benefit has been demonstrated from its use65–67. Patients with glioma receiving systemic therapy should carry a documen- tation of"
+  },
+  {
+    "id": "77a12867-853f-4284-a9f1-aeb80dd32baa",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] Clinical centres managing patients with glioma should generate standard operating procedures and instructions for standard- ized application of chemotherapy as well as for the manage­ment of adverse events and complications from"
+  },
+  {
+    "id": "3225afc5-5fb9-4566-97f9-68d2e5c35938",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment. Monitoring and follow-​up assessments. Watch-​and-​wait strategies without histological verification carry the risk of underestimating the grade of malignancy when determined using only neuro"
+  },
+  {
+    "id": "06d14252-bc74-4948-a224-455fd8684fa1",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment response, using Response Assessment in Neuro-​Oncology (RANO) criteria68–70 and identical MRI protocols according to published"
+  },
+  {
+    "id": "d8fd2932-97c4-4a8f-9dcf-f5b1fa968f65",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . After the completion of therapy, an initial interval between scans of 2–6 months is com- mon practice for most patients depending on the disease histology but longer intervals might be appropriate in evidence-Based guidelines | 177 cases of durable disease control and more benign tumours"
+  },
+  {
+    "id": "1f2eb08b-84a6-495b-8542-bafcd86afc8b",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Careful consideration of not only the most recent MRI scan but also of the complete disease trajectory is required, specifically in patients with slow-​growing untreated lesions72"
+  },
+  {
+    "id": "552160bf-01de-4f20-8847-e470b3c617db",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Conversely, in the event of suspected disease progression, short-​term control MRI within 4–8 weeks might be reasonable to confirm progression"
+  },
+  {
+    "id": "8a9e659b-069a-4230-98b5-a4ddb68e1e4e",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 4,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Pseudoprogression (typically after chemoradiotherapy or immunotherapy) and pseudoresponse (for example, after anti-​angiogenic therapy) are most likely to occur during the first 3 months of"
+  },
+  {
+    "id": "a68648e0-356a-4389-ad8b-0313b4ba00c1",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment but can also occur later70. Particular attention is needed when inter­ preting scans during this period; in case of doubt, res- canning after shorter intervals (4–8 weeks) is a pragmatic approach. Perfusion MRI and amino acid PET might help to distinguish pseudoprogression from true disease progression73. Biopsy sampling is not always informative because viable tumour cells are regularly detected but their presence does not rule out pseudoprogression"
+  },
+  {
+    "id": "889ee68b-0309-4443-953e-59456fa228ee",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | treatment] . As for other non-​curable diseases, patients with gliomas should be offered counselling by specialized psychologists or nurses and palliative care specialists. The need for occupational, speech and physical therapy as well as for counselling for social support should be assessed74. Therapy — specific"
+  },
+  {
+    "id": "0ecdfe16-d332-40f4-ab05-1a1b9b604642",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment modal- ity for patients with gliomas of this subtype. Following surgery, watch-​and-​wait strategies are justified in those with gross total resection and potentially also in younger patients (<40 years of age) with incomplete resection if the tumour has not yet caused neurological deficits beyond symptomatic epilepsy. If further treat- ment bey­ond surgery is deemed necessary, the standard of care is radiotherapy followed by PCV75"
+  },
+  {
+    "id": "9f79ac69-9673-4c5c-afaf-5b651a2ffbf3",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The use of chemotherapy alone remains investigational but might be an option to reduce the risk of late cognitive deficits in patients with large tumours owing to the favourable outcomes of this patient population relative to those with other subtypes76,77. The choice of"
+  },
+  {
+    "id": "9b966b58-30d6-449e-8ae0-72f013fdf6ca",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment ( IDH-​mutant and 1p/19q-​codeleted oligodendroglioma, WHO grade 3. In this subtype, the extent of resection is a prognostic factor78. The distinction of two grades (2 and 3) of IDH-​mutant, 1p/19q-​codeleted gliomas remains controversial and, accordingly, watch-​and-​wait strategies after complete resection can also be consid- ered for younger patients (<40 years of age) with WHO grade 3 tumours, specifically for those without homozy- gous CDKN2A/B deletion, although only after gross total resection and in the absence of neurol­ogical deficits"
+  },
+  {
+    "id": "eb3209c8-9dc7-438b-96b2-a7e9ecd3ff60",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Two large RCTs showed that the addition of PCV, either prior to or after radiotherapy, in the first-​line of treat- ment approximately doubled the OS79,80. Although these"
+  },
+  {
+    "id": "e8ff6221-4858-46b7-af35-8db800c94948",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment at progression is influenced by the choice of and response to first-​line therapy ( Second surgery should always be considered. If neither radiotherapy nor alkylating agents are options owing to ineffectiveness or intolerance in the first-​line setting, bevacizumab can be used for symptom control; however, the antitumour efficacy of bevacizumab is unknown and no evidence supports its combination with cytotoxic agents in this setting. IDH-mutant astrocytoma, WHO grade 2. Most WHO grade 2 astrocytomas harbour IDH mutations"
+  },
+  {
+    "id": "813a31ba-12b1-4176-bc7d-39a751809858",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . IDH-mutant astrocytoma, WHO grade 2. Most WHO grade 2 astrocytomas harbour IDH mutations. Gemisto­ cytic astrocytoma is a distinct variant of IDH-mutant astrocytoma, WHO grade 2. Maximal surgical resection, if safely feasible, is the best initial therapeutic approach84. Watch-​and-​wait strategies without the establish- ment of an integrated"
+  },
+  {
+    "id": "ce01431e-7396-45b1-a816-9f299ecd5410",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | diagnosis] diagnosis should only be con- sidered in exceptional situations, even for patients with incidentally discovered lesions. Younger patients (pragmatic cut-​off ~40–45 years of age) who are asymptomatic or with seizures only, can be managed through observation alone after gross total resection. Involved-​field radiotherapy (50 Gy in 1.8 Gy fractions) should be considered for patients with incomplete resection and/or for patients aged >40 years. Early radio­therapy (as opposed to radio­therapy after disease progression) has been shown to prolong progression-​free survival (PFS) but not OS85"
+  },
+  {
+    "id": "ab9994b6-2908-44e2-a16e-417c58da09f9",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . The use of chemotherapy alone as frontline therapy remains investigational but might be an option if radiotherapy is not feasible, for example, in patients with large tumours. However, the PFS is probably shorter with temozolomide than with radiotherapy in patients with IDH-​mutant, grade 2 diffuse astrocytomas86. The RTOG 9802 trial reported a major prolongation of OS with the addition of PCV polychemotherapy to radiotherapy (54 Gy), from 7.8 years to 13"
+  },
+  {
+    "id": "92113430-29ad-4536-ae1e-160145c2772a",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] .8 years to 13.3 years in patients with high-​risk WHO grade 2 gliomas who were 18–39 years of age and had undergone a subtotal resection or biopsy or in those aged ≥40 years75. This benefit was reported across histological subgroups and, although cohort sizes were small, benefit was observed in patients with either IDH-​mutant astro- cytomas or oligodendrogliomas but not in those with IDH-​wild-​type tumours87. Thus, radiotherapy followed by PCV constitutes the standard of care for patients with WHO grade 2 IDH-​mutant astrocytomas deemed to require post-​surgical"
+  },
+  {
+    "id": "28e1fb5a-eed4-4f06-9cb1-bfb310f7b4d9",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] Treatment at progression depends on neurological status, patterns of progression and first-​line therapy evidence-Based guidelines 178 | March 2021 | Tumour typea"
+  },
+  {
+    "id": "ab7486d3-d625-4031-8fde-2ec40ab6ec2e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] Treatment at progression or recurrencec,d Comments Astrocytoma, IDH-​mutant, WHO grade 2, including gemistocytic astrocytoma, IDH-​mutant, WHO grade 2 (cIMPACT-​NOW, previously diffuse astrocytoma, IDH-​mutant, WHO grade 2) Wait-​and-​see or radiotherapy (50–54 Gy in 1.8–2 Gy fractions) followed by PCV (or temozolomide chemoradiotherapy) Temozolomide (or nitrosourea) RTOG 9802 and per extrapolation from WHO grade 3 tumours88 Diffuse astrocytoma, IDH wild type, WHO grade 2a,e Wait-​and-​see (?); radiotherapy (50–54 Gy in 1"
+  },
+  {
+    "id": "fc1d9b1f-9d5a-43f2-bbef-3c24c7e1da77",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions); radiotherapy followed by PCV or temozolomide chemoradiotherapy (by MGMT status?) Temozolomide; nitrosourea; bevacizumabf Heterogeneous group of tumours awaiting further subclassificatione Diffuse astrocytoma, NOSg, WHO grade 2 See astrocytoma, IDH-​mutant, WHO grade 2 See astrocytoma, IDH-​mutant, WHO grade 2 Per extrapolation because most of these tumours carry IDH mutations Astrocytoma, IDH-​mutant, WHO grade 3 (cIMPACT-​NOW, previously anaplastic astrocytoma, IDH-​mutant, WHO grade 3) Radiotherapy (54–60 Gy in 1"
+  },
+  {
+    "id": "23c284d0-17a6-47d0-96da-a5b7728f3b36",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions) followed by temozolomide (or wait-​and-​see) Nitrosourea; temozolomide rechallenge 88 Anaplastic astrocytoma, IDH wild type, WHO grade 3 Radiotherapy (54–60 Gy in 1"
+  },
+  {
+    "id": "166eb94d-5aaf-4e40-bc33-c1f9418165ed",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions); temozolomide chemoradiotherapy, by MGMT promoter methylation status (?) Temozolomide rechallenge; nitrosourea; bevacizumabf Per extrapolation from IDH-​wild-​type glioblastoma32,59 Anaplastic astrocytoma, NOS, WHO grade 3 See astrocytoma, IDH-​mutant, WHO grade 3 Nitrosourea; temozolomide rechallenge Per extrapolation because most of these tumours carry IDH mutations Oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 2 Wait-​and-​see; radiotherapy (50–54 Gy in 1"
+  },
+  {
+    "id": "278e528f-8d96-4038-8f15-5851a6b247c1",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions) followed by PCV Temozolomide Per extrapolation from WHO grade 3 tumours79,80 and RTOG 9802 Oligodendroglioma, NOS, WHO grade 2 See oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 2 See oligodendroglioma, IDH-​mutant and 1p/19q-​ codeleted, WHO grade 2 Per extrapolation because most of these tumours carry IDH mutations Oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 3 (cIMPACT-​NOW, previously anaplastic oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 3) Radiotherapy (54–60 Gy in 1"
+  },
+  {
+    "id": "56bea6e1-81b2-47a6-9b41-78b6df3ae47b",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions) followed by PCV (or wait-​and-​see) Temozolomide 79,80 Anaplastic oligodendroglioma, NOS, WHO grade 3 See oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 3 See oligodendroglioma, IDH-​mutant and 1p/19q-​codeleted, WHO grade 3 Per extrapolation because most of these tumours carry IDH mutations Oligoastrocytoma, NOS, WHO grade 2 Wait-​and-​see; radiotherapy (50–54 Gy in 1.8–2 Gy fractions) followed by PCV Temozolomide Per extrapolation from WHO grade 3 tumours79,80 and RTOG 9802 Anaplastic oligoastrocytoma, NOS, WHO grade 3 Radiotherapy (54–60 Gy in 1"
+  },
+  {
+    "id": "18de914b-33e2-4ee2-8254-ca517b36dcdf",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions) followed by PCV (or wait-​and-​see) Temozolomide 79,80 Astrocytoma, IDH-​mutant, WHO grade 4 (cIMPACT-​NOW, previously glioblastoma, IDH-​mutant, WHO grade 4) Temozolomide chemoradiotherapy (54–60 Gy in 1.8–2 Gy fractions) (potentially without concomitant temozolomide) Nitrosourea; temozolomide rechallenge; bevacizumabf Per extrapolation from IDH-​mutant anaplastic astrocytoma88 or from glioblastoma59 Glioblastoma, IDH wild type, WHO grade 4; giant cell glioblastoma; gliosarcoma; epithelioid glioblastoma Temozolomide chemoradiotherapy (54–60 Gy in 1"
+  },
+  {
+    "id": "2dc2a0be-e014-4b16-a731-83268035cff2",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 7,
+    "priority": "normal",
+    "text": "[gliome | treatment] .8–2 Gy fractions); for patients aged >65–70 years and MGMT unmethylated tumours, radiotherapy (40 Gy in 2.67 Gy fractions); for patients aged >65–70 years and MGMT methylated tumours, temozolomide chemoradiotherapy or temozolomideh Nitrosourea; temozolomide rechallenge; bevacizumabf; radiotherapy (for patients not previously treated with radiotherapy) 59,94,96–98 Glioblastoma, NOS, WHO grade 4 Temozolomide chemoradiotherapy (54–60 Gy in 1.8–2 Gy fractions); for patients aged >65–70 years and MGMT unmethylated tumours, radiotherapy (40 Gy in 2"
+  },
+  {
+    "id": "9e83e688-f86f-447e-b3bf-341b050bb1b4",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 8,
+    "priority": "normal",
+    "text": "[gliome | treatment] .67 Gy fractions); for patients aged >65–70 years and MGMT methylated tumours, temozolomide chemoradiotherapy or temozolomide Nitrosourea; temozolomide; rechallenge; bevacizumabc; radiotherapy (for patients not previously treated with radiotherapy) 59 evidence-Based guidelines | 179 ( usually followed by radiotherapy in patients who had not previously received irradiation, or by alkylating agent-​based chemotherapy. Temozolomide is often pre- ferred over PCV in this setting owing to its favourable safety profile and ease of administration. IDH-​mutant astrocytoma, WHO grade 3"
+  },
+  {
+    "id": "164a64c3-7466-4edd-8890-2f29a9888930",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 9,
+    "priority": "normal",
+    "text": "[gliome | treatment] . IDH-​mutant astrocytoma, WHO grade 3. The standard of care for patients with this disease subtype is maximal surgical resection or biopsy followed by radiotherapy at 60 Gy in 1.8–2 Gy fractions ( established largely based on trials in which subgroups of patients with WHO grade 3 tumours were pooled with those with glioblastomas. The NOA-04 trial showed similar PFS and OS with PCV or temozolomide alone versus radiotherapy alone78,82"
+  },
+  {
+    "id": "cc310acf-4a12-4168-9568-f2e62e626dca",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 10,
+    "priority": "high",
+    "text": "[gliome | treatment] . The EORTC 26053 trial (CATNON) of radiotherapy alone, with concomitant or maintenance temozolomide or with both concomitant and maintenance temozolomide showed a significant prolongation of OS in patients receiving radiotherapy followed by 12 cycles of maintenance temozolomide and, thus, this approach should be considered standard of care; however, the role of concomitant temozolo- mide remains uncertain88"
+  },
+  {
+    "id": "3a370ddf-afd0-4ddb-9bf8-299087ce8c63",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 11,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Indeed, updated data from CATNON indicate that concomitant temozolomide pro- vides limited improvement to the overall favourable out- comes associated with maintenance chemotherapy and, more importantly, that only patients with IDH-​mutant tumours derive benefit from chemotherapy (either as maintenance or concomitantly)89. First-​line therapy informs the choice of"
+  },
+  {
+    "id": "36fd614e-aea1-4331-953c-ccbb9a78619a",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment in the recurrent disease setting ( should be considered for all patients. For those with disease relapse after radiotherapy, re-​irradiation after a minimum interval of ~12 months following the first course of radiotherapy is an option, although tumour size and patterns of recurrence limit the option of re-​irradiation and the overall efficacy of this strategy remains uncertain in the absence of data from RCTs. Alkylating agent-​based chemotherapy should be consid- ered for patients who have not received previous chemo- therapy and with disease progression after radiotherapy"
+  },
+  {
+    "id": "29e1ec4a-e57b-4d86-a24d-055d986b28cf",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Temozolomide and nitrosoureas are probably equally effective in this setting90,91. Adding bevacizumab to temozolomide prolongs neither PFS nor OS durations in patients with contrast-​enhancing recurrent IDH-​mutant gliomas without 1p/19q codeletion14."
+  },
+  {
+    "id": "a2a7ebcc-fa68-4168-9f84-17093ab7daee",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment includes resection as feasible or biopsy followed by involved field radiotherapy and maintenance PCV polychemotherapy (RTOG 9802)75. C: II; L: B. • The standard of care for IDH-​mutant astrocyto- mas, WHO grade 3 includes resection as feasible or biopsy followed by involved field radiotherapy and maintenance temozolomide (CATNON)88. C: II; L: B. • Patients with IDH-​mutant and 1p/19q-​codeleted oligodendrogliomas, WHO grade 2 requiring fur- ther"
+  },
+  {
+    "id": "69f49ef1-2dd0-40a5-8882-927503be46f9",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment should be treated with radiotherapy followed by PCV polychemotherapy. C: III; L: B. • Patients with IDH-​mutant and 1p/19q-​codeleted oli- godendrogliomas, WHO grade 3 should be treated with radiotherapy followed by PCV polychemotherapy (EORTC 26951, RTOG 9402)79,80. C: II; L: B. • Temozolomide chemotherapy is standard treat- ment at progression after surgery and radiotherapy for most patients with IDH-​mutant gliomas, WHO grade 2 or 3. C: II; L: B. IDH-​wild-​type glioblastoma, WHO grade 4"
+  },
+  {
+    "id": "ae62ed1a-5256-4818-97fb-2c03cae2c87e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | treatment] . C: II; L: B. IDH-​wild-​type glioblastoma, WHO grade 4. These tumours include histologic variants such as giant cell glioblastoma, gliosarcoma and epithelioid glioblastoma. Tumours formerly diagnosed as IDH-​mutant glioblas- toma are now referred to as IDH-​mutant astrocytoma, WHO grade 4, and are managed either as IDH-​wild-​type glioblastoma or as IDH-​mutant astrocytoma, WHO grade 3 ( Surgery for glioblastoma should involve gross total resection whenever feasible46. A small RCT in patients aged >65 years at"
+  },
+  {
+    "id": "8815a215-268a-4e62-9011-8880caa7c195",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis of a WHO grade 3 or 4 gli- oma reported longer OS durations with resection versus biopsy92, but the relevance of this trial remains debatable owing to the limited sample size and KPS imbalances between"
+  },
+  {
+    "id": "b42ceebc-a9ec-41fc-81c7-6920f522756f",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment groups. For decades, radiotherapy (60 Gy in 1.8–2 Gy frac- tions) has been the standard of care for glioblastoma, approximately doubling median OS durations50. Radio­ therapy (50 Gy in 1.8 Gy fractions) improved OS relative Tumour typea"
+  },
+  {
+    "id": "8f67ad11-38d4-4f16-9331-98c5505e7c9d",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] Treatment at progression or recurrencec,d Comments Diffuse midline glioma, H3 K27M-​mutant, WHO grade 4 Radiotherapy (54–60 Gy in 1.8–2 Gy fractions); temozolomide chemoradiotherapy Nitrosourea; temozolomide rechallenge; bevacizumabf Per extrapolation59 Diffuse hemispheric glioma, H3.3 G34-​mutant, WHO grade 4 Temozolomide chemoradiotherapy Nitrosourea; temozolomide rechallenge; bevacizumabc Per extrapolation59 According to the 2016 WHO classification1 and cIMPACT-​NOW updates 3, 5 and 6 (refs2–4). NOS, not otherwise specified; PCV, procarbazine, lomustine and vincristine"
+  },
+  {
+    "id": "740d0598-d0e6-4698-8913-f10420bee656",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | treatment] . NOS, not otherwise specified; PCV, procarbazine, lomustine and vincristine. aProvisional and NOS tumour categories are indicated in italics. bMaximum safe resection is recommended whenever feasible in all patients with newly diagnosed gliomas. cSecond surgery should always be considered but"
+  },
+  {
+    "id": "c32cdb92-acb9-465a-9440-7993db520844",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical benefit might be limited to patients in whom a gross total resection can be achieved. Indications for reirradiation remain controversial. dRe-​exposure to temozolomide and nitrosoureas is associated with limited activity in tumours without MGMT promoter methylation"
+  },
+  {
+    "id": "6dad0639-c33e-4045-81b4-dff7971122f5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | clinical] . eDiffuse astrocytomas, IDH wild type are a heterogeneous tumour group that should be further molecularly characterized to separate malignant tumours with molecular features of IDH-​wild-​type glioblastoma from indolent tumours (for example, corresponding to paediatric-​type diffuse gliomas). fDepending on local availability. g"
+  },
+  {
+    "id": "a9acd5cf-c58f-4c09-96b6-0b6c3691f54f",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations for NOS categories are included, but evidence is low. Of note, most practice-​defining trials included herein enrolled patients prior to the 2016 revision of the WHO classification"
+  },
+  {
+    "id": "1082980f-8c05-47d7-9f95-d1fbab74eae5",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . hTumour-​treating fields remain controversial when applied in the temozolomide maintenance setting despite a phase III trial with positive"
+  },
+  {
+    "id": "16226ac0-c00e-44ca-baad-dd2c4d6d9311",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment. Neither accelerated hyperfractionated or hypofractionated regimens nor brachytherapy, radiosurgery or a stereo­tactic radio­ therapy boost are superior to standard radio­therapy regimens in terms of OS57. Concomitant radiotherapy and chemotherapy with temozolomide (75 mg/m2 daily throughout radiotherapy, including at weekends) plus six cycles of maintenance temozolomide (150–200 mg/m2, 5 out of 28 days) is the standard of care for adults with newly diagnosed glioblastoma who are in good general and neurological condition and are aged <70 years59"
+  },
+  {
+    "id": "ea2eb772-99bb-4082-ae20-739390e2014f",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The addition of temozolomide to hypofractionated radiotherapy54 has also been shown to improve OS in patients aged ≥60 years94. The benefit from temozolo- mide is largely limited to patients with MGMT promoter- methylated glioblastoma94,95. The"
+  },
+  {
+    "id": "e5539b6d-1980-4d32-9cff-29ed19f3f720",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatment: patients with tumours lacking MGMT pro- moter methylation or of unknown MGMT promoter methylation status should be treated with hypofraction- ated radiotherapy alone whereas those with tumours with MGMT promoter methylation status should receive temozolomide alone (5 out of 28 days until dis- ease progression or for 12 months)97. Until 2016, the broad consensus was that the"
+  },
+  {
+    "id": "42e2ec26-370a-47c5-ab93-cbb783a2ce1a",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis Biopsy or resection followed by early (<48 h) postoperative MRI or CT (baseline for monitoring and detection of progression) Oligodendroglioma, IDH-mutant, 1p/19q- codeleted, WHO grade 2 Favourable prognostic factors • Age <40 years • No neurological deﬁcits • Low tumour burden • Grade 2 Wait and see or radiotherapy followed by PCV (temozolomide chemoradiotherapy) Options determined by KPS, neurological function and prior"
+  },
+  {
+    "id": "89d2926f-8f5d-4d46-a35a-f3269b5a0274",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment • Repeat surgery • Alkylating chemotherapy • Re-irradiation • Experimental therapy Radiotherapy followed by PCV (temozolomide chemoradiotherapy) Wait and see or radiotherapy followed by PCV (radiotherapy followed by temozolomide) Radiotherapy followed by temozolomide (radiotherapy followed by PCV) Radiotherapy followed by temozolomide (without or with concomitant temozolomide) Less favourable prognostic factors • Age ≥40 years • Neurological deﬁcits • Residual tumour • Grade 3 Favourable prognostic factors • Age <40 years • No neurological deﬁcits • Low tumour burden • Grade 2"
+  },
+  {
+    "id": "a5027c0f-abf8-4282-96c9-ea609ce73199",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] prognostic factors • Age <40 years • No neurological deﬁcits • Low tumour burden • Grade 2 3–6-monthly intervals: neurological examination and"
+  },
+  {
+    "id": "11aa6bbc-8dcb-4523-ba84-43002ea70062",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment of newly diagnosed glioblastoma, with very few exceptions worldwide, but could be useful in patients with large tumours who are highly symptomatic and who might not otherwise tole­r­ ate radiotherapy. In the field of immunotherapy, negative phase III trials for OS include that of the EGFR-​targeted vaccine rindopepimut in patients with EGFRvIII-​positive glioblastoma111 and that of the immune checkpoint inhibitor nivolumab in patients with MGMT promoter unmethylated glioblastoma100. Standard-​of-​care"
+  },
+  {
+    "id": "409ef850-a660-466b-abdd-2a6d42f1c0c1",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment is selected on the basis of prior therapy, age, KPS, MGMT promoter methylation status and patterns of disease progression ( Glioblastoma, IDH wild type, WHO grade 4"
+  },
+  {
+    "id": "217955cb-364c-4ca2-9f7a-6193e3bc7d7c",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis Biopsy or resection followed by early (<48h) postoperative MRI or CT (baseline for monitoring and detection of progression) Temozolomide chemoradiotherapy Radiotherapy (hypofractionated) Radiotherapy (hypofractionated) Temozolomide chemoradiotherapy or temozolomide Unfavourable prognostic factors • Age <70 years • KPS <70 Unfavourable prognostic factors • Age ≥70 years • MGMT promoter non-methylated Unfavourable prognostic factors • Age ≥70 years • MGMT promoter methylated Very unfavourable prognostic factors • KPS <50 or inability to consent to"
+  },
+  {
+    "id": "21dc3c57-5150-422a-a9f5-a27b5e04600b",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment Favourable prognostic factors • Age <70 years • KPS ≥70 Palliative care 2–3-monthly intervals: neurological examination and"
+  },
+  {
+    "id": "7b8e7c85-1adf-4bc3-b2e1-eabdcdbf897b",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment • Repeat surgery • Alkylating chemotherapy • Bevacizumab • Re-irradiation • Experimental therapy Follow-up Progression/recurrence evidence-Based guidelines 182 | March 2021 | ~20–30% of patients, commonly with symptomatic but circumscribed relapses diagnosed not earlier than 6 months after initial surgery"
+  },
+  {
+    "id": "8b61d069-2940-4fc7-adc3-3fd73c0b6b59",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Second surgery earlier than 6 months after initial surgery increases the risk of unnecessary intervention on the basis of pseudopro- gression and is unlikely to provide durable benefit if the initial surgery followed by radiotherapy did not provide tumour control for more than a few months. Second surgery can also be considered upon early progression in symptomatic patients who might not have had ade- quate initial surgery. This procedure might improve post-​recurrence survival in patients who are candidates for gross total resection of enhancing tumour112"
+  },
+  {
+    "id": "eee6d5bd-d132-4abd-8634-a8bb9a7eed1b",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The efficacy of re-​irradiation and the value of amino acid PET for target delineation remain debated. Radiation fractionation depends on tumour size. Larger lesions require smaller single fraction sizes to improve the safety and tolerability. Doses of conventional or near conventional fractionation have been tested as well as higher doses per fraction (5–6 Gy) using stereo­ tactic hypofractionated radiotherapy to a total dose of 30–36 Gy or even radiosurgery with a single dose of 15–20 Gy, all with acceptable toxicity profiles113"
+  },
+  {
+    "id": "a6952398-2893-4652-a4e2-a6be105ddce2",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | treatment] . The only RCT exploring bevacizumab plus radiotherapy versus bevacizumab alone reported improved PFS but not OS114. The main systemic"
+  },
+  {
+    "id": "84e13e9f-8c7c-4400-a8b0-7f2850fc9fd3",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment options for patients with disease progression include nitrosoureas, temozo­ lomide rechallenge, bevacizumab (depending on avail- ability) or inclusion into a"
+  },
+  {
+    "id": "822b440b-3567-4c5b-b12c-8cf181302801",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. Lomustine (90–110 mg/m2) has never been shown to have superi- ority over another agent in an RCT60 but is increasingly considered as the most appropriate standard of care on the basis of its activity as the control arm of several RCTs65,115 and is also used in the AGILE trial116, with 6-​month PFS rates of ~20%60. Similar"
+  },
+  {
+    "id": "b0d78adb-ee9d-48d7-b1a8-36afe64a1d37",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatments for recurrent glioblastoma, nivolumab was not superior to bevaciz­ umab119 and tumour-​treating fields were not superior to physician’s choice of best"
+  },
+  {
+    "id": "82dd90e0-74c3-4c55-acf0-15599ed9f599",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment120. So far, only a limited role for targeted therapy in recurrent glio- blastoma has been shown12. Approximately 50% of the rare epithelioid glioblastomas, an entity that remains controversial because of its similarity to anaplastic pleomorphic xanthoastrocytoma, harbour BRAFV600E mutations. Patients with such tumours might benefit from BRAF inhibitors, at least in the setting of disease recurrence121."
+  },
+  {
+    "id": "be055d7e-bc1b-4af2-b31d-5e9bad945d34",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . • The standard of care for patients with IDH-​wild-​type glioblastoma aged <70 years and with a KPS >70 includes resection as feasible or biopsy followed by involved-​field radiotherapy and concomitant radio­ therapy and six cycles of maintenance temozolo- mide chemotherapy (EORTC 26981-​NCIC CE"
+  },
+  {
+    "id": "fc264f2d-4f3f-4e20-92d4-e4fd79ae7de1",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] .3)59. C: I; L: A. • Temozolomide might only be active in patients with MGMT promoter-​methylated tumours whereas its activity in patients with MGMT promoter-​ unmethylated tumours is probably marginal95. C: II; L: B"
+  },
+  {
+    "id": "f2950aec-6928-488d-9730-8cf31380b998",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[gliome | recommendations] . C: II; L: B. • Elderly patients not considered candidates for temozolomide chemoradiotherapy should be treated on the basis of MGMT promoter methylation status (NOA-08, Nordic Trial) with radiotherapy (such as 15 × 2.66 Gy) or temozolomide (5 out of 28 days) alone96,98,97. C: II; L: B"
+  },
+  {
+    "id": "94079921-84b3-48d4-a483-8e7a4b4c76b4",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 5,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Surgery and radiotherapy might be considered. Nitrosourea regimens, temozolomide rechallenge and, with consideration of the country-​specific label, bevacizumab are options of pharmacotherapy but an impact on OS remains unproven. When available, recruitment into appropriate"
+  },
+  {
+    "id": "47afa34b-1e13-4e96-b95b-0d15fbe68b33",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] clinical trials should be considered. C: II; L: B. H3 K27M-​mutant diffuse midline glioma, WHO grade 4. This tumour type includes the majority of brainstem, thalamic and spinal diffuse gliomas in children and adults. Surgical options are limited and benefits from"
+  },
+  {
+    "id": "2e7402d6-1df0-47cd-ba71-e513061d3c43",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment options beyond radiotherapy have not been established because these tumours are rare and have not been studied in dedicated trials. In these tumours, the MGMT promoter is usually unmethylated. The prognosis of patients with this tumour type is poor. H3.3 G34-​mutant diffuse hemispheric glioma, WHO grade 4. These tumours mostly occur in adolescents and young adults and the MGMT promoter is more often methyl­ated than unmethylated122. These tumours were pre­viously classified as IDH-​wild-​type glioblastomas and, thus, a reasonable"
+  },
+  {
+    "id": "96b9dacf-fd51-4d73-b105-9511e0aa03f6",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatments. Steroids should not be given to treat asymptomatic or minimally symptomatic oedema and should be tapered as soon as possible, considering their unfavourable safety profile upon long-​term admin- istration. Furthermore, steroid use has been shown to be a negative prognostic factor for OS in patients with glio- blastoma from three separate large cohorts123 and might interfere with the efficacy of radiotherapy, chemotherapy and immunotherapy. evidence-Based guidelines | 183 Furthermore, we advocate against the use of any"
+  },
+  {
+    "id": "6188531c-1807-4c1c-b3ab-aeffb4ca2915",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | clinical] clinical benefit of this prac- tice has not been established. Several chemotherapy regimens commonly used to treat other tumour types, including irinotecan and platinum compounds, are known not to be active against gliomas and should therefore not be used in this setting. Given the poor outcomes of many patients with diffuse gliomas, new"
+  },
+  {
+    "id": "8a923c3d-8b32-4118-bc78-99cb975838fd",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial is discour- aged. Examples include the cocktail of repurposed drugs referred to as CUSP9, cannabinoids, methadone, sulfasalazine and valproate (except for seizure control)."
+  },
+  {
+    "id": "555bee06-19aa-4d0b-96f0-256167b6b7e0",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | treatment] treatments should be delivered locally or at a specialized centre and in inpatient or outpatient settings as well as to determine which neurorehabil- itation measures would be useful. Local and national guidelines as well as EANO guidelines provide further guidance. Guidelines reflect knowledge and consensus at a given time; information on future updates will be posted on the EANO website. For many of the newly defined disease entities in the latest WHO classifica- tion, data on specific"
+  },
+  {
+    "id": "f69a449f-8860-4882-bb90-9bf230808b07",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials to these novel entities remains challenging. Well-​designed, molecularly enriched RCTs are necessary to substantiate some of the"
+  },
+  {
+    "id": "1dc6c4ea-7bc6-495f-9966-0750db6822ca",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations of the present guidelines. Published online 8 December 2020 1. Louis, D. N., Ohgaki, H., Wiestler, O. D. & Cavenee, W. K. (eds) World Health Organization Histological Classification of Tumors of the Central Nervous System (International Agency for Research on Cancer, 2016) 2. Brat, D"
+  },
+  {
+    "id": "288dc9a5-0bd5-4033-a62d-627b15fc1573",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . Brat, D. J. et al. cIMPACT-​NOW update 3: recommended diagnostic criteria for ‘Diffuse astrocytic glioma, IDH-​wildtype, with molecular features of glioblastoma, WHO grade IV’. Acta Neuropathol. 136, 805–810 . 3. Brat, D. J. et al"
+  },
+  {
+    "id": "5472bcf3-d8e0-4ff6-8844-17a4fa0cfbc7",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[gliome | recommendations] . 136, 805–810 . 3. Brat, D. J. et al. cIMPACT-​NOW update 5: recommended grading criteria and terminologies for IDH-​mutant astrocytomas. Acta Neuropathol. 139, 603–608 . 4. Louis, D. N. et al. cIMPACT-​NOW update 6: new entity and diagnostic principle"
+  },
+  {
+    "id": "dad9a249-9b8a-4f25-ad4a-2c01402373e9",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations of the cIMPACT-​Utrecht meeting on future CNS tumor classification and grading. Brain Pathol. 30, 844–856 . 5. Weller, M. et al. European association for neuro-​ oncology (EANO) guideline on the"
+  },
+  {
+    "id": "63d84dd7-562c-4a38-a1bc-7cd6c87f4f7e",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment of adult astrocytic and oligodendroglial gliomas. Lancet Oncol. 18, e315–e329 . 6. Brainin, M. et al. Guidance for the preparation of neurological"
+  },
+  {
+    "id": "b88bb46a-30b5-4088-936a-770ab9c81fb1",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[gliome | recommendations] recommendations 2004. Eur. J. Neurol. 11, 577–581 . 7. Ostrom, Q. T. et al. CBTRUS statistical report: primary brain and other central nervous system tumors diagnosed in the United States in 2012-2016. Neuro-​Oncology 21 (Suppl. 5), v1–v100 . 8. Rice, T. et al"
+  },
+  {
+    "id": "8efbf0f2-f4a4-4779-ab0a-d1917710777b",
+    "tumor_type": "gliome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[gliome | recommendations] . 5), v1–v100 . 8. Rice, T. et al. Understanding inherited genetic risk of adult glioma - a review. Neurooncol. Pract. 3, 10–16 . 9. Posti, J. P. et al. Presenting symptoms of glioma in adults. Acta Neurol. Scand. 131, 88–93 . 10. Rasmussen, B. K. et al."
+  },
+  {
+    "id": "e9724f86-ec0f-483d-a3f7-0188e4ffa554",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical characteristics, symptoms, and predictors of glioma patients grade I-​IV in the the danish neuro-​oncology registry. J. Neurooncol. 135, 571–579 . 11. Peeters, M. C. M. et al. Prediagnostic symptoms and signs of adult glioma: the patients’ view. J. Neurooncol. 146, 293–301 . 12. Pace, A. et al. Determining medical decision-​making capacity in brain tumor patients: why and how? Neurooncol. Pract. npaa040 . 13. Nayak, L. et al"
+  },
+  {
+    "id": "70654159-2f8c-4294-856f-e091120f2703",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Pract. npaa040 . 13. Nayak, L. et al. The neurologic assessment in neuro-​ oncology (NANO) scale: a tool to assess neurologic function for integration into the response assessment in neuro-​oncology (RANO) criteria. Neuro-​Oncology 19, 625–635 . 14. van den Bent, M. J. et al. Bevacizumab and temozolomide in patients with first recurrence of WHO grade II and III glioma, without 1p/19q co-​deletion (TAVAREC): a randomised controlled phase 2 EORTC trial. Lancet Oncol. 19, 1170–1179 . 15"
+  },
+  {
+    "id": "14e2c11c-91af-4890-bb6d-00ed16fd9591",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Lancet Oncol. 19, 1170–1179 . 15. Folstein, M. F., Folstein, S. E. & McHugh, P. R. ‘Mini-​mental state’. A practical method for grading the cognitive state of patients for the clinician. J. Psychiatr. Res. 12, 189–198 . 16. Nasreddine, Z. S. et al. The montreal cognitive assessment, MoCA: a brief screening tool for mild cognitive impairment. J. Am. Geriatr. Soc. 53, 695–699 . 17. Ellingson, B. M., Wen, P. Y. & Cloughesy, T. F"
+  },
+  {
+    "id": "8b6eb9d3-b4e9-47cc-9ca1-2f0aed9b742e",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | clinical] . J. Am. Geriatr. Soc. 53, 695–699 . 17. Ellingson, B. M., Wen, P. Y. & Cloughesy, T. F. modified criteria for radiographic response assessment in glioblastoma"
+  },
+  {
+    "id": "3fecf27a-1030-4b0a-bbf7-d6e309a7e36d",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials. Neurotherapeutics 14, 307–320 . 18. Albert, N. L. et al. Response assessment in neuro-​ oncology working group and european association for neuro-​oncology"
+  },
+  {
+    "id": "bbc51444-38f9-4273-94a0-1f52a5e95f76",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment and follow-​up. Ann. Oncol. 10.1093/annonc/mdx221 . 21. Williams, M., Treasure, P., Greenberg, D., Brodbelt, A. & Collins, P. Surgeon volume and 30 day mortality for brain tumours in England. Br. J. Cancer 115, 1379–1382 . 22. Eigenbrod, S. et al. Molecular stereotactic biopsy technique improves diagnostic accuracy and enables personalized"
+  },
+  {
+    "id": "5c0d00f7-99be-4cbc-a7f0-6a1ee0e4f826",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment strategies in glioma patients. Acta Neurochir. 156, 1427–1440 . 23. Hamisch, C. A. et al. Frame-​based stereotactic biopsy of deep-​seated and midline structures in 511 procedures: feasibility, risk profile, and diagnostic yield. Acta Neurochir. 161, 2065–2071 . 24. Grasbon-​Frodl, E. M. et al. Intratumoral homogeneity of MGMT promoter hypermethylation as demonstrated in serial stereotactic specimens from anaplastic astrocytomas and glioblastomas. Int. J. Cancer 121, 2458–2464 . 25. Millesi, M. et al"
+  },
+  {
+    "id": "9c576476-2fb6-43be-a215-46e605edc8ff",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Int. J. Cancer 121, 2458–2464 . 25. Millesi, M. et al. Is intraoperative pathology needed if 5-aminolevulinic-​acid-induced tissue fluorescence is found in stereotactic brain tumor biopsy? Neurosurgery 86, 366–373 . 26. Shirahata, M. et al. Novel, improved grading system(s) for IDH-​mutant astrocytic gliomas. Acta Neuropathol. 136, 153–166 . 27. Banan, R. et al. Infratentorial IDH-​mutant astrocytoma is a distinct subtype. Acta Neuropathol. 140, 569–581 . 28. Reinhardt, A. et al. Tumors diagnosed as cerebellar glioblastoma comprise distinct molecular entities. Acta Neuropathol. Commun"
+  },
+  {
+    "id": "8d80687b-10bf-4a7c-8923-801fbabe9a58",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Acta Neuropathol. Commun. 7, 163 . 29. Appay, R. et al. CDKN2A homozygous deletion is a strong adverse prognosis factor in diffuse malignant IDH-​mutant gliomas. Neuro-​Oncology 21, 1519–1528 . 30. Tesileanu, C. M. S. et al. Survival of diffuse astrocytic glioma, IDH1/2 wildtype, with molecular features of glioblastoma, WHO grade IV: a confirmation of the cIMPACT-​NOW criteria. Neuro-​Oncology 22, 515–523 . 31. Reuss, D. E. et al. Adult IDH wild type astrocytomas biologically and"
+  },
+  {
+    "id": "3f6a98fc-29e2-4f5a-8f49-3e2718639991",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinically resolve into other tumor entities. Acta Neuropathol. 130, 407–417 . 32. Wick, W. et al. Prognostic or predictive value of MGMT promoter methylation in gliomas depends on IDH1 mutation. Neurology 81, 1515–1522 . 33. Bady, P., Delorenzi, M. & Hegi, M. E. Sensitivity analysis of the MGMT-​STP27 model and impact of genetic and epigenetic context to predict the MGMT methylation status in gliomas and other tumors. J. Mol. Diagn. 18, 350–361 . 34. Preusser, M. et al"
+  },
+  {
+    "id": "8fee0d9f-0554-41c5-b50a-0a24296cee03",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . J. Mol. Diagn. 18, 350–361 . 34. Preusser, M. et al. Anti-​O6-methylguanine-​ methyltransferase (MGMT) immunohistochemistry in glioblastoma multiforme: observer variability and lack of association with patient survival impede its use as"
+  },
+  {
+    "id": "59e6764e-39ed-483f-ac94-34418d5ea837",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical biomarker. Brain Pathol. 18, 520–532 . 35. Sahm, F. et al. Next-​generation sequencing in routine brain tumor diagnostics enables an integrated"
+  },
+  {
+    "id": "756344e7-76ed-4ba1-a01a-09c9402c079f",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] diagnosis and identifies actionable targets. Acta Neuropathol. 131, 903–910 . 36. Zacher, A. et al. Molecular diagnostics of gliomas using next generation sequencing of a glioma-​tailored gene panel. Brain Pathol. 27, 146–159 . 37. Capper, D. et al. DNA methylation-​based classification of central nervous system tumours. Nature 555, 469–474 . 38. Ferguson, S. D. et al. Targetable gene fusions associate with the IDH wild-​type astrocytic lineage in adult gliomas. J. Neuropathol. Exp. Neurol. 77, 437–442 . 39. Stichel, D. et al"
+  },
+  {
+    "id": "2ad76688-f7f1-483b-8d80-7ab1801658e1",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . J. Neuropathol. Exp. Neurol. 77, 437–442 . 39. Stichel, D. et al. Routine RNA sequencing of formalin-​fixed paraffin-​embedded specimens in neuropathology diagnostics identifies diagnostically and therapeutically relevant gene fusions. Acta Neuropathol. 138, 827–835 . 40. Stummer, W. et al. Fluorescence-​guided surgery with 5-aminolevulinic acid for resection of malignant glioma: a randomised controlled multicentre phase III trial. Lancet Oncol. 7, 392–401 . 41. De Witt Hamer, P. C., Robles, S. G., Zwinderman, A. H., Duffau, H. & Berger, M. S"
+  },
+  {
+    "id": "b0950a4d-968f-4fdc-b09d-459b8d10c23c",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . 7, 392–401 . 41. De Witt Hamer, P. C., Robles, S. G., Zwinderman, A. H., Duffau, H. & Berger, M. S. Impact of intraoperative stimulation brain mapping on glioma surgery outcome: a meta-​analysis. J. Clin. Oncol. 30, 2559–2565 . 42. Brennum, J., Maier, C. M., Almdal, K., Engelmann, C. M. & Gjerris, M. Primo non nocere or maximum survival in grade 2 gliomas? A medical ethical question. Acta Neurochir. 157, 155–164 . 43. Gulati, S., Jakola, A. S., Nerland, U. S., Weber, C. & Solheim, O"
+  },
+  {
+    "id": "9fd5a6e4-0245-482b-8fe2-738a0dd95afa",
+    "tumor_type": "gliome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | diagnosis] . 157, 155–164 . 43. Gulati, S., Jakola, A. S., Nerland, U. S., Weber, C. & Solheim, O. The risk of getting worse: surgically evidence-Based guidelines 184 | March 2021 | acquired deficits, perioperative complications, and functional outcomes after primary resection of glioblastoma. World Neurosurg. 76, 572–579 . 44. Bette, S. et al. Patterns and time dependence of unspecific enhancement in postoperative magnetic resonance"
+  },
+  {
+    "id": "b3c06fe7-e2fa-4e2a-a1e2-67362eccb28b",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical, radiological, and molecular analysis. Neuro-​Oncology 20, 103–112 . 48. Press, R. H. et al. Optimal timing of chemoradiotherapy after surgical resection of glioblastoma: Stratification by validated prognostic classification. Cancer 126, 3255–3264 . 49. Beiko, J. et al. IDH1 mutant malignant astrocytomas are more amenable to surgical resection and have a survival benefit associated with maximal surgical resection. Neuro-​Oncology 16, 81–91 . 50. Walker, M. D. et al"
+  },
+  {
+    "id": "f51a562c-f02c-4dea-aeaf-63bb0cdea701",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. J. Neurosurg. 49, 333–343 . 51. Keime-​Guibert, F. et al. Radiotherapy for glioblastoma in the elderly. N. Engl. J. Med. 356, 1527–1535 . 52. Breen, W. G. et al. Final report from Intergroup NCCTG 86-72-51 (Alliance): a phase III randomized"
+  },
+  {
+    "id": "1ea30fc9-6692-4968-9cac-704d89344890",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial of high-​dose versus low-​dose radiation for adult low-​grade glioma. Neuro-​Oncology 22, 830–837 . 53. Khan, L. et al. External beam radiation dose escalation for high grade glioma. Cochrane Database Syst. Rev. 5, CD011475 . 54. Roa, W. et al. Abbreviated course of radiation therapy in older patients with glioblastoma multiforme: a prospective randomized"
+  },
+  {
+    "id": "d96d0425-582d-4f4c-bbe0-ed7e028b89c9",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. J. Clin. Oncol. 22, 1583–1588 . 55. Niyazi, M. et al. ESTRO-​ACROP guideline ‘target delineation of glioblastomas’. Radiother. Oncol. 118, 35–42 . 56. Harrabi, S. B. et al. Dosimetric advantages of proton therapy over conventional radiotherapy with photons in young patients and adults with low-​grade glioma. Strahlenther. Onkol. 192, 759–769 . 57. Malouff, T. D., Peterson, J. L., Mahajan, A. & Trifiletti, D. M. Carbon ion radiotherapy in the"
+  },
+  {
+    "id": "d21d713d-f2ed-4f74-a15b-9f658bce2820",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment of gliomas: a review. J. Neurooncol. 145, 191–199 . 58. Nachbichler, S. B. & Kreth, F.-W. Brachytherapy of intracranial gliomas. Prog. Neurol. Surg. 31, 72–86 . 59. Stupp, R. et al. Radiotherapy plus concomitant and adjuvant temozolomide for glioblastoma. N. Engl. J. Med. 352, 987–996 . 60. Weller, M. & Le Rhun, E. How did lomustine become standard of care in recurrent glioblastoma? Cancer Treat. Rev. 87, 102029 . 61. Brem, H. et al. Placebo-​controlled trial of safety and efficacy of intraoperative controlled delivery by biodegradable polymers of chemotherapy for recurrent gliomas"
+  },
+  {
+    "id": "77d06057-4a49-4cf1-93a5-50bd9c0c04f4",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] Treatment Group. Lancet 345, 1008–1012 . 62. Westphal, M. et al. A phase 3 trial of local chemotherapy with biodegradable carmustine (BCNU) wafers (Gliadel wafers) in patients with primary malignant glioma. Neuro-​Oncology 5, 79–88 . 63. Wen, P. Y. et al. Glioblastoma in adults: a Society for Neuro-​Oncology (SNO) and European Society of Neuro-​Oncology (EANO) consensus review on current"
+  },
+  {
+    "id": "5f484ebc-5056-4594-8187-796404549bd6",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trials. Neuro-​Oncology 17, 1188–1198 . 72. Gui, C., Lau, J. C., Kosteniuk, S. E., Lee, D. H. & Megyesi, J. F. Radiology reporting of low-​grade glioma growth underestimates tumor expansion. Acta Neurochir. 161, 569–576 . 73. Zikou, A. et al. Radiation necrosis, pseudoprogression, pseudoresponse, and tumor recurrence:"
+  },
+  {
+    "id": "e682b7a9-8907-4204-b5d1-456bbb974bd5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical outcomes by molecular subtype in a phase II study of adjuvant temozolomide. Neuro-​Oncology 19, 242–251 . 77. Rudà, R. et al. Efficacy of initial temozolomide for high-​risk low grade gliomas in a phase II AINO (Italian Association for Neuro-​Oncology) study: a post-​hoc analysis within molecular subgroups of WHO 2016. J. Neurooncol. 145, 115–123 . 78. Wick, W. et al"
+  },
+  {
+    "id": "8c415a92-9065-4ecb-b9bc-0911a930935e",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . J. Neurooncol. 145, 115–123 . 78. Wick, W. et al. NOA-04 randomized phase III trial of sequential radiochemotherapy of anaplastic glioma with procarbazine, lomustine, and vincristine or temozolomide. J. Clin. Oncol. 27, 5874–5880 . 79. Cairncross, G. et al. Phase III trial of chemoradiotherapy for anaplastic oligodendroglioma: long-​term"
+  },
+  {
+    "id": "9adff64a-81e9-4545-a736-92b5369272da",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] ClinicalTrials.gov . 84. Jakola, A. S. et al. Surgical resection versus watchful waiting in low-​grade gliomas. Ann. Oncol. 28, 1942–1948 . 85. van den Bent, M. J. et al. Long-​term efficacy of early versus delayed radiotherapy for low-​grade astrocytoma and oligodendroglioma in adults: the EORTC 22845 randomised trial. Lancet 366, 985–990 . 86. Baumert, B. G. et al"
+  },
+  {
+    "id": "fb5fad02-3632-498a-9fcd-e51f6333ff0a",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Lancet 366, 985–990 . 86. Baumert, B. G. et al. Temozolomide chemotherapy versus radiotherapy in high-​risk low-​grade glioma (EORTC 22033-26033): a randomised, open-​label, phase 3 intergroup study. Lancet Oncol. 17, 1521–1532 . 87. Bell, E. H. et al. Comprehensive genomic analysis in NRG oncology/RTOG 9802: A phase III trial of radiation versus radiation plus procarbazine, lomustine (CCNU), and vincristine in high-​risk low-​grade glioma. J. Clin. Oncol. 38, 3407–3417 . 88. van den Bent, M"
+  },
+  {
+    "id": "b8f72f40-8d48-465c-b70f-b0cf93efa20a",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment with concurrent and adjuvant temozolomide for 1p/19q non-​co-deleted anaplastic glioma: a phase 3, randomised, open-​label intergroup study. Lancet . 89. van den Bent, M. et al. ACTR-11. Second interim and 1st molecular analysis of the EORTC randomized phase III intergroup CATNON trial on concurrent and adjuvant temozolomide in anaplastic glioma without 1p/19q codeletion. Neuro-​Oncology 21, vi14–vi14 . 90. Yung, W. K. et al. Multicenter phase II trial of temozolomide in patients with anaplastic astrocytoma or anaplastic oligoastrocytoma at first relapse. Temodal Brain Tumor Group. J"
+  },
+  {
+    "id": "2576230b-35a7-461a-a999-898b69c9f561",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Temodal Brain Tumor Group. J. Clin. Oncol. 17, 2762–2771 . 91. Brada, M. et al. Temozolomide versus procarbazine, lomustine, and vincristine in recurrent high-​grade glioma. J. Clin. Oncol. 28, 4601–4608 . 92. Vuorinen, V., Hinkka, S., Färkkilä, M. & Jääskeläinen, J. Debulking or biopsy of malignant glioma in elderly people - a randomised study. Acta Neurochir. 145, 5–10 . 93. Roa, W. et al. International atomic energy agency randomized phase III study of radiation therapy in elderly and/or frail patients with newly diagnosed glioblastoma multiforme. J. Clin. Oncol. 33, 4145–4150 . 94"
+  },
+  {
+    "id": "3117f427-b3c5-4b6e-b054-0109909dbff7",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | treatment] . J. Clin. Oncol. 33, 4145–4150 . 94. Perry, J. R. et al. Short-​course radiation plus temozolomide in elderly patients with glioblastoma. N. Engl. J. Med. 376, 1027–1037 . 95. Hegi, M. E. et al. MGMT gene silencing and benefit from temozolomide in glioblastoma. N. Engl. J. Med. 352, 997–1003 . 96. Wick, W. et al. Temozolomide chemotherapy alone versus radiotherapy alone for malignant astrocytoma in the elderly: the NOA-08 randomised, phase 3 trial. Lancet Oncol. 13, 707–715 . 97. Wick, A. et al"
+  },
+  {
+    "id": "55596b9e-573e-4dda-93fb-e355a6477d08",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Lancet Oncol. 13, 707–715 . 97. Wick, A. et al. Superiority of temozolomide over radiotherapy for elderly patients with RTK II methylation class, MGMT promoter-​methylated malignant astrocytoma. Neuro-​Oncology . 98. Malmström, A. et al. Temozolomide versus standard 6-week radiotherapy versus hypofractionated radiotherapy in patients older than 60 years with glioblastoma: the Nordic randomised, phase 3 trial. Lancet Oncol. 13, 916–926 . 99. Weller, M"
+  },
+  {
+    "id": "04da5d4d-d375-4dc6-96fa-f0a8fdf74b89",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[gliome | treatment] . Lancet Oncol. 13, 916–926 . 99. Weller, M. Where does O6 -methylguanine DNA methyltransferase promoter methylation assessment place temozolomide in the future standards of care for glioblastoma? Cancer 124, 1316–1318 . 100. US National Library of Medicine."
+  },
+  {
+    "id": "2ceca1a9-dff1-4809-8857-409fb19db7a4",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] ClinicalTrials.gov . 101. Stupp, R. et al. Effect of tumor-​treating fields plus maintenance temozolomide vs maintenance temozolomide alone on survival in patients with glioblastoma: a randomized"
+  },
+  {
+    "id": "22ccbf13-5c8e-4313-bfcf-e7bc7fbb5242",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment with tumor-​treating fields on health-​related quality of life of patients with newly diagnosed glioblastoma: a secondary analysis of a randomized"
+  },
+  {
+    "id": "3aadcc6c-530c-40c1-ae72-cfe40e713c7b",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. JAMA Oncol. 4, 495–504 . 103. Wick, W. TTFields: where does all the skepticism come from? Neuro-​Oncology 18, 303–305 . 104. Bernard-​Arnoux, F. et al. The cost-​effectiveness of tumor-​treating fields therapy in patients with newly diagnosed glioblastoma. Neuro-​Oncology 18, 1129–1136 . 105. Gilbert, M. R. et al. Dose-​dense temozolomide for newly diagnosed glioblastoma: a randomized phase III"
+  },
+  {
+    "id": "c2d65188-2aed-47a4-8ea9-d4a1585b9b98",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. J. Clin. Oncol. 31, 4085–4091 . 106. Balana, C. et al. A phase II randomized, multicenter, open-​label trial of continuing adjuvant temozolomide beyond six cycles in patients with glioblastoma (GEINO 14-01). Neuro-​Oncology 10.1093/neuonc/noaa107 . 107. Herrlinger, U. et al"
+  },
+  {
+    "id": "9ae29b12-9c90-47ad-9455-7db1c0f12b2a",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Neuro-​Oncology 10.1093/neuonc/noaa107 . 107. Herrlinger, U. et al. Lomustine-​temozolomide combination therapy versus standard temozolomide therapy in patients with newly diagnosed glioblastoma with methylated MGMT promoter (CeTeG/NOA-09): a randomised, open-​label, phase 3 trial. Lancet 393, 678–688 . 108. Chinot, O. L. et al. Bevacizumab plus radiotherapy-​ temozolomide for newly diagnosed glioblastoma. N. Engl. J. Med. 370, 709–722 . 109. Gilbert, M. R., Sulman, E. P. & Mehta, M. P"
+  },
+  {
+    "id": "e6131045-30dc-4753-bd51-79ee841a9dbc",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . N. Engl. J. Med. 370, 709–722 . 109. Gilbert, M. R., Sulman, E. P. & Mehta, M. P. Bevacizumab for newly diagnosed glioblastoma. N. Engl. J. Med. 370, 2048–2049 . 110. Wirsching, H.-G. et al. Bevacizumab plus hypofractionated radiotherapy versus radiotherapy alone in elderly patients with glioblastoma: the evidence-Based guidelines | 185 randomized, open-​label, phase II ARTE trial. Ann. Oncol. 29, 1423–1430 . 111. Weller, M. et al"
+  },
+  {
+    "id": "52274f6b-adeb-4d7e-889c-0c0ab26073fe",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | clinical] . Ann. Oncol. 29, 1423–1430 . 111. Weller, M. et al. Rindopepimut with temozolomide for patients with newly diagnosed, EGFRvIII-​expressing glioblastoma (ACT IV): a randomised, double-​blind, international phase 3 trial. Lancet Oncol. 18, 1373–1385 . 112. Suchorska, B. et al. Complete resection of contrast-​ enhancing tumor volume is associated with improved survival in recurrent glioblastoma-​"
+  },
+  {
+    "id": "5dc54345-a0cd-4d6d-b208-aa36122e34f5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical practice guideline. J. Neurooncol. 118, 489–499 . 114. Tsien, C. et al. ACTR-32. NRG ONCOLOGY RTOG 1205: randomized phase II trial of concurrent bevacizumab and re-​irradiation vs. bevacizumab alone as"
+  },
+  {
+    "id": "23668d3b-db43-46ec-a9cb-032dfc275551",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | treatment] treatment for recurrent glioblastoma. Neuro-​Oncology 21, vi20–vi20 . 115. Batchelor, T. T. et al. Phase II study of cediranib, an oral pan-​vascular endothelial growth factor receptor tyrosine kinase inhibitor, in patients with recurrent glioblastoma. J. Clin. Oncol. 28, 2817–2823 . 116. Becker Buxton, M. et al. GBM AGILE: A global, phase II/III adaptive platform trial to evaluate multiple regimens in newly diagnosed and recurrent glioblastoma. J. Clin. Oncol. JCO.2020.38.15_suppl.TPS2579 . 117. Perry, J. R. et al"
+  },
+  {
+    "id": "6fb39c81-cdcc-43a2-bafa-9033c70574c7",
+    "tumor_type": "gliome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | treatment] . J. Clin. Oncol. JCO.2020.38.15_suppl.TPS2579 . 117. Perry, J. R. et al. Phase II trial of continuous dose-intense temozolomide in recurrent malignant glioma: RESCUE study. J. Clin. Oncol. 28, 2051–2057 . 118. Weller, M. et al. MGMT promoter methylation is a strong prognostic biomarker for benefit from dose-​ intensified temozolomide rechallenge in progressive glioblastoma: the DIRECTOR trial. Clin. Cancer Res. 21, 2057–2064 . 119. Reardon, D. A. et al. Effect of nivolumab vs bevacizumab in patients with recurrent glioblastoma: the CheckMate 143 phase 3 randomized"
+  },
+  {
+    "id": "26d28ebf-1497-4f7a-b4ad-0d70774ae8c7",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] clinical trial. JAMA Oncol. 2020.1024 . 120. Stupp, R. et al. NovoTTF-100A versus physician’s choice chemotherapy in recurrent glioblastoma: a randomised phase III trial of a novel"
+  },
+  {
+    "id": "3928310c-037e-418c-81d5-e380fcd3cf2c",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[gliome | clinical] ClinicalTrials.gov . Author contributions M.W. wrote the first draft of the manuscript. All other authors reviewed the draft and approved the final version of the manuscript. Competing interests M.W. reports grants and personal fees from Abbvie, Merck (EMD) and MSD, grants from Adastra, Dracen and Novocure, personal fees from Basilea, BMS, Celgene, Medac, Nerviano Medical Sciences, Orbus, Roche and Tocagen. M.vdB"
+  },
+  {
+    "id": "0a51e810-32e1-4a9c-bfaa-ec4c4e66faf2",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[gliome | clinical] . M.vdB. reports personal fees from Abbvie, Agios, Bayer, Carthera, Genenta, Karyopharm and Nerviano Medical Sciences. M.Preusser reports grants and personal fees from Abbvie, Daiichi Sankyo, GlaxoSmithKline and MSD, grants from Böhringer Ingelheim, Bristol Myers Squibb, Novocure and Roche, and personal fees from AstraZeneca, Bayer, BMJ Journals, BMS, CMC Contrast, Gerson Lehrman Group, Lilly, Medahead, MedMedia, Mundipharma, Novartis, Roche, Sanofi and Tocagen. E.L.R"
+  },
+  {
+    "id": "561f7fe5-c79a-4f67-bdc4-289e693fa9c5",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[gliome | clinical] . E.L.R. reports personal fees from Abbvie, Daiichy Sankyo and Tocagen. J.C.T. reports personal fees from BrainLab and Carthera. M.B. reports grants and personal fees from Novartis, grants from Siemens, and personal fees from B. Braun, Bayer, Boehringer Ingelheim, Grifols, Merck, Springer, Teva and Vascular Dynamics. C.B. reports personal fees from Celgene, Karyopharm, Lipopharma and Pharmamar, and other sup­port from Abbvie. O.C. reports personal fees and travel support from Abbvie. M.E.H"
+  },
+  {
+    "id": "037b32f5-09f1-40cf-8858-6fc71b226271",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[gliome | clinical] . O.C. reports personal fees and travel support from Abbvie. M.E.H. reports funding from Bristol Myers Squibb and Novocure. A.S.J. reports personal fees from INOMED. M.Pl. reports non-​financial support from Pfizer and Roche, personal fees and supply of reagents from Bayer, and personal fees from Affiris, Apogenix and Novartis. In addition, M"
+  },
+  {
+    "id": "c3d3a8e6-e94f-4022-8317-0873077b45e8",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[gliome | clinical] . S.S. reports personal fees from Hox Therapeutics and Tocagen and personal fees and support of reagents from Abbvie. M.S. reports other support from GE Healthcare and Parexel. A.vD. receives royalties for the diag- nostic use of IDH1 R132H mutant-​specific antibody H09; all terms are being managed by the German Cancer Research Center in accordance with its conflict of interest policies. R.S. reports personal fees from AstraZeneca, EISAI, Merck and Puma Biotechnologies. G.R"
+  },
+  {
+    "id": "ff706a7a-7470-47fe-bf28-62de87b12aed",
+    "tumor_type": "gliome",
+    "section": "clinical",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[gliome | clinical] . R.S. reports personal fees from AstraZeneca, EISAI, Merck and Puma Biotechnologies. G.R. reports personal fees from Abbvie. G.M., L.D., P.F., R.R., M.J.B.T., M.W. and W.W. declare no competing interests. Funding The preparation of these evidence- based guidelines was not funded. The members of the task force did not receive compensation for their participation. Peer review information M. Prados, N"
+  }
+]

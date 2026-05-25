@@ -1,0 +1,1 @@
+DEFAULT_PIXEL_SPACING = [1.0, 1.0]  # mm

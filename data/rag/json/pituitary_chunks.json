@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "cdfe7d60-1645-4bde-a792-5f6af4fc0d0c",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations aimed at optimizing care for CYP in the first-ever comprehensive consensus guideline to cover the care of CYP with pituitary adenoma. Part 2 of this consensus guideline details 57"
+  },
+  {
+    "id": "bd950683-5343-4aeb-88e9-017522edbcd2",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations for paediatric patients with prolactinomas, Cushing disease, growth hormone excess causing gigantism and acromegaly,"
+  },
+  {
+    "id": "5126429a-e94b-46f8-9bbf-21597c15e432",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically non-functioning adenomas, and the rare TSHomas. Compared with adult patients with pituitary adenomas, we highlight that, in the CYP group, there is a greater proportion of functioning tumours, including macroprolactinomas, greater likelihood of underlying genetic disease, more corticotrophinomas in boys aged under 10 years than in girls and difficulty of peri-pubertal"
+  },
+  {
+    "id": "e6ab5f56-1ee1-4de0-828f-f754a84d55be",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of growth hormone excess. Collaboration with pituitary specialists caring for adult patients, as part of commissioned and centralized multidisciplinary teams, is key for optimizing"
+  },
+  {
+    "id": "a22deef1-74f1-4f17-a749-de021b233f77",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical features. • Part 2: R1. Offer serum prolactin measurement in CYP present- ing with one or more of the following signs and symptoms: delayed puberty; galactorrhoea; visual field loss; growth or pubertal arrest; or girls with menstrual disturbance (strong recommendation, moderate-quality evidence). High serum levels of prolactin inhibit gonadotrophin secretion via inhibition of the hypothalamic hormone kisspeptin14"
+  },
+  {
+    "id": "b929e4ca-04ad-4589-9134-1c03c018b10f",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Paediat- ric patients with hyperprolactinaemia might therefore present with delayed (>2 standard deviations (SD) later than mean population age for sex) or arrested puberty, growth failure or short stature, pri- mary amenorrhoea, galactorrhoea, menstrual disturbance or second- ary amenorrhoea (in post-menarcheal girls)3,6. Boys might present with gynaecomastia as a result of hypogonadism. Mass effects, occur- ring more commonly in boys than girls, include headache and visual field loss15"
+  },
+  {
+    "id": "64741be8-78dc-4e14-8ec5-621bdd8d7271",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Obesity, gynaecomastia, constitutional delay in growth and puberty in boys, and menstrual disturbance in girls are common physiological variations that are very rarely caused by prolactinoma. However, the cost of measuring prolactin is offset by the benefits of an early"
+  },
+  {
+    "id": "39efae30-d549-4aca-8c5a-bd18a3427759",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] Diagnosis: biochemical evaluation. • Part 2: R2. In CYP with signs or symptoms of hyperprolactinae- mia, offer prolactin measurement in a single blood sample col- lected at any time of day (strong recommendation, high-quality evidence). • Part 2: R3. Consider investigating modestly elevated serum prolactin levels by serial measurements over time to exclude the effect of stress and prolactin pulsatility (moderate recommendation, low-quality evidence, Delphi 87%). A single prolactin measurement taken at any time of the day is sufficient to assess hyperprolactinaemia16,17"
+  },
+  {
+    "id": "6b8b50f8-89a4-4df0-9850-67ee986c92ea",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . As prolactin secretion also rises in response to stress, in patients with elevated baseline prol- actin (up to five times of the upper limit of normal18), sampling can be repeated on a different day with two or three samples at 20–60 min intervals, using an indwelling cannula, to differentiate stress-related hyperprolactinaemia from organic disease16,18. • Part 2: R4. The"
+  },
+  {
+    "id": "4e395208-0a40-4e1d-bf2d-6fda8bb3664a",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of hyperprolactinaemia in CYP requires age-specific and sex-specific prolactin reference ranges and the exclusion of confounding conditions such as hypothyroidism, renal and/or hepatic impairment, and use of medications that cause hyperprolactinaemia (strong recommendation, moderate-quality evidence). Serum prolactin concentrations vary with age and sex. They are highest in the first 2 years of life and fall to a nadir in mid-childhood, to rise again in adolescence when they are higher in girls than in boys"
+  },
+  {
+    "id": "f9be01f6-3827-49a4-95fc-da46830ce32f",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . Paediatric cohort studies of prolactinomas report diagnostic serum prolactin concentrations usually above 4,000 mU/l (188 µg/l)4,8,10, although lower levels can be seen in patients with microprolactinomas3. To rule out mixed prolactin and GH hypersecretion, age-dependent and sex-dependent insulin-like growth factor 1 (IGF1) evaluation should always accompany prolactin assessment in CYP with prolactinomas"
+  },
+  {
+    "id": "72bfdaf5-1edb-4813-aaaf-67275ac32ee9",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . Unexplained, persistently mildly or moderately elevated prolactin in blood samples taken after rest could be due to the stalk effect (discon- nection hyperprolactinaemia, pituitary stalk compression from mass lesions disrupting the dopaminergic inhibition of lactotroph cells)."
+  },
+  {
+    "id": "e430b86b-29d3-497e-a4d0-e7117bba6007",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations in this two-part consensus guideline were developed with Appraisal of Guidelines Research and Evaluation Instrument II (AGREE II)1 meth- odology between 2014 and 2022 to generate a best practice reference document of 74"
+  },
+  {
+    "id": "32dabd55-ba67-47d0-8d46-9b70e27a768e",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical care and thus health outcomes. Part 1 of this consensus guideline includes 17 general recommenda- tions on neuro"
+  },
+  {
+    "id": "b2b0130b-a07b-4b1f-a320-36b63bcb2508",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations included two or more interrelated statements) pertaining to each adenoma type in CYP: prolactinomas, Cushing disease, growth hormone (GH) excess causing gigantism and acromegaly,"
+  },
+  {
+    "id": "e005643a-12a0-4dc8-9a4c-79fbec557cd4",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically non-functioning pituitary adenomas (NFPAs), and thyroid stimulating hormone (TSH)-secreting adenomas (TSHomas) and we also mention the rare functioning gonadotroph adenomas (Supplementary Methodology For methodology, refer to Part 1 of this publication2, which includes the summary of the guideline development process and the literature review flowchart. The detailed evidence tables for Part 2 can be found in Supplementary"
+  },
+  {
+    "id": "93b04a4d-0d89-409a-8784-b8e240a476cc",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis is 12 months3,11. Of note, macroprolactinomas or giant prolactinomas, which can exert secondary mass effects that compromise growth, puberty and vision, also occur more frequently in CYP than in adults6,12. In a study of CYP with macroprolactinomas, 46% had overweight or obesity at"
+  },
+  {
+    "id": "04932d19-acf5-41a9-9744-494cc0003554",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis and, of these, 23% cited weight gain as one of the reasons for seeking medical advice10. A small percentage of paediatric prolactinomas are related to familial isolated pituitary adenoma or syndromic disease (multiple endocrine neo- plasia type 1 syndrome (MEN1), MEN1-like or phaeochromocytoma– paraganglioma-related pituitary disease), even without a known family history13. Therefore, genetic testing should be considered (see Part 1: R11 in ref. 2)"
+  },
+  {
+    "id": "a018c42a-2f67-4350-8221-7a54addabea9",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . Therefore, genetic testing should be considered (see Part 1: R11 in ref. 2). Consensus statement In adult patients with stalk effect, prolactin levels are reported above the normal range but not higher than 2,000 mU/l; 94 µg/l (ref. 19) or six times above the upper limit of normal18. Even if no corresponding symptoms of hyperprolactinaemia, hypopituitarism or a pituitary mass are observed, pituitary"
+  },
+  {
+    "id": "f3d6ff27-d05b-4bb1-bf8e-adb667000a75",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical hypothyroidism, and only in around 2% of euthyroid individuals21. Hyperprolactinaemia is reported in 30–65% of adult patients with chronic kidney disease due to increased prolactin secretion and reduced renal clearance22. Severe liver disease is also associated with hyperprolactinaemia in adults18. Intracranial hypotension can cause hyperprolactinaemia18. Although we could find no parallel data describing the prevalence of hyperprolac- tinaemia in these"
+  },
+  {
+    "id": "abb65154-f925-4781-bf16-a91c00db217a",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical scenarios in CYP, the Guideline Development Group (GDG)2 recommends the exclusion of confounding diseases. Up to 80% of patients with tetrahydrobiopterin deficiencies (a group of rare neurometabolic disorders characterized by insufficient synthe- sis of monoamine neurotransmitters, including dopamine) can have hyperprolactinaemia (10–30 fold elevation of prolactin), usually from the teenage years; development of a microprolactinoma has been also described in case reports23,24"
+  },
+  {
+    "id": "7527a7c9-5c30-4bfb-b3ce-920a4432b541",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | clinical] . While less likely in the CYP population, pregnancy should not be overlooked as a cause of hyperprolactinaemia18. Medications are one of the most common causes of hyper- prolactinaemia in adults through direct prolactin stimulatory pathways or by antagonizing inhibitory dopaminergic tone25. Medication-induced hyperprolactinaemia is also well described in CYP (Supplementary (for example, contraceptive pills) in causing mild elevation of prolactin is controversial. • Part 2: R5"
+  },
+  {
+    "id": "c8e1bcc3-2538-4495-bcce-edb963700144",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | clinical] . • Part 2: R5. Assess baseline macroprolactin levels where serum prolactin is found to be mildly or incidentally elevated (strong recommendation, low-quality evidence, GDG consensus). In addition to monomeric prolactin (23 kDa), dimeric (48–56 kDa) and polymeric (>100 kDa) forms (usually associated with an antibody) can circulate (‘macroprolactin’, which has low biological activity), with or without excess monomeric prolactin"
+  },
+  {
+    "id": "7fceb3fe-7dbf-4735-a47f-0c85f3eb519a",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[pituitary | clinical] . No routine assays distinguish between monomeric prolactin and macroprolactin; therefore, prompt and appropriate secondary analysis should be undertaken to detect the possible presence of macroprolactin in the initial investigation of asymptomatic CYP with hyperprolactinaemia26,27"
+  },
+  {
+    "id": "bc87edc1-3094-49eb-b7f7-a71cc7126fdf",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . In large retrospective cohorts of adults with hyperprolactinaemia, macroprolactinaemia was present in 10–40% of individuals with hyperprolactinaemia17,26,27, 20% of whom had galactorrhoea, 45% oligo-amenorrhoea and 20% pituitary adenomas. Few patients with macroprolactinaemia are reported in the paediatric literature. In a cohort of five patients aged 11–18 years with an incidental finding of hyperprolactinaemia due to macroprolactinaemia, none developed"
+  },
+  {
+    "id": "57c55a2e-e827-46e5-90ea-b6b9796be34b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical features of prolactin excess during an observa- tion period ranging from 3 months to 8 years28. In another report, one of six CYP with macroprolactinaemia was asymptomatic; the other five had either headache, menstrual disturbance, short stature, increased hair growth or early puberty. Four of those with symptoms underwent pituitary MRI and a microadenoma was identified in two (one with headache and one with oligomenorrhoea)29. Given these data and the current widespread"
+  },
+  {
+    "id": "40b6c556-5f9f-4b7f-9f60-88d5b05d4874",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical practice6, the GDG strengthened R5. • Part 2: R6. Perform serial dilutions of serum for prolactin measurement in CYP with large pituitary lesions and normal or mildly elevated prolactin levels (strong recommendation, moderate-quality evidence). Serum prolactin levels directly correlate with prolactinoma size and are important markers of"
+  },
+  {
+    "id": "d226f399-d572-4835-93bc-0ee7648dfb64",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment response. Based on adult data, approximately 5% of patients with macroprolactinomas and a para- doxically modest serum concentration of hyperprolactinaemia have grossly elevated prolactin concentrations following serum dilution30. When prolactin is measured in two-site immunoradiometric assays, very high concentrations of prolactin could saturate the signalling antibody, making it less available for binding to the coupling antibody, resulting in artificially low measurements16. This phenomenon has been described as the ‘high-dose hook effect’30 and is well recognized"
+  },
+  {
+    "id": "a411f9ef-2e43-4bc1-b54d-012ad0dcb902",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . This phenomenon has been described as the ‘high-dose hook effect’30 and is well recognized. Some prolactin assay manufacturers have put specific mitigating fac- tors in place, such as large linear ranges or automatic dilution steps, in many modern assays. However, the potential remains for this effect to be a source of anomalous"
+  },
+  {
+    "id": "b116f40d-ff53-4a33-b822-63c4246ae4dd",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical biochemist to request manual dilution is advised when a discrepancy exists between a large pituitary adenoma on"
+  },
+  {
+    "id": "5df48446-83c1-4c17-988b-c4927ed99a27",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment. • Part 2: R7. In CYP with prolactinoma, offer a dopamine ago- nist as first-line therapy to reduce serum prolactin concen- trations and induce tumour shrinkage; cabergoline is the dopamine agonist of choice given its superior effectiveness and lower adverse effect profile (strong recommendation, moderate-quality evidence). • Part 2: R8"
+  },
+  {
+    "id": "86f35431-90fd-4ee2-81f5-595147336f6b",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . • Part 2: R8. In CYP with prolactinoma, offer cabergoline as first-line therapy, even in the presence of visual disturbance and pituitary apoplexy, while carefully monitoring for any deterioration in vision, pituitary function or general status (strong recommendation, low-quality evidence, Delphi 100%). Dopamine agonists reduce pituitary-origin hyperprolactinaemia of any cause18"
+  },
+  {
+    "id": "9162d963-4d64-462b-a0fa-5018dc83aca9",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Dopamine agonists reduce pituitary-origin hyperprolactinaemia of any cause18. In adults with prolactinoma, dopamine agonists induce normalization of the prolactin level (median: 68% of patients; range: 40–100%), tumour shrinkage (62%; 20–100%), resolution of visual field defects (67%; 33–100%), normalization of menses (78%; 40–100%), fertil- ity (53%; 10–100%) and sexual function (67%; 6–100%), and resolution of galactorrhoea (86%; 33–100%)11,32,33. In both adults and CYP with prolac- tinoma, cabergoline is the dopamine agonist of choice3,11,12"
+  },
+  {
+    "id": "3a41a50f-f4a1-4beb-80d3-3a0ca44f3b11",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . In both adults and CYP with prolac- tinoma, cabergoline is the dopamine agonist of choice3,11,12. Cabergoline has a longer half-life and greater affinity for the dopamine receptor than other dopamine agonists. In a randomized controlled trial of adult women with prolactinoma, cabergoline was superior to bromocriptine in normalizing prolactin (83% versus 59%), resuming ovulatory cycles or achieving pregnancy. Adverse events were more commonly reported with bromocriptine than with cabergoline (72% versus 52%)34"
+  },
+  {
+    "id": "fdd2798c-87ae-423c-a816-182aa73b26e1",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . In studies of CYP with prolactinomas, dopamine agonists lower prolactin concentrations in 60–70% of patients3,4,8,10,11,35, reduce tumour Consensus statement size by 80–88%3,11, improve visual deficits36, resolve pubertal delay and eliminate headache11. In an observational study of 28 paediat- ric patients, CYP with prolactinomas smaller than 13.5 mm in diam- eter (13 patients) achieved normalization of prolactin levels without surgery, using conventional cabergoline doses (up to 2 mg/week)12"
+  },
+  {
+    "id": "7a0af3a3-deea-4f7e-8d83-4bbff97dc1b6",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Moreover, another series of 22 CYP with prolactinomas reported that all tumours of >20 mm diameter required surgery6. Although successful dopamine agonist discontinuation has been achieved in CYP, younger patients and those with high serum prolactin concentrations at diag- nosis (a marker of adenoma size) are less likely to achieve complete remission and euprolactinaemia3,11,37. Medication-induced shrinkage of prolactinomas that have invaded sphenoid bone can cause rhinorrhoea after a few months of drug administration (mean 3"
+  },
+  {
+    "id": "3d496df7-e9e9-4822-9753-4a9aacbf8887",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[pituitary | treatment] .3 months, range 3 days–17 months) due to a cerebrospinal fluid leak38, but this adverse effect can also occur during long-term"
+  },
+  {
+    "id": "18d38bf5-ccfd-4fff-bb57-516bbc28ff5b",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment. Detection of β2-transferrin or β-trace protein (specific to cerebrospinal fluid) in nasal secretions confirms a cerebrospinal fluid leak39. Cerebrospinal fluid leak can require urgent intervention (for example, lumbar drain or surgical repair), with or with- out a temporary cessation in dopamine agonist therapy40. Apoplexy has been described during cabergoline therapy both in adults and CYP6. • Part 2: R9. For CYP resistant to standard doses of cabergoline, offer graduated dose increments of up to 3"
+  },
+  {
+    "id": "b6203752-6d62-42d0-876e-f6ed5e77307e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . For CYP resistant to standard doses of cabergoline, offer graduated dose increments of up to 3.5 mg per week or up to 7 mg per week in exceptional cases (strong recommendation, moderate-quality evidence, Delphi 100%). Evidence indicates that adult patients with prolactinoma who are unresponsive to standard dopamine agonist doses (up to 1.5–2 mg of cabergoline per week) might respond to higher doses (3.5–7 mg per week), whilst even higher doses (up to 12 mg per week41,42 but below the 21 mg per week dose used for Parkinson disease) have been tried"
+  },
+  {
+    "id": "3ef07e40-8a1d-4c9c-9fff-757d8cfca17d",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] . High-dose cabergoline is reportedly well tolerated and doses of up to 7 mg per week have been used to successfully treat CYP with prolactinoma10,11. However, others report little benefit of cabergo- line doses above 3.5 mg per week in adults41. Patients with cabergoline resistance or intolerance will require adjuvant therapy with surgery or radiotherapy42. • Part 2: R10.1. Following multidisciplinary"
+  },
+  {
+    "id": "aa552ae9-50a0-437f-8fab-eab777ebedd0",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment modalities are not available or have been exhausted; the main indication for radiotherapy is control of tumour growth, whereas normalization of prolactin levels is a secondary objective2. After radiotherapy, initially 6-monthly and later 12-monthly follow-up should monitor for the development of hypopituitarism or recurrence. The detailed assessment and"
+  },
+  {
+    "id": "93f4cc38-20d2-4b15-846d-e64fe27145ee",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of hypopituitarism in CYP is beyond the scope of these guidelines. • Part 2: R11. In CYP with prolactinoma, offer an echocardiogram at the start of"
+  },
+  {
+    "id": "2b013c94-85ec-48b2-95cd-ac47a647098c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment with a dopamine agonist; offer yearly surveillance echocardiography for patients receiving >2 mg per week cabergoline and every 5 years if on ≤2 mg per week (moderate recommendation, moderate-quality evidence). High-dose and long-term use of dopamine agonists in Parkin- son disease pose a recognized risk of cardiac valve regurgitation; however, the doses used in treating prolactinomas are notably lower. A meta-analysis that identified an increased prevalence of echocardio- graphic tricuspid regurgitation in adults was heavily influenced by a single study, with no reports of increased"
+  },
+  {
+    "id": "3e79fe14-fd04-465a-baba-91a258526e7a",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical valvular disease54. A subsequent population-based, matched control cohort study in adults failed to identify an excess in hard"
+  },
+  {
+    "id": "f27d5d37-723f-4770-947c-0f4a1cdc5717",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical cardiac endpoints55. Neverthe- less, the long-term cardiac safety of ergot-based dopamine agonists in CYP requires a balanced judgement against the increasing background rate of cardiac valvulopathy that occurs with age and the often more aggressive nature of prolactinomas in the paediatric age group, who require longer"
+  },
+  {
+    "id": "306e5a83-0db4-4ca0-a135-5e1ae34ffce7",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment durations and higher cumulative doses than adults. The relative contributions of peak versus cumulative doses Consensus statement of dopamine agonists in the aetiology of valvulopathy are unknown. In adults with Parkinson disease and moderate-to-severe valvulopathy, the mean cumulative cabergoline dose was 4,015 mg, with one SD below the mean being 720 mg (ref. 56), yet a critical cumulative dose threshold could not be established56. Similar respective cumulative doses in CYP with prolactinoma would require 39 years (4,015 mg) or 7 years (720 mg) of 2 mg per week cabergoline"
+  },
+  {
+    "id": "ce3a81c2-a865-4d6a-9367-4637435b285c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment. To date, valvulopathy in CYP treated with dopamine agonists for hyperprolac- tinaemia has not been reported. A 2019 position statement for adults with prolactinomas treated with dopamine agonists recommends pre-"
+  },
+  {
+    "id": "6316dd1e-1bb6-42ef-b30b-15f92401c625",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment baseline and annual echocardiography with cardiac auscultation for those on >2 mg per week of cabergoline, reduced to 5-yearly echocardiographic surveillance if the cabergoline dose is ≤2 mg per week57. Until data specific to CYP emerge, following these"
+  },
+  {
+    "id": "0234915e-2446-4695-9f47-049cf522b874",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment might need considera- tion for CYP with aggressive pituitary tumours resistant to medical, surgical and radiation therapy (weak recommendation, low-quality evidence, Delphi 88%). Temozolomide"
+  },
+  {
+    "id": "ead6ed33-5c55-4eda-ad0d-a0929dcb347c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for aggressive pituitary tumours and pituitary carcinomas is well described in the adult pituitary literature58. These entities are extremely rare in CYP: four patients with pitui- tary carcinomas are reported to have had disease commencing in childhood59–62"
+  },
+  {
+    "id": "d113cca5-bad2-4725-9cc8-6253ef7d7f47",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . The 2017 European Society of Endocrinology guideline recommends first-line temozolomide monotherapy for aggressive pituitary tumours and pituitary carcinomas unresponsive to standard therapies, with evaluation of responders and non-responders after three cycles of 150 mg/m2 per day for 5 days in every 28 days, with dose increases to 200 mg/m2 per day in patients with good tolerance63. A minimum of 6 months of"
+  },
+  {
+    "id": "8e49709d-254a-4fcf-bec2-ba75af94ce34",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment for pituitary tumours were identified in the literature, with two more paediatric-onset patients receiving temozolomide as adults ( Follow-up and surveillance. • Part 2: R13. If the serum level of prolactin has been normalized for at least 2 years on medical therapy and there is no visible residual prolactinoma on MRI, consider gradual cabergoline dose reduction to maintain normoprolactinaemia and eventual"
+  },
+  {
+    "id": "2e96779a-f018-4857-87e1-1b9e5f95cecd",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment discontinuation, with continued serum prolactin monitoring for at least 2 more years (moderate recommendation, low-quality evidence, Delphi 100%). The relapse rates of prolactinomas in CYP treated with dopamine agonists are not reported. The Endocrine Society guideline for the"
+  },
+  {
+    "id": "f7f23907-6029-422e-85f6-1a0d33c640af",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of hyperprolactinaemia in adults recommends a trial of therapy discontinuation in those patients with no tumour remnant on MRI and normoprolactinaemia after 2 or more years of medical"
+  },
+  {
+    "id": "83dfbb23-7dcc-4d7e-956e-3faab7d9138c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment18. Studies report variable (26–89%) hyperprolactinaemia recurrence rates under these conditions, largely within the first 2 years of"
+  },
+  {
+    "id": "94cf2248-b31f-402f-9768-4b48cb03cc7c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment withdrawal18,64. Discontinuation might also be attempted with normoprolactinaemia and a small tumour remnant51. Two meta-analyses have examined factors associated with relapse following"
+  },
+  {
+    "id": "2922eb23-b4e8-4406-8dcc-614170ee3ef6",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment withdrawal in patients with prolactinoma treated with dopamine agonists. The first (19 studies, 743 patients) concluded that both the use of cabergoline and"
+  },
+  {
+    "id": "7f839a4c-d116-415a-b332-dea39549e0d2",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for more than 2 years were associated with a decreased relapse rate65. The second (11 studies, 637 patients) found that tapering doses prior to withdrawal reduced the risk of relapse but that"
+  },
+  {
+    "id": "e508a509-74a5-4c08-9917-44cab5aa8cf8",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinically (includ- ing assessment of growth, puberty, galactorrhoea, menstrual his- tory, gynaecomastia or loss of libido in puberty) and biochemically by measurement of serum prolactin. For macroprolactinomas, MRI should be repeated 3–6 months after starting cabergoline"
+  },
+  {
+    "id": "82911ab5-99b9-4390-8539-3099509907ce",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis might be important in patients with prolactinoma67; however, the inevitable negative impact of delayed growth and puberty on peak bone mineral accrual will confound defini- tions of ‘osteopenia’ in CYP. Thus, repeated longitudinal assessments require interpretation not only alongside cure rates but also with"
+  },
+  {
+    "id": "3bce8472-fd63-4bef-a88c-94f36ab3229c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment (years) Dose and response to temozolomide Anterior pituitary hormone staining Ref. Male 13 16 200 mg/m2 per day, 5 days per month; good prolactin and size response Prolactin Whitelaw et al.256; patient also mentioned in Arya et al.6 Female 8 8 200 mg/m2 per day, 5 days per month Prolactin Felker et al.257 Male 14 18 200 mg/m2 per day, 5 days per month, 40% shrinkage after 6 cycles Growth hormone and prolactin Lasolle et al.258 Male 4 (AIP positive) 4 180 mg per day, 5 days per month Growth hormone Dutta et al"
+  },
+  {
+    "id": "b63adf5a-6060-480b-b54b-de8dd08c473e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] .258 Male 4 (AIP positive) 4 180 mg per day, 5 days per month Growth hormone Dutta et al.204 Female 9 9 200 mg/m2 per day, 5 days per month Hormone negative Guzel et al.60 Female 13 25 75–200 mg/m2 per day, 5 days per month, 50% shrinkage after 12 cycles Adrenocorticotropin Lasolle et al.258 Female 17 27 5 mg per day, 5 days per month Prolactin Chentli et al.259 Male 18 19.75 200 mg/m2 per day, 5 days per month, partial biochemical response, poor tumour size response Prolactin Arya et al"
+  },
+  {
+    "id": "5733bd39-e28a-46c0-b32f-0875dc5f0a70",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] .6 Consensus statement pubertal staging, additional sex and adrenal hormone replacement, and at growth completion (epiphyseal fusion) and full pubertal maturation (age 25 years). The optimal frequency of MRI"
+  },
+  {
+    "id": "6dcba5b0-e187-4822-9e4b-3750a8784de3",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical features. • Part 2: R14. Offer screening for Cushing syndrome in CYP with obesity but only if weight gain is inexplicable and combined with either a decrement in height SD score (SDS) or height velocity (strong recommendation, moderate-quality evidence). The"
+  },
+  {
+    "id": "f86cc1cc-4cdf-4862-9b5f-7b5fb8677a8c",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical features of Cushing disease in CYP are well documen­ ted69,73,74,76–78 and demonstrate interesting differences compared with adult patients72. CYP might show growth failure (subnormal growth velocity), with respective short stature and weight gain (height SDS below and BMI SDS above the mean for age and sex)69,72,74,78,79. Yet, not all CYP with Cushing syndrome have obesity and few patients with obesity prove to have Cushing syndrome80"
+  },
+  {
+    "id": "419ae577-3d37-4239-bf59-944c4e86432b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Consensus statements advise that only CYP with unexplained weight gain and either growth rate decelera- tion or decrement in height centile over time require investigation, as this combination of features has a high sensitivity and specificity for Cushing syndrome in CYP81,82"
+  },
+  {
+    "id": "394a2626-79fb-4c34-90dc-a014fcb57248",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . The presence of growth failure sensitively discriminates simple obesity from Cushing syndrome in prepubertal CYP83 but is an unreliable indicator in post-pubertal CYP, who require assessment according to adult guidelines82."
+  },
+  {
+    "id": "e648dbb0-cbd9-4cf2-b732-0e1ba44bebff",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] Diagnosis: biochemical investigations. • Part 2: R15. In CYP with suspected Cushing syndrome, offer investigations using established algorithms, first to determine the"
+  },
+  {
+    "id": "3611cc89-9a53-429b-b007-5b74689c630b",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis of Cushing syndrome (the presence of hypercorti- solaemia), followed by investigations to ascertain its aetiology (strong recommendation, moderate-quality evidence). The biochemical investigation of children with suspected Cush- ing syndrome has been extensively reviewed69,76,81,84,85. The algorithms for testing consist initially of confirmation or exclusion of the diag- nosis of hypercortisolaemia and then investigations to determine its aetiology81. • Part 2: R16"
+  },
+  {
+    "id": "85e0b2a9-b303-4af2-8f8d-e0780c03b3a4",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . • Part 2: R16. Suspected Cushing syndrome in CYP is effectively excluded by either two normal 24-h urinary free cortisol (UFC) measurements and a normal low-dose dexamethasone sup- pression test (LDDST; 0.5 mg 6-hourly for 48 h or, if patient weight is <40 kg, 30 µg/kg per day for 48 h); or a midnight sleeping serum cortisol concentration of <50 nmol/l (strong recommendation, high-quality evidence). • Part 2: R17"
+  },
+  {
+    "id": "b873d941-27c4-455f-9b94-f90f5eb38935",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . • Part 2: R17. Two late-night salivary cortisol tests could be a useful alternative for the midnight serum cortisol test as a means of excluding Cushing syndrome, but age-specific and assay-specific normal ranges are not currently available and need to be carefully characterized (moderate recommendation, moderate-quality evidence)."
+  },
+  {
+    "id": "a2ce536c-c29f-409d-ba36-9f71b7390ad9",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] Diagnosis of hypercortisolism usually includes three tests: dexa- methasone suppression testing, 24-h UFC, and late-night salivary or sleeping midnight serum cortisol level ( has 100% diagnostic accuracy and each test has some limitations86. It is important to eliminate the effect of exogenous glucocorticoids before biochemical testing. Dexamethasone suppression testing can be either standard 48-h LDDST or overnight dexamethasone test (25 μg/kg at 11:00 h or midnight, maximum dose 1 mg)"
+  },
+  {
+    "id": "d4d35d89-fcd5-4ee5-b76f-b76657580f0b",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . The 1 mg overnight dexamethasone suppression test is now routine in adults82 but considerably less data are available in children, where this test has lower sensitivity86,87. Both the 48-h and the overnight dexamethasone tests can be influenced by diarrhoea or coeliac disease, or by medications that increase cortisol- binding globulin levels or influence CYP3A4 activity. Measurements of serum dexamethasone can be used to ensure appropriate blood levels, but data for children are lacking and dexamethasone assays are not widely available"
+  },
+  {
+    "id": "2a94b047-cea1-485f-b4d8-97798664b5ae",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . Repeated 24 h UFC measurements in the normal range (corrected for body surface area, micrograms per metre squared per 24 h) can support the lack of hypercorti- solism. Physiological increases in UFC excretion can occur in girls in the peri-menarcheal phase. Limitations of the UFC test include difficulties in accurately and repeatedly collecting urinary samples in young children and lower sensitivity in milder cases of hyper- cortisolism and in severe kidney dysfunction. A sleeping midnight serum cortisol measurement has high sensitivity (94–100%) and specificity (100%) for Cushing disease"
+  },
+  {
+    "id": "9b45d527-194f-45bb-aca6-f689d3f97bfa",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . The test needs an over- night stay in the hospital and the patient needs to be asleep at the initiation of sampling. By contrast, a late-night salivary cortisol test is easy and cost-efficient, with high sensitivity (93–100%) and specificity (95–100%), but lacks age-specific and assay-specific normal ranges."
+  },
+  {
+    "id": "d3e0be15-a2f6-4a94-8145-b77af0fa9ed8",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of pituitary-origin ACTH excess is sup- ported by >20% increase in cortisol from baseline during a corticotrophin-releasing hormone (CRH) test (moderate recommendation, low-quality evidence, Delphi 92%). Following confirmation of hypercortisolism, the priority is to determine its cause. Cushing disease is most easily confirmed by determination of basal (morning, 08:00–09:00 h) plasma ACTH. In all patients with Cushing disease, ACTH is detectable (>5 ng/l (>1.1 pmol/l); value of 29 ng/l (6.4 pmol/l), ACTH has a 70% sensitivity and 100% specificity for diagnosing Cushing disease85"
+  },
+  {
+    "id": "7972b4ae-c4d0-4efd-97e2-c683cd478e61",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] .4 pmol/l), ACTH has a 70% sensitivity and 100% specificity for diagnosing Cushing disease85. Based on adult data and guidelines, in ACTH-independent Cushing syndrome, ACTH is always low and usually undetectable. High-dose dexamethasone suppression tests (HDDST; 80–120 μg/kg, maximum 8 mg) are no longer necessary in the routine investigation of Cushing disease given that, in CYP (as in adults), >30% cortisol suppression during LDDST (but still above 50 nmol/l) corre- lates with HDDST"
+  },
+  {
+    "id": "58764eec-7ea9-4340-baa2-311be671285e",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of Cush- ing disease. Furthermore, CYP with ectopic ACTH-secreting tumours might show cortisol suppression on HDDST, while the HDDST itself can induce transient hypertension and hyperglycaemia in CYP76,86,88–90. Therefore, many centres have abandoned HDDST. A CRH test using human sequence CRH (1 µg/kg intravenously) is recommended to sup- port the suspected"
+  },
+  {
+    "id": "4827e62d-b406-42f9-b955-7f414443003a",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of Cushing disease; in 92% of paediatric patients with Cushing disease (36 of 39 patients), serum cortisol level increased by >20% (range 2–454%) in response to CRH72. Ectopic ACTH syndrome is so rare in children that the need for a CRH test is question- able, although a cortisol increase of >20% to CRH has a 97.5% sensitivity and 100% specificity for Cushing disease and can contribute to the"
+  },
+  {
+    "id": "71be0545-f3a7-453a-9873-e0a1cb369fa3",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis85. As the availability of CRH is not universal, desmopressin (10 µg intravenous) has been used in CYP for bilateral simultaneous inferior petrosal sinus sampling (BSIPSS), with similar cut-off ratios to the CRH test91,92. A recommended protocol for the"
+  },
+  {
+    "id": "55b74b45-a359-45ee-b463-aa4e7c0794f2",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of Cush- ing disease in CYP is shown in in the light of the pre-test probability of the disease being present."
+  },
+  {
+    "id": "1f1af407-6302-40a9-a8c8-d3bf00e55a95",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis of Cushing disease in CYP. • Part 2: R19.1. Offer BSIPSS to CYP with confirmed ACTH- dependent Cushing syndrome and no identified adenoma on pituitary MRI to confirm a central source of ACTH excess (strong recommendation, low-quality evidence, Delphi 83%). • Part 2: R19.2. Offer BSIPSS only in a specialist centre with exper- tise in such testing and by an experienced interventional radi- ologist who regularly undertakes this procedure in adults (strong recommendation, moderate-quality evidence). • Part 2: R19.3"
+  },
+  {
+    "id": "c75b13e8-97c6-4c48-a287-85f1b1ed10c0",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . • Part 2: R19.3. Consider confirming hypercortisolaemia immedi- ately prior to BSIPSS to ensure the patient is in an active disease phase (moderate recommendation, moderate-quality evidence). • Part 2: R19.4. During BSIPSS, a pituitary source of ACTH excess is confirmed by a ≥2:1 ratio of central-to-peripheral ACTH before CRH or desmopressin and ≥3:1 ratio after CRH or desmopressin stimulation (strong recommendation, low-quality evidence, Delphi 100%). • Part 2: R19.5"
+  },
+  {
+    "id": "95b34cf7-82ab-4365-8231-ce2165ef4511",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . • Part 2: R19.5. BSIPSS could provide some information on tumour lateralization if the inter-petrosal sinus ACTH gradi- ent after CRH or desmopressin stimulation is ≥1.4 between the two sides (moderate recommendation, moderate-quality evidence, Delphi 67% and GDG consensus). Type of test Diagnostic cut-off Sensitivityb Specificityb Confirmation of Cushing syndrome 1: UFC excretion (24-h urine collection) for 3 days >193 nmol/24 hc (>70 µg/m2) 89% 100% 2: Serum cortisol circadian rhythm study (09:00 h, 18:00 h, midnight (sleeping)) ≥50 nmol/ld (≥1"
+  },
+  {
+    "id": "774e1e7d-41c3-4138-ac82-7215f279f94a",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] .8 µg/dl) 100%d 60%d 3: Late-night salivary cortisol Based on local assay cut-off 95% 100% 4: LDDST; dose 0.5 mg 6-hourly (09:00, 15:00, 21:00, 03:00 h) for 48 h; the dose for patients weighing <40 kg is 30 µg/kg per day; serum cortisol level is measured at 0, 24 and 4 8 h ≥50 nmol/l (≥1.8 µg/dl) 95% 80% 5: Overnight dexamethasone test; dose 25 μg/kg at 23:00 h or midnight (maximum dose 1 mg); serum cortisol measured at 09:00 h ≥50 nmol/l (≥1.8 µg/dl) 11% (based on 9 patients260); 75% (based on 4 patients80) Not applicable Confirmation of Cushing disease 1: Plasma ACTH (09:00 h) >1"
+  },
+  {
+    "id": "c04cb6f2-f2fa-4bc7-8b45-1d46c4efa3cd",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] .1 pmol/l (>5 ng/l) 68% 100% 2: CRH test (1.0 µg/kg intravenously) Cortisol increase ≥20%e 74–100% Not applicable 4: Pituitary MRI scan Adenoma detection 63% 92% 5. Bilateral inferior petrosal sinus sampling for ACTH (with intravenous CRH or desmopressin) Central-to-peripheral ACTH ratio ≥3 (after intravenous CRH or desmopressin) 100% Not applicable ACTH, adrenocorticotrophic hormone; CRH, corticotrophin-releasing hormone; LDDST, low-dose dexamethasone suppression test; UFC, urinary free cortisol. aThe protocol in this table was originally presented in refs. 76,229. bData from refs"
+  },
+  {
+    "id": "85726b95-bcc4-469e-900e-4318bc1712a5",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . aThe protocol in this table was originally presented in refs. 76,229. bData from refs. 78–80,86,91,92,229,260–262. cUrinary cortisol values are assay dependent, this value refers to radioimmunoassay data. dDiagnostic cut-offs refer to midnight serum cortisol values. e≥35% increase in ACTH during CRH testing has also been used as a diagnostic cut-off80,85. Consensus statement BSIPSS was initially piloted in adults at the National Institute of Health (NIH)94 to enable distinction between Cushing disease and ectopic ACTH syndrome"
+  },
+  {
+    "id": "6a3f6788-199d-4da2-8f37-0c2813ba90db",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . In adult practice, BSIPSS has become rou- tine unless the MRI unequivocally shows a pituitary adenoma that is unlikely to be an incidentaloma. A pituitary source of ACTH excess confirmed during BSIPSS has a high sensitivity for Cushing disease in experienced centres72,84,93–95. Hypercortisolaemia can be confirmed on the morning of the BSIPSS procedure to ensure the few patients with cyclical Cushing disease80 are in an active phase. BSIPSS using desmopressin as the stimulant has been reported in five paediatric series, with similar accuracy to CRH stimulation91,92. The reliability of the"
+  },
+  {
+    "id": "ce589bd9-b023-4271-a69a-9a5ca00fd1da",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment discontinuation depends on the half-life of the agent used. BSIPSS might also help to lateralize pituitary ACTH secretion, where no lesion is visible on MRI81. If, on BSIPSS, the ACTH gradi- ent between the two sides is greater than or equal to 1.4 after CRH (or desmopressin) stimulation, this finding might indicate laterali- zation of the tumour84,93,94,96–98 with possibly greater accuracy in CYP than in adults with Cushing disease75,96. The first paediatric data were reported in a large NIH series, where the predictive value for later- alization was 75–80%69"
+  },
+  {
+    "id": "a0fd93d4-2ca0-4426-951e-216fecdd9c08",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Similar values have been reported in other smaller series, with surgical concordance of adenoma site in 87–91% of patients75,96. Another NIH study of BSIPSS in 94 paediatric patients reported only 58% concurrence of ACTH lateralization with site of adenoma at surgery, which increased to 70% (51 out of 73) after the exclusion of 18 centrally located and 4 bilateral lesions98. Data from 2021 and 2022 confirm similar95 or higher (87.5%) percentages93. Based on these data, the GDG strengthened R19.5"
+  },
+  {
+    "id": "8dd499a4-4257-4c7c-a2a9-fd17b87c520c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] .5%) percentages93. Based on these data, the GDG strengthened R19.5. Theoretically, false lateralization could occur due to altered pituitary blood flow94 but, in adult patients with Cushing disease, despite asymmetric internal petrosal sinuses in 11 of 38 patients (39%), both symmetric (100%) and asymmetric (93%) petrosal sinuses gave good lateralization99"
+  },
+  {
+    "id": "478dfeb2-09c1-4255-9403-1420633fa0d2",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Prolactin measurements during BSIPSS have been reported to be a useful marker of accurate catheterization, but two studies in adult Cushing disease suggested that prolactin-corrected ACTH concentra- tions did not substantially increase the accuracy of lateralization100,101 and this protocol has not been studied in CYP. Thus, no robust data exist to demonstrate, unequivocally, that lateralization of the tumour on BSIPSS improves surgical outcomes or preservation of residual pituitary function"
+  },
+  {
+    "id": "739523a5-2404-449e-a374-ea4a4c9015c8",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of choice for CYP with Cushing disease (strong recommendation, moderate-quality evidence). • Part 2: R20.2. Consider repeat surgery for CYP with persistent or recurrent disease (moderate recommendation, low-quality evidence, Delphi 100%). Optimal"
+  },
+  {
+    "id": "1183f62e-7340-4e64-ab3f-d8859e17798a",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for CYP with Cushing disease is surgical resec- tion by selective removal of the adenoma, performed by a surgeon experienced in paediatric transsphenoidal surgery102. Selective removal of the adenoma is now considered first-line therapy, maximizing the potential for normal pituitary tissue to remain in situ7,74,102. Low rates of post-operative hypopituitarism have been reported in several large studies in CYP103,104. However, selective microadenomectomy can be technically very difficult in children and surgeon experience is a predictor of success102,105"
+  },
+  {
+    "id": "ad97f3c6-68f8-4934-aa37-e2227990d9b3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Early post-operative remission in children was associated with identification of the adenoma at surgery, whilst long-term remission correlated with a younger age, a smaller adenoma, the absence of cavernous sinus or dural invasion, and a morning serum cortisol level of <1 µg/dl (<28 nmol/l) after surgery74. Repeat surgery for paediatric Cushing disease resulted in early biochemical remission in 93% of 27 patients74"
+  },
+  {
+    "id": "6ab096f0-06cd-4d83-85f7-b2394f2c1e70",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . However, recurrence of Cushing disease in adults has been reported up to 15 years after apparent surgical cure, even in individuals who had very low or undetectable post-operative cortisol levels106,107. Therefore, lifelong follow-up for children treated for Cushing disease is essential."
+  },
+  {
+    "id": "aa2ffbf6-2565-4f17-99ee-bd0be4b37f22",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment: pituitary radiotherapy. • Part 2: R21. Offer radiotherapy to CYP with recurrent Cushing dis- ease not amenable to curative surgery (strong recommendation, moderate-quality evidence, Delphi 93%). A proportion of paediatric patients who undergo transsphenoidal surgery for Cushing disease do not achieve post-operative cure or remission87,108,109. The options for second-line therapy are repeat transs- phenoidal surgery, radiotherapy, long-term medical therapy to control hypercortisolaemia and bilateral adrenalectomy"
+  },
+  {
+    "id": "06070b0a-5b4f-43d5-89cc-ab8f0915da8f",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Focal external beam radiotherapy is more rapidly effective in children with Cushing disease than in adults108–110 and is often initiated 2–4 weeks after unsuccessful transsphenoidal surgery, when it is clear from circulating cortisol levels that a complete cure has not been achieved102. Stereotactic radiotherapy, fractionated proton beam and gamma knife approaches have been proposed and utilized in adult Cushing dis- ease"
+  },
+  {
+    "id": "04e92cdc-6e21-468e-8958-c6ab835e40f3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . By contrast, over the past decade, fractionated proton beam radi- otherapy with ongoing safety data monitoring has become the standard for focal cranial radiation in CYP with brain tumours generally111; how- ever, experience is limited, particularly in children112,113. For fractionated"
+  },
+  {
+    "id": "da728a78-d38d-4cad-a23b-96c121f23d59",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment, a total radiation dose of 45 Gy in 25 fractions over 35 days seems effective108,114. A gamma knife stereotactic radiosurgery study in CYP with Cushing disease used a maximum dose of 50 Gy (range, 33–80) and a margin dose of 25 Gy (range, 12.90–27.1)115. The rapid effective- ness of these"
+  },
+  {
+    "id": "13405d94-0429-4928-ad55-8aa88eaf7e95",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatments is shown in on adverse late effects are needed. Ref. Number of children included Number of children cured Timescale for cure Jennings et al. 110 15 12 18 months (10 children within 9 months) Thoren et al. 263 8 7 12 months Storr et al. 108 7 7 0.94 years (range 0.25–2.86 years) Acharya et al. 109 8 4 9–18 months Shrivastava et al. 115 24 19 12 months (range, 2–42 months) Consensus statement"
+  },
+  {
+    "id": "db4c194c-4be8-4c69-ba14-e64b75b89365",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment: medical therapies. • Part 2: R22.1. Offer oral medical therapies, such as metyrapone or ketoconazole, to reduce the cortisol burden in CYP with Cushing disease awaiting definitive surgery or the effect of pituitary radiotherapy (strong recommendation, low-quality evidence, Delphi 100%). • Part 2: R22.2. Due to their adverse effects, metyrapone and ketoconazole have a limited role in the long-term"
+  },
+  {
+    "id": "88d2c233-41b1-40e3-b83c-cb9278cb4b10",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of Cushing disease in CYP (strong recommendation, low-quality evidence, Delphi 60% and GDG consensus). Adrenal steroidogenesis inhibitors, such as metyrapone and ketoconazole, are well tolerated and can be highly effective at reduc- ing cortisol levels, either alone or in combination102. In CYP, these drugs should be prescribed by experienced"
+  },
+  {
+    "id": "6795d543-3963-464f-8062-7204e29a526f",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical teams with careful titration (metyrapone: 15 mg/kg every 4 h for 6 doses, alternatively 300 mg/m2 every 4 h, usual dose 250–750 mg every 4 h; ketoconazole for patients over 12 years: initially 400–600 mg per day in 2–3 divided doses, increased to 800–1,200 mg per day until cortisol levels normal- ize and then reaching a maintenance dose of 400–800 mg per day in 2–3 divided doses). However, hypercortisolaemia control can be lost due to the hypersecretion of ACTH and"
+  },
+  {
+    "id": "b77f24d2-9c0e-4d60-9424-e5289717c242",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment might not be effec- tive in the long term. Common adverse effects of metyrapone include hirsutism, dizziness, arthralgia, fatigue, hypokalaemia and nausea82. Prolonged usage can lead to hyperandrogenism and advanced bone age in children. Ketoconazole is associated with hepatotoxicity and liver function should be monitored on therapy. Gastrointestinal dis- turbance and adrenal insufficiency are recognized adverse effects of both therapies. The GDG refined R22"
+  },
+  {
+    "id": "a977c890-fe50-4b24-b388-f36d2770ecfe",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . The GDG refined R22.2 after three rounds of an international Delphi consensus, in which only four individuals had the expertise to respond (voting details are provided in Part 1 (ref. 2)). Definitive"
+  },
+  {
+    "id": "e3d1786b-ac62-4f42-a755-9300f3c0cc58",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatments, which allow rapid normalization of subsequent growth and puberty, such as surgery and/or radiotherapy, are currently reco­ mmended for the"
+  },
+  {
+    "id": "196ed3d0-d839-4906-838c-81154ba56724",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatments have failed82, their use in CYP should be confined to normalizing cor- tisol levels in preparation for surgery or while awaiting a biochemical response to radiotherapy. The effects and safety of osilodrostat, an inhibitor of 11β- hydroxylase (CYP11B1), are currently being evaluated in a small phase II trial in CYP (NCT03708900)116, while the effects of cabergoline117, mife- pristone and pasireotide in children are very limited or unknown. Temozolomide"
+  },
+  {
+    "id": "635b6611-71f5-4359-89f3-8533cfa2e9ce",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment has been used in an adult patient with childhood-onset Cushing disease ( • Part 2: R23. Offer intravenous etomidate"
+  },
+  {
+    "id": "aa6e77cf-76c5-4894-b3ac-d21f771978b5",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment in CYP with Cushing disease in an intensive care setting only for the emer- gency control of severe cortisol excess (strong recommendation, moderate-quality evidence, Delphi 100%). Intravenous administration of etomidate has successfully con- trolled hypercortisolaemia in children with severe Cushing disease, who were either too unwell for transsphenoidal surgery or presented with acute unmanageable symptoms, for example, respiratory failure or severe psychosis118"
+  },
+  {
+    "id": "178123f6-04ee-480d-99b5-1328ad7976c2",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . To enable the accurate assessment of surgical response, oral therapies, if feasible, should be stopped before sur- gery, depending on the half-life of the"
+  },
+  {
+    "id": "29a992bd-d90e-4917-be11-54e2026b7f26",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment: bilateral adrenalectomy. • Part 2: R24. Reserve bilateral adrenalectomy only for CYP with severe refractory Cushing disease or for life-threatening emer- gencies (strong recommendation, low-quality evidence, Delphi 80% and GDG consensus). Bilateral adrenalectomy remains a therapeutic option for Cushing disease in life-threatening situations or where transsphenoidal surgery is not possible or not available119"
+  },
+  {
+    "id": "2b663dd2-5ca1-41c9-af69-281be10c9188",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . However, corticotroph tumour pro- gression after bilateral adrenalectomy (Nelson syndrome, a potentially life-threatening secondary consequence of bilateral adrenalectomy, in which the pituitary adenoma continues to grow and secrete ACTH) seems to be more frequent in children than in adults and often requires pituitary surgery or radiotherapy120,121. Follow-up and surveillance. • Part 2: R25"
+  },
+  {
+    "id": "0e2e1c35-28cf-413c-938f-1b403f5449a6",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Follow-up and surveillance. • Part 2: R25. Consider dynamic testing for GH deficiency soon after definitive therapy in all CYP in remission from Cushing disease who have not completed linear growth, and closely monitor pubertal progression to identify hypogonadotrophic hypogonadism (moderate recommendation, moderate-quality evidence). • Part 2: R26. Offer prompt initiation of GH replacement to CYP in remission from Cushing disease who are proven GH defi- cient or fail to show catch-up growth (strong recommendation, moderate-quality evidence, GDG consensus). • Part 2: R27"
+  },
+  {
+    "id": "861eea3f-4b96-4e82-bea5-ed61ecb69e12",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[pituitary | treatment] . • Part 2: R27. Consider BMD assessment prior to adult transition in patients at high risk for bone fragility (weak recommendation, low-quality evidence, Delphi 86%). Growth failure and resultant short stature are almost always present at"
+  },
+  {
+    "id": "0f9e5fa7-a97b-4e86-ace0-69a904d4eadc",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis in paediatric patients with Cushing disease69. Virilization from adrenal androgens can lead to pubarche and gonadotrophin-independent pubertal development, accelerating skeletal maturity and further compromising adult height potential122. After normalization of cortisol, CYP with growth retardation should be evaluated for GH deficiency with appropriate dynamic testing and receive early GH replacement therapy given the limited window of opportunity to normalize lean-to-adipose mass ratio, promote catch-up growth and attain their normal adult height84,123–127"
+  },
+  {
+    "id": "8ce6fdb6-1cbb-4602-9d7e-791b7946a7cb",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment in CYP in remission from Cushing disease is unlikely, and the GDG therefore strengthened R26. GH deficiency is well recognized following transsphenoidal surgery124 and pituitary irradiation106,108,109. The challenge is to reverse these adverse effects and maximize growth potential to achieve normal adult height and body composition. One approach is to routinely assess for the pos- sibility of GH deficiency soon (up to 3 months)86 after surgery or radiotherapy and substitute GH at conventional replacement doses (0.025 mg/kg per day), if deficient"
+  },
+  {
+    "id": "5e744d4d-2825-45ff-8212-c87a16b736a0",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] .025 mg/kg per day), if deficient. Gonadotrophin-releasing hor- mone analogue therapy can be added to delay puberty and epiphy- seal closure."
+  },
+  {
+    "id": "3277be8f-f939-4608-9606-c0365843580f",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment with GH and aromatase inhibitors to reduce bone maturation induced Consensus statement by oestradiol could also be a therapeutic alternative in pubertal patients129. Normal body composition and BMD are more difficult to achieve128,130. Many CYP with Cushing disease have disturbed timing or progression through puberty and require sex steroid replacement to enhance growth velocity and reverse the suppressant effect of cortisol excess on gonadotrophins122. Pituitary function following remission. • Part 2: R28"
+  },
+  {
+    "id": "95bc1eb9-3e02-41f3-88c1-4475fd7c235e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Pituitary function following remission. • Part 2: R28. To assess possible recurrence, offer to all CYP in remission from Cushing disease 6-monthly"
+  },
+  {
+    "id": "0ecbd2ea-46b2-4442-820f-8935ebb92710",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical assessment (strong recommendation, low-quality evidence, Delphi 100%). Pituitary hormone deficiencies are common after surgical or radiotherapeutic cure of Cushing disease106,109,131. GH deficiency is the most frequent pituitary deficit (see previous section), although recov- ery in adult life has been reported106,132"
+  },
+  {
+    "id": "fdec85ff-2310-4b82-a57f-79a8b786531a",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . During long-term follow-up of patients in remission, gonadotrophin secretion is generally pre- served, with normal or true gonadotrophin-dependent early puberty occurring, the latter being well recognized after cranial radiotherapy. After radiotherapy, additional anterior pituitary deficiencies (TSH and permanent ACTH deficits) can rarely develop, typically occurring in combination106,132, with the risk of anterior pituitary hormone deficiencies potentially increasing over time84"
+  },
+  {
+    "id": "d192f868-1666-4f03-9833-76442e4dea96",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | clinical] . Psychiatric and neurocognitive effects. • Part 2: R29. In addition to lifelong follow-up for endocrinopa- thies, consider long-term monitoring for psychiatric and neuro­cognitive co-morbidities following remission of Cushing disease in CYP (moderate recommendation, moderate-quality evidence)"
+  },
+  {
+    "id": "8de98bb5-c023-47d8-9087-d60a40f58bcd",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Studies of adult patients with Cushing syndrome have reported brain atrophy, cognitive impairment and psychological disease, most commonly depression, associated with excess endogenous circulating glucocorticoids133. A study in 11 patients134 also found considerable cer- ebral atrophy in children with Cushing disease at"
+  },
+  {
+    "id": "3ecea93a-ca8f-4e52-a6ec-a8fc6c428581",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis but without IQ differences between patients and control individuals. Interestingly, an almost complete reversal occurred of the cerebral atrophy 1 year after cure with transsphenoidal surgery but with a paradoxical decline in cognitive function. Another study shows notable improvements in severe psychiatric and behavioural symptoms after cure; however, long-term cognitive and memory problems were identified in ~25% of patients106 and this observation is consistent with similar cognitive and memory deterioration in adults135"
+  },
+  {
+    "id": "39e589d9-b8ab-460a-ab99-2d66340f0c19",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] . Furthermore, the grey matter volume loss of active Cushing disease reverses 3 months after remis- sion, except in the frontal and temporal lobes, strongly associated with cognition and memory136. Children with Cushing disease experience impaired health-related quality of life, which is not fully resolved at 1 year post-"
+  },
+  {
+    "id": "79cec69d-81f0-487a-b9bc-688affda7e0e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment137. Relapse of Cushing disease. • Part 2: R30. In suspected recurrence of Cushing disease in CYP, offer the same stepwise investigations as at first pres- entation (strong recommendation, low-quality evidence, GDG consensus). Reported recurrence rates after remission of Cushing disease in CYP vary considerably, from 6% to 40%74,79,106,138, and usually occur within 5 years following definitive"
+  },
+  {
+    "id": "650e2bb5-2a63-4a42-b642-6914895449af",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment. However, relapse can occur later106, and the percentage of patients who relapse increases with time107, suggesting that lifelong follow-up is required. This observation is consistent with data from long-term follow-up in adult patients with Cushing disease107; therefore, the GDG strengthened R30. GH excess: gigantism and acromegaly"
+  },
+  {
+    "id": "b59150ec-9aa9-42d6-8289-966dd93c837d",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical features. • Part 2: R31. Offer testing for GH excess to CYP with excess height (more than 2 SDS) or consistently elevated height velocity and acromegalic features, with or without delayed or arrested puberty or family history of pituitary adenoma (strong recommendation, moderate-quality evidence, Delphi 100%). Box 1 Definitions of pituitary gigantism in CYP The following definitions for pituitary gigantism have been used in various studies"
+  },
+  {
+    "id": "4cd4d028-426f-4298-8d91-6eeb8be66d22",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . GH–IGF1 excess associated with: • • Accelerated growth velocity >+ 2 SDS or • • Abnormally tall stature defined as + 2 or + 3 SDS above the country-specific, age-appropriate and sex-appropriate mean height or + 2 SDS above the mid-parental height CYP, children and young people under 19 years of age; GH, growth hormone; IGF1, insulin-like growth factor 1; SDS, standard deviation score. Consensus statement The most prominent"
+  },
+  {
+    "id": "c800a9c8-9a5c-4185-aa43-4c9e4d2e27e8",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical feature of GH excess in CYP before epiphyseal closure is increased growth velocity. Serial heights and photographs are useful for timing the onset of disease152. Ethnicity-adjusted height of >2 SDS above age-adjusted and sex-adjusted normal values or 2 SDS above mid-parental target height, persistently elevated growth velocity (>2 SDS), acral enlargement, headache, visual field defects, pubertal delay, delayed bone age and joint pain are common signs of GH excess in CYP"
+  },
+  {
+    "id": "ec09663e-0223-4e2c-9c9c-1f803a4534db",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Other features, typi- cal of adult-onset GH excess, can also develop, including coarsened facial features, prognathism, dental malocclusion, teeth separation, frontal bossing, sweating, kyphosis, insulin resistance and occasionally secondary diabetes mellitus, hypertension, sleep disturbance, sleep apnoea, carpal tunnel syndrome, galactorrhoea, pituitary apoplexy, left ventricular hypertrophy and diastolic dysfunction105,145,149,153–160, while joint hypermobility has occasionally been"
+  },
+  {
+    "id": "02de6af0-a136-44ac-bdd6-5e93b3035805",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . X-linked acrogigantism is characterized by tall stature onset before 5 years (usually before 2 years) in all patients141,147,148,162,163 and dispro- portionally enlarged hands, feet, teeth separation, acanthosis nigri- cans, increased BMI and increased appetite141,162. In McCune–Albright syndrome139, early-onset (3 years onwards) GH excess, café-au-lait pigmentation, fibrous dysplasia and precocious puberty (or other hormone excess conditions) are prominent"
+  },
+  {
+    "id": "01cafc3b-f766-47b8-a72e-606df02cb255",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical features, while in Carney complex140 typical skin pigmentation, myxomas, testicular and adrenal disease are characteristic, in addition to other pleiotropic manifestations."
+  },
+  {
+    "id": "79791489-c782-47fa-8830-09045e6a0876",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of GH excess is supported by an elevated serum IGF1 level in relation to the age-adjusted, sex-adjusted and Tanner stage-matched normal range (strong recommendation, moderate-quality evidence). Elevated Tanner stage-matched and age-adjusted circulating serum IGF1 concentration is a reliable marker for GH excess, but mar- ginal or mild elevation in adolescence, during the peak growth spurt, needs cautious interpretation"
+  },
+  {
+    "id": "ff6f0d01-6edf-4cfe-80da-69fd30bbfcf4",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . IGF1 values might be falsely normal or low in CYP with a GH-secreting adenoma and concurrent severe hypothyroidism, malnutrition or severe infection164–166, or might be falsely elevated in CYP without GH-secreting adenoma in poorly contr­ olled diabetes mellitus, hepatic and/or renal failure. Oral oestrogens can also confound detection accuracy by reducing IGF1 generation by the liver167, whilst local Tanner stage-matched, sex-matched and age-matched normal ranges for the IGF1 assay must be established to avoid notable inter-assay variability168. • Part 2: R33. Consider the"
+  },
+  {
+    "id": "5870bf2c-9507-412e-96da-741eeb14ed6f",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis of GH excess in CYP whose serum GH levels fail to suppress below 1 µg/l in response to an oral glucose load (cut-off based on adult population); however, complete suppression of GH can be difficult to achieve in nor- mal adolescence (moderate recommendation, moderate-quality evidence, Delphi 100%). Algorithms for assessing GH excess in CYP are based on those established in adult patients150,169. In healthy adults, serum levels of GH should be suppressed after an oral glucose load: cut-off GH nadirs are 1 µg/l or, using sensitive GH assays, 0.4 µg/l (refs. 170,171)"
+  },
+  {
+    "id": "64528d8a-5327-4271-8fb9-0a8c1c89484f",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] .4 µg/l (refs. 170,171). GH nadir after glucose load in CYP undergoing puberty is sex and pubertal stage specific: the highest levels were observed in mid-puberty (Tanner stage 2–3) in girls more than in boys (mean ± 2 SD GH nadir after 2.35 g/kg, maximum 100 g glucose load: in girls 0.22 µg/l ± 0.03–1.57, in boys 0.21 µg/l ± 0.09–0.48)172. However, an earlier study reported a lack of GH suppression (defined as <1 µg/l following 1.75 g/kg, maxi- mum 75 g glucose load) in approximately 30% of children with tall stature (+3.1 ± 0.8 height SDS)173, rendering the"
+  },
+  {
+    "id": "27e4b881-e0a8-474b-9803-d0cea7af85d9",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of GH excess by these criteria challenging in this patient group. An elevated serum IGF1 concentration, with apparently normal serum GH values, might reflect early disease174. We suggest that biochemical"
+  },
+  {
+    "id": "b31a936d-cac0-4c0e-968b-95338cca1ba2",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical assessment of phenotype that includes height velocity, pubertal stage and bone age. From adult data, serum IGF1 levels correlate linearly with GH levels only up to 4 µg/l and plateau at about 10 µg/l (refs. 175,176). Baseline GH levels are predictive of surgical outcome (higher GH levels predict a lower likelihood of remission after surgery)177 and are key to monitor- ing the hormone-producing activity of the adenoma176"
+  },
+  {
+    "id": "8edd4028-e4f7-442f-8f02-a3c6fb62c695",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | clinical] . Thus, both GH and IGF1 should be monitored at baseline and during follow-up in CYP with GH excess. • Part 2: R34. In CYP with GH excess, offer dynamic pituitary assessment of possible hypofunction and hyperfunction of other anterior pituitary hormones (strong recommendation, high-quality evidence). Hypofunction of other pituitary hormones caused by tumour mass compression or prolactin co-secretion has been noted in 25–35% of patients with somatotrophinomas105,149"
+  },
+  {
+    "id": "b953d10c-7cb3-42d7-b92f-925697942af0",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Hypogonadism and con- sequent bone age delay are particularly relevant to GH excess as they increase the time window for longitudinal growth. Co-secretion of other anterior pituitary hormones is common in both adults and CYP with GH excess. A review of 137 published cases of CYP with acromeg- aly found that 65% had hyperprolactinaemia at presentation, while half showed both GH and prolactin immunostaining in the adenoma tissue105"
+  },
+  {
+    "id": "dde6f5d8-dd1d-4f84-b149-594977b41642",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Furthermore, 34–36% of CYP with gigantism had prolactin co-secretion in two large cohorts147,149. TSH can also be co-secreted by somatotrophinomas but less frequently than prolactin. Patients require assessment and"
+  },
+  {
+    "id": "ebdf791a-0d24-48c8-bcc4-93a42a3c367f",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of complications of GH excess such as glucose intolerance and hypertension. • Part 2: R35.1. Pituitary adenomas can be associated with syndromic diseases; offer"
+  },
+  {
+    "id": "3cf0a7f4-f732-4c16-835c-83f82a6ad395",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical evaluation for associated syndromic causes of somatotrophinomas to CYP with GH excess (strong recommendation, low-quality evidence, Delphi 93%). • Part 2: R35.2. Offer biochemical screening for pituitary hor- mone excess to all CYP with Carney complex, McCune–Albright syndrome, and patients with MEN1 or MEN1-like disease (strong recommendation, high-quality evidence, Delphi 100%)"
+  },
+  {
+    "id": "8c582851-fbd5-4b65-87df-56e4a2a7fef4",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Several syndromes, including McCune–Albright syndrome, Car- ney complex, MEN1 or, rarely, MEN1-like diseases (MEN4, MEN5) and phaeochromocytoma–paraganglioma-related pituitary disease2 can be associated with childhood-onset pituitary adenomas, including GH excess. The biochemical"
+  },
+  {
+    "id": "e699d464-108c-43c5-89ae-7b8a48148c1c",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of GH excess in the context of such syndromes is identical to sporadic cases of acromegaly139,141,147,149,151,178,179. In CYP with Carney complex, biochemical alterations of the GH axis without overt"
+  },
+  {
+    "id": "e9a50aaf-15d0-4861-b7ca-07a64c404cf3",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical acromegaly can often be observed. GH-releasing hormone-secreting pancreatic tumours should also be considered as a cause of GH excess in CYP with MEN1 syndrome142,143. GH hyperse- cretion, usually transient, occurs in 10% of infants and children with neurofibromatosis type 1 and optic pathway hypothalamic gliomas180; some of these patients have been treated temporarily with somato- statin analogues or pegvisomant180–182"
+  },
+  {
+    "id": "54b4bee6-5ff0-4193-a5ce-6bcac3033ba0",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . GH excess is probably a result of hypothalamic dysregulation of the GH axis. Data on the aetiology of Consensus statement temporary GH excess in CYP with optic glioma, therapeutic interven- tions, the effects of GH excess on glioma growth itself and the observed evolution from GH excess to GH deficiency remain unexplained and poorly understood. The GDG suggested the establishment of a colla­ borative neuroendocrine oncology research study to gather evidence for these questions."
+  },
+  {
+    "id": "014f0896-d137-4ff6-b7fa-22c6ba472ce1",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of choice in the majority of CYP with GH-secreting adenomas, even where surgical cure is unlikely (strong recommendation, moderate-quality evidence, Delphi 93%). • Part 2: R37.1. Consider pre-operative medical therapy with somatostatin analogues and/or GH receptor antagonists to rapidly control signs and symptoms and support periopera- tive airway"
+  },
+  {
+    "id": "2520e2fb-3bde-4fb3-9964-639da11684c8",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for CYP with gigantism or acromegaly159,183–185, as for adults150,186–188. Even if remis- sion is thought to be unlikely following surgery, tumour debulking can reduce the circulating GH burden and facilitate more successful medical therapy and/or radiotherapy. In an experienced pituitary neurosurgical unit between 2003 and 2016, the surgical success rate in 17 CYP with GH excess was ~50%189. Re-operation could be con- sidered in patients with notable residual tumour and inadequate response to somatostatin analogue therapy or if considerable tumour re-growth occurs"
+  },
+  {
+    "id": "f04f4e50-f0df-4600-bc87-41720c6fba05",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . A role for somatostatin analogues in safely reducing pre- operative GH levels in adults with macroadenomas, with favour- able effects on short-term cure, has been suggested by a systematic review, although long-term outcomes require further study190. Patients with severe cardiac and/or respiratory complications from GH excess might benefit from pre-operative reduction of GH levels"
+  },
+  {
+    "id": "f0662474-0830-40bd-b36d-5c5889372f56",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Pre-operatively, patients should be assessed for enlargement of the upper airway soft-tissue structures, including the tongue and epiglottis as well as jaw deformity, to prevent perioperative airway difficulties191,192. In the absence of prospective trials, factors predicting out- come of surgery in CYP with gigantism or acromegaly are lim- ited, although retrospective studies and case reports suggest that a rapid reduction in growth velocity might be a favourable predictor105,149,153"
+  },
+  {
+    "id": "7d6cc96f-0615-4ef6-8c04-059c123eb7bc",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . In patients with genetic causes of acromegaly, the whole gland could be affected (typically in McCune–Albright syndrome, Carney complex and X-linked acrogigantism). Selective adenomectomy193, radical surgery162 or hypophysectomy139,194 have all been described as surgical approaches in these conditions."
+  },
+  {
+    "id": "a6258bfb-f279-4e0b-9348-754f8e13701f",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment: medical therapies. • Part 2: R38. Offer monotherapy or combination medical ther- apy in CYP with GH excess and post-operative residual disease (strong recommendation, moderate-quality evidence, Delphi 100%). • Part 2: R39. Assess efficacy of medical"
+  },
+  {
+    "id": "4e649136-2d40-4a5b-84f6-9ee33edd19c3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment in CYP with GH excess by both auxological measurements and serum lev- els of GH and IGF1 (strong recommendation, moderate-quality evidence, Delphi 100%). Studies of medical therapy in patients with post-operative residual GH excess have been conducted primarily in adults, although case series and case reports also confirm their utility in CYP105,139,147,149,153–155,160,162,195"
+  },
+  {
+    "id": "ffba180d-57d4-4762-8d7e-ba6b842e438d",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Adjunctive post-operative long-acting somatostatin analogues reduce serum concentrations of GH to ‘safe’ levels and normalize serum levels of IGF1 in approximately 35% of adult patients with GH-secreting adenoma196 with less predictable tumour shrinkage in up to 40%. Retrospective studies have also confirmed the tumour-shrinking effect of somatostatin analogues in adolescents with gigantism139,147,149,153,162. While no formal dosing recommendation exists for children, the dose of long-acting somatostatin analogues can be titrated to normalize IGF1 levels"
+  },
+  {
+    "id": "edd21f3f-d375-439b-9466-6912656a61f4",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . In adults, the starting monthly dose of lanreotide autogel is 60 mg and of octreotide-LAR 10 mg whereas, for very young children, the dose needs to be individual- ized. In CYP with acromegaly, numerous reports of the failure of somatostatin analogues to normalize IGF1, satisfactorily reduce GH levels or initiate tumour shrinkage suggest that"
+  },
+  {
+    "id": "b3a2919d-9c13-45c4-a83e-2d9ef77265e7",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment resist- ance is more common in CYP than in adults147,149,156,160,162. CYP with AIP or GPR101 mutations have more aggressive disease and are less responsive to first-generation somatostatin analogue therapy147,149,162, whereas the response to medical"
+  },
+  {
+    "id": "1d6ba9b4-3a3a-4287-be27-31f6b9bfe4d3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment in patients with Carney complex and McCune–Albright syndrome is more promising139. The second-generation somatostatin analogue pasireotide has also been used in adult patients with childhood-onset GH excess, with mixed"
+  },
+  {
+    "id": "2b43d1e0-9cae-40b1-8743-eb77c8fd7e36",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment105,152 might represent the natural history of the tumour rather than being secondary to reduced negative feedback from reductions in IGF1. Combination therapy with pegvisomant and somatostatin analogues has also been successfully tried in CYP with GH excess149,203–205. Temozolomide therapy has been reported in a CYP patient with a GH-secreting tumour and another with a GH–prolactin co-secreting tumour ( Consensus statement"
+  },
+  {
+    "id": "fc43e2ac-9f4f-4372-8c7d-640236638b15",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] Treatment: pituitary radiotherapy. • Part 2: R40.1. Offer pituitary radiotherapy to CYP with GH-secreting adenoma and uncontrolled tumour growth and incomplete surgical and medical response, except for patients with skull base fibrous dysplasia (strong recommendation, low-quality evidence, Delphi 75%). • Part 2: R40.2. After radiotherapy in CYP with GH-secreting ade- noma, offer intermittent dose reduction or withdrawal of medi- cal therapy to assess radiation efficacy on GH hypersecretion (strong recommendation, low-quality evidence, Delphi 100%)"
+  },
+  {
+    "id": "599e3e15-b278-402f-b3f1-38184c3e4212",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Radiotherapy might be useful for CYP with gigantism or acromeg- aly who have post-operative residual tumour bulk and in whom surgery and medical therapy have failed to control GH–IGF1 levels (see Part 1, Radiotherapy section2). Conventional conformal, stereotactic and proton beam radiotherapy have all been used successfully to control tumour growth and lower serum GH levels in CYP105,115,149,152, although adult data indicate that it might take up to 10 years for radiotherapy to be fully effective in suppressing GH206"
+  },
+  {
+    "id": "b33cde4a-e6e7-4bde-b42a-861747162f63",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Therefore, medical therapy is probably required, at least as a temporary measure, in CYP who receive pituitary radiotherapy. Intermittent interruption of medical therapy for 1–3 months (to allow clearance of the drug) might be required to allow biochemical assessment of the efficacy of radiotherapy. After radiother- apy, at first 6-monthly and later 12-monthly follow-ups should monitor the patient for the development of hypopituitarism or recurrence. GH excess in the context of McCune–Albright syndrome is typi- cally accompanied by fibrous dysplasia of the craniofacial bones"
+  },
+  {
+    "id": "9dd19b45-6eff-4306-a8f5-ee12b074217b",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . In one study of patients with this syndrome, 6 of 112 patients, 3 of whom had prior pituitary irradiation, developed a skull base sarcoma139. While a causal link to pituitary radiation is not proven, the risk of sar- comatous transformation is higher in McCune–Albright syndrome than in isolated fibrous dysplasia207. Almost half of the patients with McCune–Albright syndrome are CYP (46%) at the time of"
+  },
+  {
+    "id": "14045807-6292-4ab1-badc-48d18152ad0d",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of GH excess. Given the uncertain transforming effect of GH–IGF1 on dysplastic bone208–210, alternative medical and surgical"
+  },
+  {
+    "id": "b7be2fff-2c00-4a08-9129-bee962507925",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatments, rather than radiotherapy, might be considered in this condition to control GH excess and preserve vision. Follow-up and surveillance. • Part 2: R41. There is no evidence to suggest that CYP with GH excess require routine screening for colonic polyps during childhood (strong recommendation, low-quality evidence, Delphi 92%). • Part 2: R42. Consider avoiding corrective surgery for jaw, spine and joint abnormalities in CYP with gigantism or acromegaly until GH and IGF1 are at safe levels (weak recommendation, low-quality evidence, GDG consensus)"
+  },
+  {
+    "id": "796802a4-54ad-4ab6-8184-4882b38154b0",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . While good evidence indicates an increased risk of colonic polyps in adults with acromegaly, such data are lacking in CYP, and the Delphi panel returned a 92% consensus against routine colonoscopy in CYP with GH excess. Bone overgrowth induced by GH excess does not reverse with successful"
+  },
+  {
+    "id": "5fc31002-25da-4343-9bcd-2e772a5918f8",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment of acromegaly and, while jaw and dental deform- ity can be troublesome, corrective surgery should be deferred until GH–IGF1 levels are adequately controlled and jaw changes have stabilized211. Late recurrence of GH excess, up to 10 years after apparent remission, has been described212. Thus, long-term annual serum IGF1 monitoring is necessary with repeat biochemical (oral glucose tolerance tests) and radiological (MRI) assessment if recurrence is suspected"
+  },
+  {
+    "id": "e75f77d1-7e7f-49cc-a82d-34e537f8211c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Due to the high rates of persistent post-operative disease in CYP with GH excess, many will receive long-term medical therapy or radiotherapy. Monitoring of their efficacy and adverse effects, together with"
+  },
+  {
+    "id": "0e4edd69-60bb-4d4f-af20-051dfd7af331",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] Diagnosis. • Part 2: R43. Consider assessment for TSHoma in CYP with hyperthyroxinaemia and an unsuppressed TSH, particularly in the presence of"
+  },
+  {
+    "id": "12024910-38c7-4766-aefb-e308034d8c50",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical thyrotoxicosis and neurological or vis- ual deterioration (moderate recommendation, moderate-quality evidence). • Part 2: R44. Consider assessment for thyroid hormone resist- ance and euthyroid hyperthyroxinaemia in the differential"
+  },
+  {
+    "id": "084eaedc-71f2-415a-9d22-cbeaac39a4bd",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of TSHoma in CYP (moderate recommendation, low-quality evidence, Delphi 100%). Patients with TSHomas present with elevated thyroid hormone levels and unsuppressed TSH, differentiating them from primary hyper- thyroidism. Usually, children have symptoms of hyperthyroidism but some are reported to be asymptomatic215. Most TSHomas reported in children have presented as macroadenomas; thus, mass effects can cause optic nerve compression and deficiency of other pituitary hormones215–217. Following the"
+  },
+  {
+    "id": "39d6372e-28d7-499d-b9ee-f9b47fa4cea0",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of a TSHoma, investigation for pituitary hypofunction and hyperfunction with baseline and dynamic pituitary testing is recommended. Prompt"
+  },
+  {
+    "id": "bf565794-0902-4aaf-836b-2658afb26896",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of any cortisol, GH or sex steroid deficiency is recommended to optimize surgical, growth and well-being outcomes. An unsuppressed TSH in the setting of hyperthyroxinaemia can occur due to assay interference and due to genetic causes of euthy- roid hyperthyroxinaemia such as familial dysalbuminaemic hyper- thyroxinaemia and resistance to thyroid hormone. Of note, a case of TSH-secreting microadenoma and resistance to thyroid hormone in a child has been reported218."
+  },
+  {
+    "id": "a59c6656-041d-472e-83c6-c42442b63e73",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment to normalize thyroid function in CYP with confirmed TSHoma (moderate recommendation, low-quality evidence, Delphi 73% and GDG consensus). • Part 2: R46. Offer transsphenoidal surgery as the"
+  },
+  {
+    "id": "b1edb561-8e72-493b-9581-29e31879cfd9",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of choice in CYP with TSHomas (moderate recommendation, low-quality evidence, Delphi 93%). In adults with TSHoma, somatostatin analogues improve the symp- toms of thyrotoxicosis, decrease serum-free T4 and TSH concentrations, Consensus statement and can cause pre-operative tumour shrinkage219. In one paediatric patient, somatostatin analogues reduced thyroid hormone levels and tumour size, thereby postponing definitive surgery215,220. Out of 44 patients aged 11–73 years on pre-operative somatostatin analogue"
+  },
+  {
+    "id": "f1ca2422-33ff-4bd7-9b26-7a8622e7341e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment, 84% had normalization of thyroid function levels and 61% showed tumour shrinkage221. Surgery offers a potentially definitive cure. Even partial tumour debulking can be worthwhile in reducing TSH and free T4 levels, decompressing the optic apparatus or improving the effectiveness of subsequent medical therapy216,217,221,222. Follow-up and surveillance. • Part 2: R47"
+  },
+  {
+    "id": "5438b362-f81f-4cef-9268-d5bb148c5041",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Follow-up and surveillance. • Part 2: R47. Disease monitoring with regular thyroid func- tion tests and regular MRI surveillance, similar to the proto- col described for NFPA, is suggested in CYP with confirmed TSHomas (weak recommendation, low-quality evidence, GDG consensus). There is no evidence base to inform a surveillance schedule in CYP with TSHoma and the natural history of disease progression is unknown"
+  },
+  {
+    "id": "6cc8b8bd-f487-42e6-a854-c1822d142573",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . We therefore suggest a pragmatic approach to biochemi- cal and MRI surveillance to detect secondary hyperthyroidism and to identify those with rapid tumour progression or recurrence early, even if asymptomatic. We suggest monthly thyroid function tests for 6 months after initial"
+  },
+  {
+    "id": "92ac5fae-fa41-4f26-9437-86671877bc8e",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment but, given the uncertainty regarding tumour progression, biochemical and MRI surveillance should be individualized. • Part 2: R48. Consider pituitary radiotherapy in CYP with post-operative tumour remnant and resistance to medical therapy or relapsing TSHomas if re-operation is not an option (moderate recommendation, low-quality evidence, Delphi 92% and GDG consensus)"
+  },
+  {
+    "id": "1ac8f64a-8727-411c-b8d4-35392a9918ed",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . If surgery is unsuccessful or contraindicated and the paediatric patient with TSHoma fails to achieve normal thyroid function or shows tumour growth despite somatostatin analogue therapy, radiotherapy could be considered222,223 (see Part 1, Radiotherapy section2). After radiotherapy, at first 6-monthly and later 12-monthly follow-ups should monitor for the development of hypopituitarism or recurrence. Incidentalomas and NFPAs"
+  },
+  {
+    "id": "58da0091-5a4a-44bc-9a46-26cc3e1c7db7",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinically non-secreting pituitary ade- nomas account for 4–6% of all paediatric pituitary adenomas224,225 and for 10% of cases in a surgical series220, in stark difference to adult pituitary patients where NFPAs account for 15–30% of"
+  },
+  {
+    "id": "df566e4c-337a-425e-9fe3-1a55f32e2bb9",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically relevant pituitary adenomas and 50–60% of cases in a surgical series226. Depending on case selection criteria, NFPAs represent 13–56% of incidentally discovered pituitary lesions (incidentalomas) in large retrospective radiological series of CYP227–229. NFPAs also represent 25% of MEN1-associated pituitary lesions in CYP, and small lesions detected by screening can be seen in patients with AIP variants151,230,231"
+  },
+  {
+    "id": "a45c08ed-19df-49d7-88e3-c9863312f64b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . NFPAs in CYP usually present in the second decade of life, with increas- ing incidence thereafter9,228,230,232. There is no consistent male or female predisposition9,230,232–236, although a 2019 surgical series in CYP reported a slight female predominance220. Presentation. CYP with NFPAs, by definition, do not have features of a hypersecretory syndrome. Symptomatic NFPAs are macroadenomas, whereas microadenomas are usually discovered as a coincidental finding on an MRI scan. The"
+  },
+  {
+    "id": "f3938209-09d8-40aa-b59d-cebb57270f0c",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical features of macroadenomas at presentation result from mass effects on surrounding structures. These include headache, visual field defects, pituitary apoplexy (probably more common than in adult NFPA235,236) with or without mild prolactin elevation, or hypopituitarism manifesting as secondary amenorrhoea, delayed puberty, hypothyroidism, hypocortisolaemia, growth failure and/or hyperprolactinaemia9,220,228,230,232–234"
+  },
+  {
+    "id": "6098faac-fbc3-4c92-848e-f249c9e92d6e",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Headache, visual impair- ment and hypogonadism were the most common presenting features in a surgical series in CYP236. Immunohistochemistry for pituitary hor- mones in 14 NFPAs, from CYP aged 12–19 years, revealed 6 silent pluri- hormonal tumours, 3 silent lactotrophs, 1 each of a silent gonadotroph and a corticotroph, and 3 hormone-negative tumours (transcription factor staining not reported)236"
+  },
+  {
+    "id": "0b8b3221-29e5-400f-b86f-68a978248805",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . These proportions are different from those in adult patients, where silent gonadotrophinomas represent the majority of NFPAs. Non-functioning pituitary microadenomas do not usually cause hypopituitarism or visual abnormalities227."
+  },
+  {
+    "id": "1e1db9b3-a3fc-4eeb-afb2-9387128af578",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical or laboratory evidence of pitui- tary hormone hypersecretion (except mild hyperprolactinae- mia from pituitary stalk disruption); exclusion of elevation of serum level of α-fetoprotein (AFP) and β-human chorionic gonadotrophin (βHCG) and the absence of other suprasellar and intracranial lesions (strong recommendation, low-quality evidence, Delphi 100%). • Part 2: R50"
+  },
+  {
+    "id": "f29b67fe-570e-4bd7-ba04-54410128103b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | clinical] . • Part 2: R50. Offer baseline and dynamic evaluation of pitui- tary function to assess hypopituitarism and exclude hormone excess in all CYP with suspected NFPA (strong recommendation, low-quality evidence, Delphi 100%). If a pituitary mass is suspected on MRI, baseline and dynamic pitui- tary investigations should be undertaken as indicated"
+  },
+  {
+    "id": "ffa306e4-3f39-4457-b145-4860e7c46dac",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically to confirm the absence of pituitary hormone excess from a functioning adenoma or the presence of hormone deficiency. The MRI appearance of a small Rathke cleft cyst or pars intermedia cyst can present a differential"
+  },
+  {
+    "id": "45aafadb-e0dc-4dfd-bbd5-583da643172c",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinically non-functioning microadenoma. Stalk com- pression from macroadenomas, or rarely microadenomas237, can cause mild hyperprolactinaemia, usually below 2,000 mU/l (94 µg/l)19. Intracranial germ-cell tumours, more common in the adolescent age group than NFPAs, can present with similar MRI appearances238,239. AFP and βHCG (markers of germ-cell tumours) should be measured in the serum and, if"
+  },
+  {
+    "id": "31da6fde-498f-4e53-a6a4-fb86cfd4eb48",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically or radiologically indicated, also in the cerebrospinal fluid240. Hypopituitarism is common in children with symptomatic non-functioning pituitary macroadenoma9,220,228,230,232,233. Basal and dynamic pituitary assessment is recommended following"
+  },
+  {
+    "id": "419cec1f-4304-4dd2-8ad4-b442d30bf394",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of an NFPA together with prompt replacement therapy of any cortisol, thyroid hormone, sex steroid and GH deficiency to optimize surgical, growth and well-being outcomes. Arginine vasopressin deficiency (also known as central diabetes insipidus) is an extremely infrequent finding at"
+  },
+  {
+    "id": "fabf5ad2-9d5c-4f00-991e-42aa77af5afa",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of an NFPA unless the tumour has undergone apoplexy9,220,228,230,232,233, and its presence strongly suggests an alterna- tive"
+  },
+  {
+    "id": "1a95576e-d95a-4c65-b65d-1750bc6bf7a8",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] diagnosis such as a craniopharyngioma, histiocytosis or germ-cell tumour111,240. Visual deterioration is a well-described presentation of NFPA in CYP9,228,232,233 and an urgent indication for surgery to decompress the optic apparatus if sight is threatened. Thus, early assessment of visual acuity and visual fields is mandated111. Consensus statement • Part 2: R51"
+  },
+  {
+    "id": "ffb955f4-bb5c-470a-8cb5-73c54bd826db",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | diagnosis] . Consensus statement • Part 2: R51. There is no evidence to suggest a benefit of routine diagnostic biopsy in CYP of incidental pituitary masses whose radiological features are typical of a pituitary adenoma with no other intracranial abnormalities (strong recommendation, low-quality evidence, GDG consensus). A pituitary biopsy is not required in"
+  },
+  {
+    "id": "7be1ea37-01c9-4353-a809-9686989a7393",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically non-functioning lesions with MRI appearance strongly suggestive of a pituitary ade- noma and no other intracranial abnormality, which remain asympto- matic, without visual or pituitary function compromise, unchanged in size over time, and negative for serum βHCG and AFP. In these patients, the risk of a biopsy harming pituitary function is greater than the likeli- hood of achieving a ‘tissue’"
+  },
+  {
+    "id": "6caa7c19-b4dc-4b8e-b1d8-b624abbdc167",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment to CYP with NFPA only if the patient is symptomatic (hypopituitarism), the visual pathway is threatened or there is interval tumour growth on MRI (strong recommendation, low-quality evidence, Delphi 94%). • Part 2: R53. Offer transsphenoidal surgery as the"
+  },
+  {
+    "id": "347f228d-016e-4115-9518-e1b8beeaed9d",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of choice in CYP with NFPA needing surgical intervention (strong recommendation, high-quality evidence, Delphi 100%). The majority of non-functioning microadenomas in CYP are asymptomatic and detected incidentally or as part of a screening pro- gramme, with little data on their frequency, natural history or com- plication rates. By contrast, macroadenomas enlarge in over 40% of adult patients at 5 years241, while there are no equivalent data in CYP"
+  },
+  {
+    "id": "9a63f188-cff2-42ce-a798-33115188642c",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Surgical removal of a growing macroadenoma is an effective interven- tion to prevent further damage to surrounding tissues and cranial nerves9,228,229,230,232–234. • Part 2: R54. There is insufficient evidence to recommend medi- cal therapy, including cabergoline, in CYP with NFPA (moderate recommendation, low-quality evidence, Delphi 80%). No data are available to suggest that medical therapy (for example, dopamine agonists or somatostatin analogues) can induce tumour shrinkage in CYP with NFPA, and these medications are not recom- mended in adult guidelines"
+  },
+  {
+    "id": "66c885ca-71cc-4038-ab30-8280cb95d8ce",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | treatment] . Some inconsistent reports of effectiveness in adults with NFPAs receiving somatostatin analogues242 or dopamine agonists243–245 suggest that dopamine agonists might reduce tumour growth in some recurrent cases244,245. • Part 2: R55. Consider second surgery or radiotherapy for CYP with recurrent or symptomatic NFPAs (moderate recommendation, low-quality evidence, Delphi 94% and GDG consensus). Both surgery and radiotherapy have been used to treat recur- rent NFPA9,146,246–248 and the optimal"
+  },
+  {
+    "id": "c956e90c-1add-4420-bd92-44c9a8a6f201",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment modality for CYP is not clear. The specialist age-appropriate pituitary multidisciplinary team should make an individual"
+  },
+  {
+    "id": "76cc0ae3-3e14-481a-bc9c-61e5927368bc",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment recommendation, accounting for tumour location and any hypothalamic or cavernous sinus inva- sion, ease of surgery, and the age of the child. Local tumour control after radiotherapy for NFPA in CYP ranges from 80% to 97%249. After radiotherapy, at first 6-monthly and later 12-monthly follow-ups should monitor for the potential development of hypopituitarism or recur- rence. Temozolomide"
+  },
+  {
+    "id": "5abec4ce-5b35-4880-8146-4668baeb1c33",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | treatment] treatment was reported for one childhood-onset hormone-negative tumour ( and the above data, the GDG strengthened R55. Follow-up and surveillance. • Part 2: R56. Following NFPA surgery in CYP, offer post-operative MRI surveillance at a minimum of 3 and 6 months, and 1, 2, 3 and 5 years after surgery (strong recommendation, low-quality evidence, Delphi 89%). • Part 2: R57"
+  },
+  {
+    "id": "9611ed95-fcb9-4b3c-b8f1-860cb10cb222",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | treatment] . • Part 2: R57. In CYP with incidental NFPAs, offer MRI surveil- lance for microincidentalomas: at 12 months and, if stable, at 1–2 year intervals for 3 years with gradual reduction there- after; for macroincidentalomas: at 6 months and, if stable, annually for 3 years with gradual reduction thereafter (strong recommendation, low-quality evidence, Delphi 100%)"
+  },
+  {
+    "id": "4bd74d80-c852-41d3-b9d1-2e38c8c6c878",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Although evidence in CYP following pituitary surgery for NFPAs is lacking, data in adults show a recurrence rate of non-irradiated oper- ated pituitary adenomas of up to 38% of those with a visible residuum on post-operative MRI over a follow-up period of 5 years. A post-operative MRI at 3 months will assess the extent of residual tumour, with a fur- ther scan at 6 months to assess for recurrence and, if stable, a gradual reduction in the annual scanning frequency as above, with screening continuing lifelong251,252. The natural history of NFPA in CYP is unknown and could vary"
+  },
+  {
+    "id": "6b3ec200-f473-449d-a7c8-eee15feeb440",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . The natural history of NFPA in CYP is unknown and could vary. In adults, macroadenomas tend to have higher growth rates than micro- adenomas (12.5 macroadenomas grow over 100 patient-years versus 3.3 microadenomas)253. Microadenomas seem to follow a benign course in children227, and follow-up can be gradually reduced and stopped227–229. For macroadenomas, we recommend lifelong"
+  },
+  {
+    "id": "966387b8-c07e-4e45-a623-d05b0d900f4c",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical surveillance (as in adults), with an individualized radiological (MRI) surveillance strat- egy to identify those with rapid tumour progression or post-operative recurrence early, even if asymptomatic. Visual surveillance in patients with either operated or incidental macroadenomas should be adjusted to their individual needs. Retro- spective pituitary"
+  },
+  {
+    "id": "40f8e750-2ec1-4a44-9025-7711b4ecfe88",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment choice and timely remediation can carry far greater consequences on the developing body and brain as well as on secondary health, intellectual, visual and psychosocial adult outcomes. These can limit the quality of adult relationships and rep- resent challenges for parenting and employment over a long lifespan. The purpose of these"
+  },
+  {
+    "id": "1fdfab51-2942-44e2-9e53-364e8252557b",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations — the first comprehensive consensus guideline of its kind — is to equalize and optimize health care for CYP with pituitary adenomas, raise awareness of diagnostic and"
+  },
+  {
+    "id": "faefa6cf-b543-4023-af53-86a863f2ccd8",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment delays with potentially life-limiting complications, and improve access to modern pituitary-specific specialist centres, novel therapies, research and monitoring of long-term health and well-being outcomes. The latter must encompass the transition to adult services; closer integration of paediatric and adult pituitary services and data sets can only benefit CYP. Key developments have occurred over the past few years regarding the"
+  },
+  {
+    "id": "bf184ed5-9c47-429d-93ef-a7296e102c5c",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . 2) (Supplementary that CYP can access centralized speciality pituitary multidisciplinary advisory panels across the age range and establishing national and international data registries of morbidity outcomes are in the best interest of CYP and vital to informing future best practice recommen-"
+  },
+  {
+    "id": "31db1cbc-eeed-4f8b-a181-bb23200976db",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | recommendations] vital to informing future best practice recommen- dations and to improving the long-term quality of life of these children and young people"
+  },
+  {
+    "id": "d1945f0f-42c9-4fe1-b593-c0c6bffcaa53",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . Published online: xx xx xxxx References 1. Brouwers, M. C. et al. AGREE II: advancing guideline development, reporting and evaluation in health care. Can. Med. Assoc. J. 182, E839–842 . 2. Korbonits, M. et al. Consensus guideline for the"
+  },
+  {
+    "id": "74b8f53a-8135-4f8b-be31-c1482b64b9b5",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations. Nat. Rev. Endocrinol. . 3. Hoffmann, A., Adelmann, S., Lohle, K., Claviez, A. & Muller, H. L. Pediatric prolactinoma: initial presentation,"
+  },
+  {
+    "id": "b43bdebe-4a01-445e-959f-32572c29f623",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment, and long-term prognosis. Eur. J. Pediatr. 177, 125–132 . 4. Colao, A. et al. Prolactinomas in children and adolescents."
+  },
+  {
+    "id": "fce99d72-2458-4e11-aade-24391f110d6c",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical profile and long term follow up of children and adolescents with prolactinomas. Pituitary 12, 186–189 . 9. Cannavo, S. et al."
+  },
+  {
+    "id": "fe86b85e-c9e5-4155-b448-8e7972816010",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of prolactinomas in children and adolescents: a retrospective single-centre analysis and review of the literature. Horm. Res. Paediatr. 89, 157–165 . 12. Alikasifoglu, A., Celik, N. B., Ozon, Z. A., Gonc, E. N. & Kandemir, N."
+  },
+  {
+    "id": "ecc202f7-4439-45f5-9a26-391095c0bb57",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical aspects of pituitary tumour genetics. Endocrine 71, 663–674 . 14. Sonigo, C. et al. Hyperprolactinemia-induced ovarian acyclicity is reversed by kisspeptin administration. J. Clin. Invest. 122, 3791–3795 . 15. Eren, E. et al."
+  },
+  {
+    "id": "468e723b-a093-457f-8836-faf10aaac2dc",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical and Laboratory characteristics of hyperprolactinemia in children and adolescents: National survey. J. Clin. Res. Pediatr. Endocrinol. 11, 149–156 . 16. Casanueva, F. F. et al. Guidelines of the Pituitary Society for the"
+  },
+  {
+    "id": "65d5429c-fcf1-41d4-994f-39a02102d592",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical hypothyroidism. Eur. J. Intern. Med. 35, 106–110 . 21. Honbo, K. S., van Herle, A. J. & Kellett, K. A. Serum prolactin levels in untreated primary hypothyroidism. Am. J. Med. 64, 782–787 . 22. Sievertsen, G. D., Lim, V. S., Nakawatase, C. & Frohman, L. A. Metabolic clearance and secretion rates of human prolactin in normal subjects and in patients with chronic renal failure. J. Clin. Endocrinol. Metab. 50, 846–852 . 23. Opladen, T. et al. Consensus guideline for the"
+  },
+  {
+    "id": "7d366469-4600-4c42-9e30-6d4e74139950",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | clinical] clinical and radiological features. Eur. J. Clin. Invest. 37, 552–557 . 27. McKenna, T. J. Should macroprolactin be measured in all hyperprolactinaemic sera? Clin. Endocrinol. 71, 466–469 . 28. Fideleff, H. L. et al. Macroprolactinemia in childhood and adolescence: a cause of asymptomatic hyperprolactinemia. Horm. Res. 53, 16–19 . 29. Tutunculer, F., Darendeliler, F., Aygun, M. & Hekim, N. Macroprolactinemia in childhood and adolescence: a cause of hyperprolactinemia. Turk. J. Pediatr"
+  },
+  {
+    "id": "96ed1fb7-704d-413d-9a82-1c30f5d3adc2",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Macroprolactinemia in childhood and adolescence: a cause of hyperprolactinemia. Turk. J. Pediatr. 48, 143–147 . 30. St-Jean, E., Blain, F. & Comtois, R. High prolactin levels may be missed by immunoradiometric assay in patients with macroprolactinomas. Clin. Endocrinol. 44, 305–309 . 31. Boesten, L. S. M., Krabbe, J. G. & de Rijke, Y. B. The high dose hook effect in prolactinomas; following the guidelines? Ned. Tijdschr. Klin. Chem. Labgeneesk 40, 230–233 . 32. Webster, J. et al"
+  },
+  {
+    "id": "86ed32c5-6c93-4351-9038-026a5eb3d7ea",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Tijdschr. Klin. Chem. Labgeneesk 40, 230–233 . 32. Webster, J. et al. Dose-dependent suppression of serum prolactin by cabergoline in hyperprolactinaemia: a placebo controlled, double blind, multicentre study. European Multicentre Cabergoline Dose-finding Study Group. Clin. Endocrinol. 37, 534–541 . 33. Colao, A. et al. Macroprolactinoma shrinkage during cabergoline"
+  },
+  {
+    "id": "0e512e63-e226-4b85-8afe-35f0feb0d6df",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment is greater in naive patients than in patients pretreated with other dopamine agonists: a prospective study in 110 patients. J. Clin. Endocrinol. Metab. 85, 2247–2252 . 34. Webster, J. et al. A comparison of cabergoline and bromocriptine in the"
+  },
+  {
+    "id": "973b1606-284f-467f-9f0f-ddec4210d31a",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of hyperprolactinemic amenorrhea. Cabergoline Comparative Study Group. N. Engl. J. Med. 331, 904–909 . 35. Catli, G. et al. Hyperprolactinemia in children:"
+  },
+  {
+    "id": "8128f951-01ad-4a3a-895c-7df637066676",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of prolactinomas in 150 patients. J. Clin. Endocrinol. Metab. 93, 4721–4727 . 43. de Castro, L. F. et al. Beneficial effects of high doses of cabergoline in the"
+  },
+  {
+    "id": "b441d869-85ec-4a44-b58f-bc87b58e409b",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of giant prolactinoma resistant to dopamine agonists: a case report with a 21-year follow-up. Horm. Res. Paediatr. 89, 63–70 . 44. Brichta, C. M., Wurm, M., Krebs, A., Schwab, K. O. & van der Werf-Grohmann, N. Start low, go slowly — mental abnormalities in young prolactinoma patients under cabergoline therapy. J. Pediatr. Endocrinol. Metab. 32, 969–977 . 45. Spinks, J. J. & Ryan, F. J. Cabergoline resistance in pediatric prolactinomas. J. Pediatr. Hematol. Oncol. 31, 377–379 . 46. Huang, C., Ezzat, S., Asa, S. L. & Hamilton, J"
+  },
+  {
+    "id": "ea7cc820-853c-4e05-8879-4e5d18a7f052",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Pediatr. Hematol. Oncol. 31, 377–379 . 46. Huang, C., Ezzat, S., Asa, S. L. & Hamilton, J. Dopaminergic resistant prolactinomas in the peripubertal population. J. Pediatr. Endocrinol. Metab. 19, 951–953 . 47. Kreutzer, J. et al. Operative"
+  },
+  {
+    "id": "95e84432-283d-4268-ac3f-d0aaf91fcae5",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment with dopamine agonists. Pituitary 14, 222–230 . 49. Abe, T. & Ludecke, D. K. Transnasal surgery for prolactin-secreting pituitary adenomas in childhood and adolescence. Surg. Neurol. 57, 369–378 . 50. Perry, A. et al. Pediatric pituitary adenoma: case series, review of the literature, and a skull base"
+  },
+  {
+    "id": "11abb3a1-88a8-41e0-87b8-d675cc83ce79",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical, hormonal, and neuroradiological characteristics and therapeutic outcomes of prolactinomas in children and adolescents at a single center. Front. Endocrinol. 11, 527 . 53. Zamanipoor Najafabadi, A. H. et al. Surgery as a viable alternative first-line"
+  },
+  {
+    "id": "9596bb73-2b1c-44c6-ad62-eb62d49801f3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for prolactinoma patients. A systematic review and meta-analysis. J. Clin. Endocrinol. Metab. 105, e32–e41 . 54. Stiles, C. E., Tetteh-Wayoe, E. T., Bestwick, J., Steeds, R. P. & Drake, W. M. A meta-analysis of the prevalence of cardiac valvulopathy in hyperprolactinemic patients treated with cabergoline. J. Clin. Endocrinol. Metab. 104, 523–538 . 55. Stiles, C. E. et al. Incidence of cabergoline-associated valvulopathy in primary care patients with prolactinoma using hard cardiac endpoints. J. Clin. Endocrinol. Metab. 106, e711–e720 . 56. Stiles, C. E., Steeds, R. P. & Drake, W. M"
+  },
+  {
+    "id": "daa00335-fca2-4a5c-8e3d-18c998bc3e53",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Clin. Endocrinol. Metab. 106, e711–e720 . 56. Stiles, C. E., Steeds, R. P. & Drake, W. M. Monitoring patients receiving dopamine agonist therapy for hyperprolactinaemia. Ann. Endocrinol. 82, 182–186 . 57. Steeds, R. et al. Echocardiography and monitoring patients receiving dopamine agonist therapy for hyperprolactinaemia: a joint position statement of the British Society of Echocardiography, the British Heart Valve Society and the Society for Endocrinology. Clin. Endocrinol. 90, 662–669 . 58. McCormack, A. et al."
+  },
+  {
+    "id": "745551f1-7f7c-4ecf-8c81-347e863cd49a",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of 200 children with Cushing’s disease. J. Clin. Endocrinol. Metab. 98, 892–901 . 75. Storr, H. L. et al. Factors influencing cure by transsphenoidal selective adenomectomy in paediatric Cushing’s disease. Eur. J. Endocrinol. 152, 825–833 . 76. Storr, H. L. & Savage, M. O."
+  },
+  {
+    "id": "baab7870-6d3a-4ed8-97ba-aa5548c883a5",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment — experience from a single paediatric centre. Pediatr. Endocrinol. Diabetes Metab. 25, 127–143 . 81. Nieman, L. K. et al. The"
+  },
+  {
+    "id": "8703e780-0baa-4407-9fb1-27fb033b78e5",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] Diagnosis and complications of Cushing’s syndrome: a consensus statement. J. Clin. Endocrinol. Metab. 88, 5593–5602 . 85. Batista, D. L., Riar, J., Keil, M. & Stratakis, C. A. Diagnostic tests for children who are referred for the investigation of Cushing syndrome. Pediatrics 120, e575-86 . 86. Ferrigno, R. et al. Paediatric Cushing’s disease:"
+  },
+  {
+    "id": "2c432986-1857-4c40-ad16-922caf63a04f",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] Diagnosis, manifestations, laboratory investigations, and prognosis in pediatric and adult Cushing’s disease in a large center in China. Front. Endocrinol. 12, 749246 . 93. Turan, H. et al. Diagnostic value of bilateral petrosal sinus sampling in children with Cushing disease: a multi-center study. J. Clin. Res. Pediatr. Endocrinol. 14, 29–36 . 94. Oldfield, E. H. et al. Petrosal sinus sampling with and without corticotropin-releasing hormone for the differential"
+  },
+  {
+    "id": "035b26aa-aeeb-4d2b-ac0c-233f33494c25",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of Cushing’s syndrome. N. Engl. J. Med. 325, 897–905 . 95. Moszczynska, E. et al. The effects of sampling lateralization on bilateral inferior petrosal sinus sampling for pediatric Cushing’s disease — a single endocrinology centre experience and review of the literature. Front. Endocrinol. 12, 650967 . 96. Lienhardt, A. et al. Relative contributions of inferior petrosal sinus sampling and pituitary"
+  },
+  {
+    "id": "e827eb89-1de9-481c-be71-e1e8ae29988d",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] Treatment of adrenocorticotropin-dependent Cushing’s syndrome: a consensus statement. J. Clin. Endocrinol. Metab. 93, 2454–2462 . 103. Knappe, U. J. & Ludecke, D. K. Transnasal microsurgery in children and adolescents with Cushing’s disease. Neurosurgery 39, 484–492 . 104. Linglart, A. & Visot, A. Cushing’s disease in children and adolescents [French]. Neurochirurgie 48, 271–280 . 105. Personnier, C. et al."
+  },
+  {
+    "id": "48a71521-b602-423e-aeae-a22ee80d8491",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of pediatric somatotropinoma: case study of an aggressive tumor due to a new AIP mutation and extensive literature review. Horm. Res. Paediatr. 75, 392–402 . 106. Yordanova, G. et al. Long-term outcomes of children treated for Cushing’s disease: a single center experience. Pituitary 19, 612–624 . 107. Alexandraki, K. I. et al. Long-term remission and recurrence rates in Cushing’s disease: predictive factors in a single-centre study. Eur. J. Endocrinol. 168, 639–648 . 108. Storr, H. L. et al."
+  },
+  {
+    "id": "79e02d9d-7c68-404c-b1c5-2c75b7fe8641",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment. J. Clin. Endocrinol. Metab. 88, 34–37 . 109. Acharya, S. V. et al. Radiotherapy in paediatric Cushing’s disease: efficacy and long term follow up of pituitary function. Pituitary 13, 293–297 . 110. Jennings, A. S., Liddle, G. W. & Orth, D. N."
+  },
+  {
+    "id": "b3e38ad1-804a-4f5d-b8ee-b833100a3378",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations. Eur. J. Endocrinol. 184, P1–P16 . 122. Dupuis, C. C. et al. Abnormal puberty in paediatric Cushing’s disease: relationship with adrenal androgen, sex hormone binding globulin and gonadotrophin concentrations. Clin. Endocrinol. 66, 838–843 . 123. Gourgari, E. et al"
+  },
+  {
+    "id": "746c8c0b-049c-4565-871d-b48a4f837d9b",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . 66, 838–843 . 123. Gourgari, E. et al. Post-operative growth is different in various forms of pediatric Cushing’s syndrome. Endocr. Relat. Cancer 21, L27–31 . 124. Magiakou, M. A., Mastorakos, G. & Chrousos, G. P. Final stature in patients with endogenous Cushing’s syndrome. J. Clin. Endocrinol"
+  },
+  {
+    "id": "9d7776a7-4a44-4474-9943-c7e9bff46ee3",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . J. Clin. Endocrinol. Metab. 79, 1082–1085 . 125. Magiakou, M. A., Mastorakos, G., Gomez, M. T., Rose, S. R. & Chrousos, G. P. Suppressed spontaneous and stimulated growth hormone secretion in patients with Cushing’s disease before and after surgical cure. J. Clin. Endocrinol. Metab. 78, 131–137"
+  },
+  {
+    "id": "e80eb9c5-5769-4dc7-88e3-6a257692c5df",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 3,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . J. Clin. Endocrinol. Metab. 78, 131–137 . 126. Acharya, S. V. et al. Bone age and factors affecting skeletal maturation at"
+  },
+  {
+    "id": "f0d87032-c675-442a-a795-f86c15889ff6",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of paediatric Cushing’s disease. Pituitary 13, 355–360 . 127. Peters, C. J. et al. Factors influencing skeletal maturation at"
+  },
+  {
+    "id": "5a569124-064f-4eef-b5c4-ea4a130125ab",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis of paediatric Cushing’s disease. Horm. Res. 68, 231–235 . 128. Davies, J. H. et al. Final adult height and body mass index after cure of paediatric Cushing’s disease. Clin. Endocrinol. 62, 466–472 . 129. Boronat, M. et al. Combined"
+  },
+  {
+    "id": "1d3c0c80-bb84-4b9a-a326-0fc920eba5c3",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment with GH and anastrozole in a pubertal boy with Cushing’s disease and postsurgical GH deficiency. Eur. J. Endocrinol. 166, 1101–1105 . 130. Leong, G. M. et al. Effects of child- and adolescent-onset endogenous Cushing syndrome on bone mass, body composition, and growth: a 7-year prospective study into young adulthood. J. Bone Miner. Res. 22, 110–118 . 131. Estrada, J. et al. The long-term outcome of pituitary irradiation after unsuccessful transsphenoidal surgery in Cushing’s disease. N. Engl. J. Med. 336, 172–177 . 132. Chan, L. F. et al"
+  },
+  {
+    "id": "b731712d-ff67-4da1-b1e3-bdd93e59816a",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . N. Engl. J. Med. 336, 172–177 . 132. Chan, L. F. et al. Long-term anterior pituitary function in patients with paediatric Cushing’s disease treated with pituitary radiotherapy. Eur. J. Endocrinol. 156, 477–482 . 133. Dorn, L. D. et al. The longitudinal course of psychopathology in Cushing’s syndrome after correction of hypercortisolism. J. Clin. Endocrinol. Metab. 82, 912–919 . 134. Merke, D. P. et al. Children experience cognitive decline despite reversal of brain atrophy one year after resolution of Cushing syndrome. J. Clin. Endocrinol. Metab. 90, 2531–2536 . 135. Ragnarsson, O"
+  },
+  {
+    "id": "712acedb-340d-488c-82aa-e6a5fdb04d26",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Clin. Endocrinol. Metab. 90, 2531–2536 . 135. Ragnarsson, O., Berglund, P., Eder, D. N. & Johannsson, G. Long-term cognitive impairments and attentional deficits in patients with Cushing’s disease and cortisol-producing adrenal adenoma in remission. J. Clin. Endocrinol. Metab. 97, E1640–1648 . 136. Hou, B. et al. Reversibility of impaired brain structures after transsphenoidal surgery in Cushing’s disease: a longitudinal study based on an artificial intelligence-assisted tool. J. Neurosurg. 134, 512–521 . 137. Keil, M. F. et al"
+  },
+  {
+    "id": "43e0461c-0ce3-4f5c-ad49-3a0db6c50d88",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Neurosurg. 134, 512–521 . 137. Keil, M. F. et al. Quality of life in children and adolescents 1-year after cure of Cushing syndrome: a prospective study. Clin. Endocrinol. 71, 326–333 . 138. Batista, D. L., Oldfield, E. H., Keil, M. F. & Stratakis, C. A. Postoperative testing to predict recurrent Cushing disease in children. J. Clin. Endocrinol. Metab. 94, 2757–2765 . 139. Salenave, S., Boyce, A. M., Collins, M. T. & Chanson, P. Acromegaly and McCune-albright syndrome. J. Clin. Endocrinol. Metab. 99, 1955–1969 . 140. Kirschner, L. S. et al"
+  },
+  {
+    "id": "c084578e-7259-4452-a162-f1cee138bdd5",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Clin. Endocrinol. Metab. 99, 1955–1969 . 140. Kirschner, L. S. et al. Mutations of the gene encoding the protein kinase A type I-α regulatory subunit in patients with the Carney complex. Nat. Genet. 26, 89–92 . 141. Trivellin, G. et al. Gigantism and acromegaly due to Xq26 microduplications and GPR101 mutation. N. Engl. J. Med. 371, 2363–2374 . 142. Srirangam Nadhamuni, V. et al. GHRH secretion from a pancreatic neuroendocrine tumor causing gigantism in a patient with MEN1. Endocrinol. Diabetes Metab. Case Rep. 67, 20-0208 . 143. Borson-Chazot, F. et al"
+  },
+  {
+    "id": "3036e659-27ee-406b-8b09-c6d2360c8a82",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Endocrinol. Diabetes Metab. Case Rep. 67, 20-0208 . 143. Borson-Chazot, F. et al. Acromegaly induced by ectopic secretion of GHRH: a review 30 years after GHRH discovery. Ann. Endocrinol. 73, 497–502 . 144. Burton, T., Le Nestour, E., Neary, M. & Ludlam, W. H. Incidence and prevalence of acromegaly in a large US health plan database. Pituitary 19, 262–267 . 145. Mindermann, T. & Wilson, C. B. Pediatric pituitary adenomas. Neurosurgery 36, 259–268 . 146. Pandey, P., Ojha, B. K. & Mahapatra, A. K. Pediatric pituitary adenoma: a series of 42 patients. J. Clin. Neurosci. 12, 124–127 . 147"
+  },
+  {
+    "id": "83e7a629-d0d2-4c07-8e81-544c09f1b286",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . K. Pediatric pituitary adenoma: a series of 42 patients. J. Clin. Neurosci. 12, 124–127 . 147. Iacovazzo, D. et al. Germline or somatic GPR101 duplication leads to X-linked acrogigantism: a clinico-pathological and genetic study. Acta Neuropathol. Commun. 4, 56 . 148. Naves, L. A. et al. Aggressive tumor growth and"
+  },
+  {
+    "id": "01cb7c0b-0610-4d6f-aee4-d53988fdd2de",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical evolution in a patient with X-linked acro-gigantism syndrome. Endocrine 51, 236–244 . 149. Rostomyan, L. et al."
+  },
+  {
+    "id": "39894a80-0c51-4e79-af91-39bffc1e1373",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical and genetic characterization of pituitary gigantism: an international collaborative study in 208 patients. Endocr. Relat. Cancer 22, 745–757 . 150. Katznelson, L. et al. Acromegaly: an Endocrine Society"
+  },
+  {
+    "id": "73e95a8b-e420-4334-bb83-e60f179607ab",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical practice guideline. J. Clin. Endocrinol. Metab. 99, 3933–3951 . 151. Hernandez-Ramirez, L. C. et al. Landscape of familial isolated and young-onset pituitary adenomas: prospective"
+  },
+  {
+    "id": "5a5ff6f9-3934-4fa8-8ae2-3ad60fb5c11d",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis in AIP mutation carriers. J. Clin. Endocrinol. Metab. 100, E1242–1254 . 152. Ali, O., Banerjee, S., Kelly, D. F. & Lee, P. D."
+  },
+  {
+    "id": "786e3ac4-a841-42fb-b541-9090593a9d38",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical profile and therapeutic responses. Endocr. Relat. Cancer 22, 353–367 . 163. Daly, A. F. et al. GHRH excess and blockade in X-LAG syndrome. Endocr. Relat. Cancer 23, 161–170 . 164. Clayton, K. L. et al. Loss of the normal relationships between growth hormone, growth hormone-binding protein and insulin-like growth factor-I in adolescents with insulin-dependent diabetes mellitus. Clin. Endocrinol. 41, 517–524 . 165. Weber, M. M., Auernhammer, C. J., Lee, P. D., Engelhardt, D. & Zachoval, R"
+  },
+  {
+    "id": "33135683-020b-44d0-872c-0f55ffba6739",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . 41, 517–524 . 165. Weber, M. M., Auernhammer, C. J., Lee, P. D., Engelhardt, D. & Zachoval, R. Insulin-like growth factors and insulin-like growth factor binding proteins in adult patients with severe liver disease before and after orthotopic liver transplantation. Horm. Res. 57, 105–112 . 166. Haspolat, K. et al. Relationships between leptin, insulin, IGF-1 and IGFBP-3 in children with energy malnutrition. Clin. Biochem. 40, 201–205 . 167. Svan, H., Ritzen, E. M., Hall, K. & Johansson, L"
+  },
+  {
+    "id": "0f9ebb12-8b9d-4193-8c8c-258a717c2455",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of tall girls: dose dependency of effects on subsequent growth and IGF-I levels in blood. Acta Paediatr. Scand. 80, 328–332 . 168. Pokrajac, A. et al. Variation in GH and IGF-I assays limits the applicability of international consensus criteria to local practice. Clin. Endocrinol. 67, 65–70 . 169. Fleseriu, M. et al. A Pituitary Society update to acromegaly"
+  },
+  {
+    "id": "22175dc4-dcc9-41a4-9b22-21b13a4d9454",
+    "tumor_type": "pituitary",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | diagnosis] diagnosis and follow-up. J. Clin. Endocrinol. Metab. 87, 3537–3542 . 175. Barkan, A. L., Beitins, I. Z. & Kelch, R. P. Plasma insulin-like growth factor-I/somatomedin-C in acromegaly: correlation with the degree of growth hormone hypersecretion. J. Clin. Endocrinol. Metab. 67, 69–73 . 176. Oldfield, E. H. et al. Correlation between GH and IGF-1 during"
+  },
+  {
+    "id": "04d86743-68c1-4120-9099-c489da30b85b",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for acromegaly. J. Neurosurg. 126, 1959–1966 . Consensus statement 177. Nomikos, P., Buchfelder, M. & Fahlbusch, R. The outcome of surgery in 668 patients with acromegaly using current criteria of biochemical ‘cure’. Eur. J. Endocrinol. 152, 379–387 . 178. Stratakis, C. A., Kirschner, L. S. & Carney, J. A."
+  },
+  {
+    "id": "16aa5733-fb50-4de7-87fd-daf8d0498616",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations for patient evaluation. J. Clin. Endocrinol. Metab. 86, 4041–4046 . 179. Daly, A. F. et al. Pheochromocytomas and pituitary adenomas in three patients with MAX exon deletions. Endocr. Relat. Cancer 25, L37–L42 . 180. Cambiaso, P. et al"
+  },
+  {
+    "id": "22f2daed-281f-4c77-b1b8-d41ea0dab9f3",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . Cancer 25, L37–L42 . 180. Cambiaso, P. et al. Growth hormone excess in children with neurofibromatosis type-1 and optic glioma. Am. J. Med. Genet. A 173, 2353–2358 . 181. Drimmie, F. M. et al. Gigantism due to growth hormone excess in a boy with optic glioma. Clin. Endocrinol. 53, 535–538 . 182"
+  },
+  {
+    "id": "e43d3546-a6bc-437a-a0e9-d32a80402118",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment in a 4-year-old girl with neurofibromatosis type 1. Horm. Res. 65, 1–5 . 183. Ahmed, S. et al. Outcome of transphenoidal surgery for acromegaly and its relationship to surgical experience. Clin. Endocrinol. 50, 561–567 . 184. Dyer, E. H., Civit, T., Visot, A., Delalande, O. & Derome, P. Transsphenoidal surgery for pituitary adenomas in children. Neurosurgery 34, 207–212 . 185. Bhansali, A. et al. Adolescent acromegaly:"
+  },
+  {
+    "id": "fb334c99-1dbc-42f1-8842-850a9d4ade50",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment outcome. J. Pediatr. Endocrinol. Metab. 23, 1047–1054 . 186. Jallad, R. S., Musolino, N. R., Kodaira, S., Cescato, V. A. & Bronstein, M. D. Does partial surgical tumour removal influence the response to octreotide-LAR in acromegalic patients previously resistant to the somatostatin analogue? Clin. Endocrinol. 67, 310–315 . 187. Petrossians, P. et al. Gross total resection or debulking of pituitary adenomas improves hormonal control of acromegaly by somatostatin analogs. Eur. J. Endocrinol. 152, 61–66 . 188. Karavitaki, N. et al"
+  },
+  {
+    "id": "f31a4600-b4de-409b-a74f-8fcc6e4b5a53",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Eur. J. Endocrinol. 152, 61–66 . 188. Karavitaki, N. et al. Surgical debulking of pituitary macroadenomas causing acromegaly improves control by lanreotide. Clin. Endocrinol. 68, 970–975 . 189. Nagata, Y. et al. Growth hormone-producing pituitary adenomas in childhood and young adulthood:"
+  },
+  {
+    "id": "6ad042e8-dc04-4cbf-90b3-64c6cf793390",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical features and outcomes. Pituitary 21, 1–9 . 190. Yang, C., Li, G., Jiang, S., Bao, X. & Wang, R. Preoperative somatostatin analogues in patients with newly-diagnosed acromegaly: a systematic review and meta-analysis of comparative studies. Sci. Rep. 9, 14070 . 191. Khan, Z. H. & Rasouli, M. R. Intubation in patients with acromegaly: experience in more than 800 patients. Eur. J. Anaesthesiol. 26, 354–355 . 192. Seidman, P. A., Kofke, W. A., Policare, R. & Young, M"
+  },
+  {
+    "id": "f37d8d84-dedc-4e40-9853-8d3b1f6c8718",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Eur. J. Anaesthesiol. 26, 354–355 . 192. Seidman, P. A., Kofke, W. A., Policare, R. & Young, M. Anaesthetic complications of acromegaly. Br. J. Anaesth. 84, 179–182 . 193. Cuny, T. et al. Acromegaly in Carney complex. Pituitary 22, 456–466 . 194. Moran, A. et al. Gigantism due to pituitary mammosomatotroph hyperplasia. N. Engl. J. Med. 323, 322–327 . 195. Daniel, A., d’Emden, M. & Duncan, E. Pituitary gigantism treated successfully with the growth hormone receptor antagonist, pegvisomant"
+  },
+  {
+    "id": "011abcb9-feae-4ff0-b6e3-0eb2c30efc34",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Pituitary gigantism treated successfully with the growth hormone receptor antagonist, pegvisomant. Intern. Med. J. 43, 345–347 . 196. Espinosa-de-los-Monteros, A. L., Gonzalez, B., Vargas, G., Sosa, E. & Mercado, M. Octreotide LAR"
+  },
+  {
+    "id": "cc94a412-e54a-4bc9-9651-6f738afff61f",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of acromegaly in “real life”: long-term outcome at a tertiary care center. Pituitary 18, 290–296 . 197. Daly, A. F. et al. AIP-mutated acromegaly resistant to first-generation somatostatin analogs: long-term control with pasireotide LAR in two patients. Endocr. Connect. 8, 367–377 . 198. Tahara, S., Murakami, M., Kaneko, T. & Shimatsu, A. Efficacy and safety of long-acting pasireotide in Japanese patients with acromegaly or pituitary gigantism:"
+  },
+  {
+    "id": "ea468482-9f54-4726-b58a-a48a7f0a9c26",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of acromegaly: a study in 64 patients. J. Clin. Endocrinol. Metab. 83, 374–378 . 203. Tessaris, D. et al. Growth hormone-insulin-like growth factor 1 axis hyperactivity on bone fibrous dysplasia in McCune-Albright syndrome. Clin. Endocrinol. 89, 56–64 . 204. Dutta, P. et al. Surgery, octreotide, temozolomide, bevacizumab, radiotherapy, and pegvisomant"
+  },
+  {
+    "id": "6b4c5a4d-0735-41c4-b266-976a51638936",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of an AIP mutation positive child. J. Clin. Endocrinol. Metab. 104, 3539–3544 . 205. Rodd, C. et al. Somatic GPR101 duplication causing X-Linked acrogigantism (XLAG)-"
+  },
+  {
+    "id": "cb954cc1-10f0-4e91-9c25-f1b25db822f4",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment with somatostatin analogs. Thyroid 22, 1076–1079 . 216. Kessler, M., David, R., Pawelczak, M., Hanono, A. & Shah, B. Thyrotropin-secreting pituitary adenoma in an adolescent boy: challenges in"
+  },
+  {
+    "id": "9c2f6632-f203-4978-8f73-fcfeeb8de7a9",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment for TSH-secreting pituitary adenoma. Endocr. J. 62, 21–27 . 222. Avramides, A. et al. TSH-secreting pituitary macroadenoma in an 11-year-old girl. Acta Paediatr. 81, 1058–1060 . 223. Mazerkina, N. et al. Thyrotropin-secreting pituitary adenoma in an 11-year-old boy with type 1 autoimmune polyglandular syndrome. J. Pediatr. Endocrinol. Metab. 29, 237–240 . 224. Yamaguchi-Okada, M., Inoshita, N., Nishioka, H., Fukuhara, N. & Yamada, S. Clinicopathological analysis of nonfunctioning pituitary adenomas in patients younger than 25 years of age. J. Neurosurg. Pediatr. 9, 511–516 . 225"
+  },
+  {
+    "id": "ecc9d339-a371-4567-a82b-0c8badea6475",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . J. Neurosurg. Pediatr. 9, 511–516 . 225. Guaraldi, F., Storr, H. L., Ghizzoni, L., Ghigo, E. & Savage, M. O. Paediatric pituitary adenomas: a decade of change. Horm. Res. Paediatr. 81, 145–155 . 226. Saeger, W. et al. Pathohistological classification of pituitary tumors: 10 years of experience with the German Pituitary Tumor Registry. Eur. J. Endocrinol. 156, 203–216 . 227. Thaker, V. V., Lage, A. E., Kumari, G., Silvera, V. M. & Cohen, L. E."
+  },
+  {
+    "id": "cedbc7e0-559a-4cb9-ada1-8cd96e87f583",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical course of nonfunctional pituitary microadenoma in children: a single-center experience. J. Clin. Endocrinol. Metab. 104, 5906–5912 . 228. Souteiro, P. et al. Pituitary incidentalomas in paediatric age are different from those described in adulthood. Pituitary 22, 124–128 . 229. Shareef, M. et al. Pituitary incidentalomas in paediatric population: incidence and characteristics. Clin. Endocrinol. 94, 269–276 . 230. Daly, A. F. et al."
+  },
+  {
+    "id": "c04c2016-238f-4830-aed6-5d96bc418c69",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical characteristics and therapeutic responses in patients with germ-line AIP mutations and pituitary adenomas: an international collaborative study. J. Clin. Endocrinol. Metab. 95, E373–383 . 231. Goudet, P. et al. MEN1 disease occurring before 21 years old: a 160-patient cohort study from the Groupe d’etude des Tumeurs Endocrines. J. Clin. Endocrinol. Metab. 100, 1568–1577 . 232. Nishio, S. et al. Pituitary tumours in adolescence:"
+  },
+  {
+    "id": "cc81107d-ed1a-4cd6-866e-3c04afbf85f9",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical analysis of 10 cases. J. Endocrinol. Invest. 24, 92–97 . 235. Zhang, N., Zhou, P., Meng, Y., Ye, F. & Jiang, S. A retrospective review of 34 cases of pediatric pituitary adenoma. Childs Nerv. Syst. 33, 1961–1967 . 236. Wang, H. et al. Nonfunctioning pituitary adenomas in pediatric and adolescent patients: a"
+  },
+  {
+    "id": "ecdb7a33-66a3-43f4-9086-1bac3767905b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical analysis of a series of 14 patients. J. Neurooncol. 148, 179–186 . 237. Kruse, A., Astrup, J., Gyldensted, C. & Cold, G. E. Hyperprolactinaemia in patients with pituitary adenomas. The pituitary stalk compression syndrome. Br. J. Neurosurg. 9, 453–457 . 238. Sautner, D., Saeger, W. & Ludecke, D. K. Tumors of the sellar region mimicking pituitary adenomas. Exp. Clin. Endocrinol. 101, 283–289 . 239. Kidooka, M., Okada, T., Nakajima, M. & Handa, J"
+  },
+  {
+    "id": "5ba3d55c-a6fe-4ec5-86ca-c18ad86164f6",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Exp. Clin. Endocrinol. 101, 283–289 . 239. Kidooka, M., Okada, T., Nakajima, M. & Handa, J. Intra- and suprasellar germinoma mimicking a pituitary adenoma-case report. Neurol. Med. Chir. 35, 96–99 . 240. Cerbone, M. et al."
+  },
+  {
+    "id": "3fcffbde-4a79-4cec-972d-bc7962841df2",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical practice consensus guideline. Lancet Child. Adolesc. Health 5, 662–676 . 241. Karavitaki, N. et al. What is the natural history of nonoperated nonfunctioning pituitary adenomas? Clin. Endocrinol. 67, 938–943 . 242. Warnet, A. et al. The effect of somatostatin analogue on chiasmal dysfunction from pituitary macroadenomas. J. Neurosurg. 71, 687–690 . Consensus statement 243. Pivonello, R. et al. Dopamine receptor expression and function in"
+  },
+  {
+    "id": "2a6906e8-9c0e-4ecc-870b-dbf1ddd4569d",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically nonfunctioning pituitary adenomas with dopamine agonists. Eur. J. Endocrinol. 175, 63–72 . 245. Batista, R. L. et al. Cabergoline in the"
+  },
+  {
+    "id": "d4262da3-676d-4038-ae13-9a597b77af48",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical trial. Am. J. Clin. Oncol. 42, 221–227 . 246. Wilson, P. J., De-Loyde, K. J., Williams, J. R. & Smee, R. I. A single centre’s experience of stereotactic radiosurgery and radiotherapy for non-functioning pituitary adenomas with the linear accelerator (Linac). J. Clin. Neurosci. 19, 370–374 . 247. Keshavarzi, S. et al. Initial"
+  },
+  {
+    "id": "b39bcb3f-0f1e-4989-a94d-ba69b30484f2",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical experience with frameless optically guided stereotactic radiosurgery/radiotherapy in pediatric patients. Childs Nerv. Syst. 25, 837–844 . 248. Mehrazin, M. Pituitary tumors in children:"
+  },
+  {
+    "id": "51706c2a-53d6-4871-92f4-db8ec5fe4126",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical analysis of 21 cases. Childs Nerv. Syst. 23, 391–398 . 249. Becker, G. et al. Radiation therapy in the multimodal"
+  },
+  {
+    "id": "4117be86-9769-48d4-b36e-8f013ba53ba9",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment approach of pituitary adenoma. Strahlenther. Onkol. 178, 173–186 . 250. Tampourlou, M. et al. Outcome of nonfunctioning pituitary adenomas that regrow after primary"
+  },
+  {
+    "id": "09343327-cd8a-4eb6-a3aa-ec71c932dc85",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment: a study from two large UK centers. J. Clin. Endocrinol. Metab. 102, 1889–1897 . 251. Freda, P. U. et al. Pituitary incidentaloma: an Endocrine Society"
+  },
+  {
+    "id": "f0fcbe0f-2c17-4e16-8d69-f86e134d6fbf",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical practice guideline. J. Clin. Endocrinol. Metab. 96, 894–904 . 252. Deutschbein, T. et al. First German guideline on diagnostics and therapy of"
+  },
+  {
+    "id": "03714694-f4a9-42ca-aa3f-4157e1b5c1e5",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinically non-functioning pituitary tumors. Exp. Clin. Endocrinol. Diabetes 129, 250–264 . 253. Fernandez-Balsells, M. M. et al. Natural history of nonfunctioning pituitary adenomas and incidentalomas: a systematic review and metaanalysis. J. Clin. Endocrinol. Metab. 96, 905–912 . 254. Gryngarten, M. G. et al. Spontaneous ovarian hyperstimulation syndrome caused by a follicle-stimulating hormone-secreting pituitary macroadenoma in an early pubertal girl. Horm. Res. Paediatr. 73, 293–298 . 255"
+  },
+  {
+    "id": "306e9a73-3c1f-4046-aa87-f9de9453e16b",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical review: functioning gonadotroph adenomas. J. Clin. Endocrinol. Metab. 99, 4423–4433 . 256. Whitelaw, B. C. et al. Temozolomide in the"
+  },
+  {
+    "id": "f14c1528-741d-4bbf-a97f-d396ee292283",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] treatment of a child with a prolactin secreting macroadenoma with temozolomide. J. Pediatr. Endocrinol. Metab. 29, 1413–1415 . 258. Lasolle, H. et al. Temozolomide"
+  },
+  {
+    "id": "d8fa339c-26ff-4dd6-b439-23427e98e629",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . Horm. Res. Paediatr. 86, 21–26 . 262. Martinelli, C. E. Jr., Sader, S. L., Oliveira, E. B., Daneluzzi, J. C. & Moreira, A. C. Salivary cortisol for screening of Cushing’s syndrome in children. Clin. Endocrinol. 51, 67–71 . 263. Thoren, M. et al."
+  },
+  {
+    "id": "c76433c8-e347-4d47-b303-b1e150398e10",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | treatment] Treatment of Cushing’s disease in childhood and adolescence by stereotactic pituitary irradiation. Acta Paediatr. Scand. 75, 388–395 . Acknowledgements The development of this consensus guideline was sponsored by unrestricted grants from professional societies (The Society of British Neurosurgical Surgeons, Children’s Cancer and Leukaemia Group (CCLG) and British Society for Paediatric Endocrinology and Diabetes), patient support groups (Association of Multiple Endocrine Neoplastic Disorders (AMEND), Success Charity and The Pituitary Foundation) and from Sandoz Pharmaceuticals"
+  },
+  {
+    "id": "adb62e40-9e68-4f1f-bc1e-9f55d503e98a",
+    "tumor_type": "pituitary",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | treatment] . All, except Sandoz, were stakeholders. Sandoz supported administrative and travel expenses after the initial seed funding ended and had no role in instigating the endeavour, the development of guideline methodology or the final"
+  },
+  {
+    "id": "2b2987ec-3617-4171-96cf-e8b942883d8f",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations. The CCLG provided administrative support throughout the development of these consensus statements and the Royal College of Paediatrics and Child Health (RCPCH) provided advice and appraisal to ensure the process met rigorous AGREE II guideline standards"
+  },
+  {
+    "id": "19bb1765-6b54-4bce-bf2e-320a97a8e7dc",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . The CCLG, British Society for Paediatric Endocrinology and Diabetes, AMEND, Success Charity, Society of British Neurosurgical Surgeons or The Pituitary Foundation did not influence the decisions of the Guideline Development Group (GDG) nor the"
+  },
+  {
+    "id": "f7dede8c-e936-4f0e-8382-f481fcaf5742",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[pituitary | recommendations] . We would like to thank all of the stakeholders who contributed comments to this consensus guideline at various stages of development, including members of the Society for Endocrinology, Society of British Neurological Surgeons, British Paediatric Neurosurgical Group, Royal College of Physicians,"
+  },
+  {
+    "id": "f4e69c40-5f02-4fc7-a4b8-b1b21e3b2248",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[pituitary | recommendations] Neurosurgical Group, Royal College of Physicians, British Society for Paediatric Endocrinology and Diabetes, British Society of Paediatric Radiology, RCPCH, British Neuropathology Society, and the Association for"
+  },
+  {
+    "id": "16408ec2-affa-4e85-afd1-457ab6e60f08",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical Biochemistry and Laboratory Medicine as well as patient organizations AMEND, Success Charity and the Pituitary Foundation. The GDG would like to thank the Project Board members and Delphi panellists (Supplementary guideline. The GDG would also like to thank Rosa Nieto Hernandez ("
+  },
+  {
+    "id": "cf8dd204-23e7-466c-9dc4-4d18baad096a",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] Clinical Lead for Evidence Base Medicine and Appraisals), both at the Research and Quality Improvement Directorate of the RCPCH, for their advice and appraisal of this consensus guideline at different stages"
+  },
+  {
+    "id": "19a94e0f-6a4f-4381-b3db-3d89c3a48e07",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . We also wish to thank Stephen Shalet (University of Manchester UK), William Drake (Queen of London, London UK), Mark Gurnell (University of Cambridge, Cambridge, UK), Luis Syro (Queen of London, London, UK), Di Zou (London, UK), Lucas Castro (Queen of London, London, UK), Sarah Farndon (Great Ormond Street Hospital for Children, London, UK), Mary Dang (Queen of London, London UK), Amy Ronaldson (Queen of London, London, UK), Rezvan Salehidoost (Queen of London, London, UK), Gabriela Mihai"
+  },
+  {
+    "id": "5e335c70-c79e-4698-aa7b-1ea6df0534e8",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] (Queen of London, London, UK), Rezvan Salehidoost (Queen of London, London, UK), Gabriela Mihai (Queen of London, London, UK) and Benjamin Loughrey (Queen’s University Belfast, Belfast, UK) for their help in updating the literature search, grading the papers from the literature search, reviewing the manuscript and providing administrative support"
+  },
+  {
+    "id": "91ac701b-232b-4fb3-9053-c5afff174805",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Author contributions All authors researched data for the article. M.K., J.C.B., J. A., J.H.D., J.E., D.F., C.E.H., T.S.J., S.S., I.S., M.R.D., N.G., N.T., F.M.S., H.L.S. and H.A.S. contributed substantially to"
+  },
+  {
+    "id": "cc2f5daa-1697-46f5-bfa3-8d9ea6f5e02e",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations cited here are a guide and might not be appropriate for use in all situations. The decision to adopt any of the"
+  },
+  {
+    "id": "3ec83491-3352-4b70-adf5-d2046b9482c5",
+    "tumor_type": "pituitary",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[pituitary | recommendations] recommendations cited here is the responsibility of the treating clinician and must be made in the light of individual patient circumstances, the wishes of the patient and their family,"
+  },
+  {
+    "id": "08d97164-8a87-4473-acae-c88570fc9dc3",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[pituitary | clinical] clinical expertise, and resources. Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations. Springer Nature or its licensor (e.g"
+  },
+  {
+    "id": "efb4c8f4-e814-4cce-a430-7543c70f73c5",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law. © Springer 1Centre for Endocrinology, William Harvey Research Institute, Barts and the London School of Medicine and Dentistry, Queen of London, London, UK"
+  },
+  {
+    "id": "1ebd4fd0-cf03-4090-8ae7-9e348f8e3ef4",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . 2Alder Hey Children’s Hospital, Liverpool, UK. 3Department of Endocrinology, Medical College, Krakow, Poland. 4University Hospitals Birmingham NHS Foundation Trust, Birmingham, UK. 5University Hospital Southampton NHS Foundation Trust, Southampton, UK. 6Neuroradiology, Barts Health NHS Trust, London, UK. 7Plymouth Hospitals NHS Trust, Plymouth, UK. 8The Christie NHS Foundation Trust, Manchester, UK. 9Great Ormond Street Institute of Child Health, University College London, London, UK"
+  },
+  {
+    "id": "8cf1d341-16a9-44f5-a3cf-94840ed95e25",
+    "tumor_type": "pituitary",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[pituitary | clinical] . 9Great Ormond Street Institute of Child Health, University College London, London, UK. 10Great Ormond Street Hospital for Children NHS Foundation Trust, London, UK. 11Sheffield Children’s and Sheffield Teaching Hospitals NHS Foundation Trust, Sheffield, UK. 12The Leeds Teaching Hospitals NHS Trust, Leeds, UK. 13Norwich and Norfolk NHS Foundation Trust, Norwich, UK. 14University College London Hospitals NHS Foundation Trust, London, UK."
+  }
+]

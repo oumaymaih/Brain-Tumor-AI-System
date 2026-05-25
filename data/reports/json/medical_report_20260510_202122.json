@@ -1,0 +1,30 @@
+{
+    "classification": {
+        "tumor_present": true,
+        "confidence": 0.999945878982544,
+        "tumor_type": "glioma"
+    },
+    "segmentation": {
+        "mask_path": "data/outputs/masks/glioma_mask.png",
+        "pixel_spacing": [
+            1.0,
+            1.0
+        ]
+    },
+    "aggregated_result": {
+        "tumor_present": true,
+        "confidence": 0.999945878982544,
+        "tumor_type": "glioma",
+        "area": 1180.0,
+        "max_diameter_mm": 21.51251220703125,
+        "location": "lower-left region"
+    },
+    "medical_report": {
+        "findings": "A glioma measuring approximately 21.5 mm in diameter is identified in the lower-left region, with an area of 1180.0.",
+        "impression": "Findings are compatible with a gliomatous lesion.",
+        "recommendations": [
+            "MRI follow-up may be considered.",
+            "Clinical monitoring is advised."
+        ]
+    }
+}

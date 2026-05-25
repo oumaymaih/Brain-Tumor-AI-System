@@ -1,0 +1,978 @@
+[
+  {
+    "id": "70330216-f314-4c13-a176-e3fee681d099",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] Clinical Medicine, Faculty of Medicine and Dentistry, University of Bergen, Bergen, Norway (M.L.J.); Department of Neurosurgery, Hôpital Erasme, Université Libre de Bruxelles, Brussels, Belgium (F.L.); Service de Neuroradiologie, Hopital Lariboisiere, Paris, France (E.H.); Department of Neurosurgery, University Hospital San Carlos, Universidad Complutense de Madrid, Madrid, Spain (K.S.); Hospital Clinico Universitario San Carlos, Madrid, Spain (K.S"
+  },
+  {
+    "id": "736ef9f5-fb05-469c-a2ae-8c94be2193c5",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .S.); Hospital Clinico Universitario San Carlos, Madrid, Spain (K.S.); CyberKnife Centre, Genesiscare Madrid, Madrid, Spain (K.S.); Departments of Neurology and Neurosurgery,"
+  },
+  {
+    "id": "ec29bec3-136c-4a1d-adc8-5255a4344658",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] Clinical Neuroscience Center, University Hospital Zurich, Zurich, Switzerland (E.L.); Department of Neurology, Amphia Hospital, Breda, the Netherlands (D.N.); Center for Neurooncology, Comprehensive Cancer Center, University Hospital Tübingen, Tübingen, Germany (G.T.); Department of Neuro-Oncology, City of Health and Hospital, Turin, Italy (R.S.); Department of Neurology,"
+  },
+  {
+    "id": "db46c52c-981e-463c-a7ba-867fec77d99c",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] Clinical Neuroscience Center, University Hospital and University of Zurich, Zurich, Switzerland (M.W.) Corresponding Author: Roland Goldbrunner, MD, Center of Neurosurgery, Department of General Neurosurgery, University Hospital of Cologne, Kerpener Str. 62, 50937 Cologne, Germany"
+  },
+  {
+    "id": "87f8a81b-104c-4b19-a9fe-49aca8581c00",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] diagnosis according to the WHO classification. A role for molecular pro- filing including gene panel sequencing and genomic methylation profiling is emerging. A gross total surgical resection including the involved dura is often curative. Inoperable or recurrent tumors requiring"
+  },
+  {
+    "id": "c2c3381f-7991-404a-a818-6e5ae98765e0",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment can be treated with radiosurgery, if the size or the vicinity of critical structures allows that, or with fractionated radiotherapy (RT)."
+  },
+  {
+    "id": "545b2721-23cf-4505-b1f9-101f83cd5f7b",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] Treatment concepts combining surgery and radiosurgery or fractionated RT are increasingly used, although there remain con- troversies regard timing, type, and dosing of the various RT approaches. Radionuclide therapy targeting somatostatin receptors is an experimental approach, as are all approaches of systemic pharmacotherapy. The best albeit modest"
+  },
+  {
+    "id": "83af04d4-181d-4686-a551-1fd0240254e7",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment has been yet defined. Downloaded from by guest on 04 May 2026 1822 Goldbrunner et al. EANO guideline on meningioma . Observation is the first option in incidental, asymptomatic, suspected meningiomas. 2. Surgical resection is the first option for growing or symptomatic tumors. 3. Radiosurgery or fractionated radiotherapy may be complementary therapies or even alternative approaches to surgery in certain situations. 4. Molecular diagnostics are developing rapidly. Tissue asservation for molecular diagnostics and future targeted therapies is highly recommended"
+  },
+  {
+    "id": "204c4bb7-7d1b-4f3f-a446-cf436eef3a74",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . Tissue asservation for molecular diagnostics and future targeted therapies is highly recommended. In 2016, the European Association of Neuro-Oncology (EANO) issued its first guideline on the"
+  },
+  {
+    "id": "ac01d6a9-fa69-4cf2-a007-1bc70ed44e71",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] diagnosis and treat- ment of meningiomas.1 Since then, the level of evidence for diagnostic and therapeutic decisions has increased in var- ious areas. Numerous reports about molecular genetics of meningiomas of different WHO grades provided valuable insight into meningioma biology and"
+  },
+  {
+    "id": "f8ef9ef8-81ee-4420-8bea-af7e872f80a7",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical studies have become available and the new WHO classification of 2021 reshapes the diagnostic approach to meningioma. Accordingly, a task force of the EANO was mandated to reevaluate the current literature on meningiomas and to update the guidelines on the"
+  },
+  {
+    "id": "7e8ed758-267d-4361-9500-172ec6bbb6ad",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment of meningiomas are represented in the EANO task force. As a first step, representatives of these disciplines in different European countries were evaluated regarding their"
+  },
+  {
+    "id": "f96678de-951b-46da-9888-db5e9c87f72e",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical and scientific activities and guide- line expertise by the EANO guidelines committee and in- vited to join the task force. Specialists in Neuroradiology, Neurosurgery, Neuropathology, Radiation Oncology, and Medical Neurooncology were invited. Next, the focus areas of the updated guideline and sensitive and specific keywords as well as the combination of keywords were defined by the guideline committee. The main keywords were: chemotherapy,"
+  },
+  {
+    "id": "43fcf4ba-0e90-4d8e-9574-d7bb3f4dc436",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical profession and scientific profile. The individual authors searched the Medline database, the Cochrane Library, Embase Ovid, Cancer Net, and Science Citation Index, using the defined keywords, from May 2016 to May 2020. Inclusion of a small number of older references was accepted if necessary to provide evidence. All types of articles in all languages represented by the members of the task force were con- sidered"
+  },
+  {
+    "id": "b48f9f40-2673-46e6-b0bb-03dd1d993b66",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | clinical] . The references searched by the single authors were evaluated in a consensus process with the participation of all authors and 120 papers were selected for the final guide- line. According to a guideline of the European Federation of Neurological Societies,2 scientific evidence was rated into classes I-IV, and references were labeled as levels A-C. If sufficient evidence for a recommendation was not avail- able, advice as a “good practice point” was offered."
+  },
+  {
+    "id": "d304a07e-1383-4293-8365-1f63b405aa2a",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] diagnosis of intracra- nial meningiomas with high probability in most cases.9 Typically, meningiomas are isointense on T1-weighted sequences and hyperintense on T2-weighted and fluid- attenuated inversion recovery (FLAIR) sequences. They show strong contrast enhancement and a dural tail at the perimeter of the tumor. WHO grade 2 or 3 histology might be suspected based on the extent of edema as- sessed on FLAIR and on heterogeneous contrast enhancement.10 CT with bone window setting is val- uable to assess hyperostosis of the adjacent bone and intraosseous tumor growth"
+  },
+  {
+    "id": "813e106c-d339-4996-86fa-f764adc20c1c",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . Meningiomas express so- matostatin receptor 2 and can be delineated by PET after injection of somatostatin analogs such as 68Ga-DOTATATE (DOTA-D-Phe1-Tyr3-octreotate) or 90Y-DOTATOC (DOTA- D-Phe1-Tyr3-octreotide) (see Figure 1). This exploration, not yet available as standard practice, is helpful in dis- tinguishing tumor from healthy tissue and postoperative tissue changes.9,11–13 When"
+  },
+  {
+    "id": "c808f1e8-ce0a-4934-95a9-01f879f928eb",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] diagnosis of meningioma has been steadily declining, but it may pro- vide useful information in particular cases when a major sinus (lateral sinus or superior sagittal sinus) seems in- vaded by the tumor and MRI angiography provides in- sufficient information. 3D venous angiography provides accurate information concerning the patency of the sinus and the collateral venous drainage.16 Preoperative embolization is not recommended in cur- rent practice and has been associated with increased risk of postoperative cardiovascular complications"
+  },
+  {
+    "id": "8902a250-b258-4bf3-ba48-65c0afd54b95",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] .17 A recent randomized trial identified as the only potential benefit of embolization a reduction in surgery time.18 Individual deci- sions for embolization should thus be left to the discretion of the surgical team. It may be useful when the feeding ar- teries are not accessible to the surgeons such as in petro- clival meningiomas. In this situation, embolization aims to occlude the meningeal branch of the ascending pharyngeal artery or the tentorial branch of the internal carotid artery"
+  },
+  {
+    "id": "a744d1bd-40e1-40aa-a852-a0f655ed2dc8",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . Histopathology and Molecular Pathology The WHO classification system describes 15 different me- ningioma subtypes, 9 of which are allotted WHO grade 1, 3 WHO grade 2, and 1 WHO grade 3 ( ningioma depends on mitotic rate, brain invasion, or specific histological features. While brain invasion has been intro- duced as new criterion for atypical meningioma WHO grade 2 in the 2016 WHO classification, several recent studies have challenged its prognostic role.20,21 However, brain invasion remains an independent criterion for atypical meningioma WHO grade 2 in the WHO classification 2021"
+  },
+  {
+    "id": "1566e522-d4dd-48be-aebf-fcc5ae5475fe",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . In contrast to previous versions of the classification, molecular markers are now introduced as grading criteria for selected subtypes: be- sides histological features, secretory meningiomas can also PET A B C D E F CT + PET-CT MRI + CM scan in coronar plane, (B) PET-gamma-scan in axial plane, (C) com- puted tomography in axial plane, (D) fusion of computed tomography and PET-scan in axial plane, (E) MRI T1-weighted with CM in coronar plane, and (F) MRI T1-weighted with CM in axial plane"
+  },
+  {
+    "id": "3384d28a-8830-409d-800f-322e6acebfc6",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical course even without postsurgical radiotherapy (RT). Despite the progress in the molecular understanding of meningioma, only few markers of"
+  },
+  {
+    "id": "cfbbd1d2-4836-4af8-9b6d-4e10ec15dfd8",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical relevance have emerged so far. The most frequent alterations in all WHO grades are chromosome 22q deletions and mutation of the other NF2 allele. With increasing aggressiveness and WHO grade, NF2 mutant meningiomas accumulate copy number alterations, of which deletion of chromosomal arm 1p and chromosome 10 are typically the first events, and with CDKN2A/B homozygous deletion indicating a highly aggressive course"
+  },
+  {
+    "id": "0d9f7c6f-81fc-4177-9f9f-f021e92d1143",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .23 In WHO grade 1 NF2 wild-type meningiomas, several other mutations are found with the following overall fre- quencies: AKT1 (up to 20%), SMO (up to 11%), KLF4 (up to 28%), PIK3CA (up to 7%), and TRAF7 (up to 40%).24–29 AKT1 and KLF4 mutations often occur in combination with TRAF7 mutations, while isolated TRAF7 mutations are rare. AKT1/TRAF7 and SMO mutations are typical for the meningothelial subtype, particularly in skull base lo- calizations"
+  },
+  {
+    "id": "17dce983-aa2e-47dc-ad16-99825507aba7",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . KLF4/TRAF7 mutations constitute the driver alteration in secretory meningiomas and can serve as al- ternative criterium, besides secretory granula, to identify this subtype. Due to their association with meningothelial WHO grade 1 meningiomas, mutations in AKT1 and SMO, are dis- cussed as markers for low risk of recurrence"
+  },
+  {
+    "id": "59d5ba05-e3be-4739-b8c2-417f6b31bec6",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .30,31 However, larger studies assessing their independent prognostic value are lacking, and their association with meningothelial meningioma is less strong than that of KLF4 with the secretory subtype, preventing their use as criteria for grading. Similarly, the correlation with morphology sug- gests defining subtypes by mutations. Most literature on these mutations is, however, confounded, eg, by enrich- ment for certain subtypes or focusing on NF2 wild-type meningiomas, thus precluding robust"
+  },
+  {
+    "id": "54e78d34-7e83-4466-848d-576d7b7c9ff8",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical course of WHO grade 3 meningiomas re- mains to be determined. TERT promoter mutations have already been substanti- ated as a marker of high risk of recurrence,36,37 and thus are an independent criterium for WHO grade 3 in the new WHO classification"
+  },
+  {
+    "id": "e1fb03b6-4c82-461a-9c63-361614996243",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .22 aNovel molecular criterion for subtype, besides histology features, in WHO classification 2021. Downloaded from by guest on 04 May 2026 1825 Goldbrunner et al. EANO guideline on meningioma Neuro- Oncology of the tumor, necessitating considerate sampling for DNA extraction. Similarly, homozygous deletions of CDKN2A/B are associated with unfavorable outcome independent of histology, thus also sufficing as a marker for WHO grade 3 in the new WHO classification"
+  },
+  {
+    "id": "10ef45c7-abad-44db-8612-1f92ec481648",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .36,38,39 For pediatric meningiomas, YAP1 fusions can be an alter- native driver to the often germline-associated SMARCE1, BAP1, or NF2 mutations.40 The implications of subjective interpretation of his- tological criteria, and of spatial and longitudinal het- erogeneity of mutations, may be overcome by DNA methylation-based subtyping of meningioma"
+  },
+  {
+    "id": "8dcf96bd-90be-42dd-b56f-e54256a449aa",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 5,
+    "priority": "high",
+    "text": "[méningiome | clinical] . Different subgroups and classifier algorithms have been proposed which may provide prognostic information beyond the updated WHO classification and candidate gene panel sequencing.22,41,42 These data on molecular characteristics, especially copy number alterations and mutations, suggest that a future molecularly based classification will have the potential to direct individualized meningioma-specific therapy ( testing should therefore be standard of practice"
+  },
+  {
+    "id": "e87dc776-4b77-4871-a217-492ced748946",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 6,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Therapeutic Strategies Observation The number of incidental meningiomas has increased be- cause of the broad availability of neuro"
+  },
+  {
+    "id": "2ea9527b-c123-4b3f-ba1a-029a429737e7",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment from 1997 to 2013. Fifty-nine tumors (25.4%) showed rapid growth. Tumor size (odds ratio per cm3 1.07, P = .000), the absence of calcification (odds ratio 3.87, P = .004), peritumoral edema (odds ratio 2.74, P = .025), and hyperintense or isointense signal on T2-weighted MRI (odds ratio 3.76, P = .049) were predictors of tumor growth rate.56 The authors suggest a weighted scoring system that predicts the specific probability of rapid tumor growth for patients with untreated meningioma"
+  },
+  {
+    "id": "840ff689-a08a-4de8-94c4-94cac0ac7059",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . The requirement for long-term follow-up for every patient with an incidental me- ningioma is debatable. Islim et al developed a prognostic model to personalize monitoring regimes for patients with incidental asymptomatic meningiomas"
+  },
+  {
+    "id": "d0f49570-c4d4-4f2c-8121-db384a435fe8",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .57 By combining data on patient age, performance status, co-morbidities, and MRI features (meningioma hyperintensity, peritumoral edema, proximity to neurovascular structures, size) patients are categorized as low, medium, or high risk for growth and progression, and an individualized monitoring strategy can be developed and the calculator is freely available ( Moreau et al developed"
+  },
+  {
+    "id": "7cb7025a-b52f-432e-8a62-d691201a6ed1",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment for the majority of symptomatic or enlarging meningiomas is surgery. There are no ran- domized trials comparing surgery to other therapies for meningioma. Evidence for the effectiveness of surgery as monotherapy is derived from institutional case series which established that extent of resection (EOR) is an im- portant prognostic factor.59,60 This is commonly still cat- egorized using the Simpson classification.61 However, in"
+  },
+  {
+    "id": "a539c774-7189-4a6f-9eed-89f502cc2150",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical trials, EOR is often defined as either gross total re- section (ie, no residual solid tumor) or subtotal resection. This definition has been adopted by research organiza- tions such as the European Organization for Research and"
+  },
+  {
+    "id": "edbffdde-abb9-4822-a617-1d92c4b632e2",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | treatment] Treatment of Cancer (EORTC) and the Radiation Therapy Oncology Group (RTOG).62 The fundamental principles of meningioma surgery are maximum safe resection with low morbidity and preserva- tion of neurological function. While the aim is gross total resection (all involved dura and bone), EOR is determined by tumor location, consistency, size, and proximity or in- volvement of critical neurovascular structures. Although EOR is the only modifiable risk factor for recurrence, striving to achieve a gross total resection should not be at the expense of neurological or cognitive function"
+  },
+  {
+    "id": "c3f32472-3193-4deb-8fc3-7fe7c790431c",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | treatment] . When gross total resection is not possible, a planned subtotal resection should be undertaken to preserve neurological function. Residual meningioma can then be monitored or treated with postoperative conformal fractionated RT or stereotactic radiosurgery (SRS). Successful surgery achieves 2 goals—relief of neurolog- ical symptoms and mass effect and provision of tissue for"
+  },
+  {
+    "id": "6f8f17e5-7a6c-4f16-acc4-47ca5edc51b3",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] . Surgical risks should be fully discussed with Drug Class Molecular Target/Biomarker AKT inhibitor AKT1 (pGlu17Lys) mutation24,25 Hedgehog inhibitor SMO (pTrp535Leu) mutation24,25 FAK inhibitor NF2 (merlin) loss43,44 Immune checkpoint in- hibitor PD-L1, PD-L2, B7-H3, and CTLA-445–47 VEGF or VEGFR inhibitor VEGF or VEGFR248–50 PI3K inhibitor PI3K29 mTOR inhibitor mTOR51,52 Somatostatin analog Somatostatin receptors51 Gemcitabine Cytidin53 Abbreviation: AKT, gene coding for protein kinase B; FAK, focal ad- hesion kinase; mTOR, mammalian target of rapamycin; PI3K, phospho- inositol-3-kinase;"
+  },
+  {
+    "id": "cb87f0ce-0b31-4415-8195-6546543b5218",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] focal ad- hesion kinase; mTOR, mammalian target of rapamycin; PI3K, phospho- inositol-3-kinase; VEGF, vascular endothelial growth factor"
+  },
+  {
+    "id": "75d1452f-aed8-49eb-aa60-dfa5713d35c2",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . Downloaded from by guest on 04 May 2026 1826 Goldbrunner et al. EANO guideline on meningioma the patients prior to surgery including location-specific risks and more general risks such as seizures and hydro- cephalus. Careful preoperative planning with attention to neurovascular anatomy will maximize surgical success and minimize morbidity. Special attention has to be paid to neurocognitive impairment, which might be present in a high proportion of patients.63,64 It may be relieved by sur- gery"
+  },
+  {
+    "id": "36bbcdaf-32cf-4c11-a4e7-350524d535a1",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 4,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] .63,64 It may be relieved by sur- gery.65,66 On the other hand, postoperative neurocognitive impairment represents a significant surgical risk. Image guidance should be used routinely and al- lows multiple datasets to be integrated into the surgical plan, including DOTATATE PET"
+  },
+  {
+    "id": "3cc16aa7-0415-470b-8608-3c6dee2dd018",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment using subtotal surgery and SRS is in- creasingly used. Cranial nerve outcome was addressed in a registry-based analysis of 150 patients who received resection and SRS of skull base meningiomas at dif- ferent locations. In 19% of patients, cranial nerve func- tion improved after SRS, 10% suffered from deterioration 10 years after SRS. The rate of deterioration increased with time being 3.5% after 1 year, 5.5% after 3 years, and 7% after 5 years"
+  },
+  {
+    "id": "661c7022-005a-4e22-a30b-675ba1af8adb",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .5% after 1 year, 5.5% after 3 years, and 7% after 5 years. In the field of highly precise irradiation, the concept of fractionated radiosurgery has evolved within the last years with a view to preserving cranial nerve function in pa- tients with large tumor volumes. Image-guided, frameless technology enables multisession procedures with stereo- tactic precision. In several studies, this principle has been used for skull base meningiomas,77 particularly perioptic tumors.78 Two to five fractions with doses of 4-10 Gy per fraction are commonly used, resulting in total doses of 18-25 Gy"
+  },
+  {
+    "id": "c78acbad-8878-4d56-adb4-e5dc0f0b35d9",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . A comparison of fractionated stereotactic RT (me- dian 33 sessions) and Cyber Knife-based hypofractionated radiosurgery (median 5 sessions) using pooled data of 3 centers revealed no differences regarding local control and toxicity making short-term hypofractionated radiosurgery a convenient option.77 There are little data for radiosurgery of spinal meningiomas which can be performed as single-dose radiosurgery or in a hypofractionated manner, too"
+  },
+  {
+    "id": "1b95632d-a714-4b44-9ab5-f760c6b45fb3",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .76,79 Fractionated External Beam RT Fractionated external beam RT remains an important com- ponent in the therapeutic armamentarium for the manage- ment of meningiomas. For patients with meningiomas not safely amenable to surgery, or after incomplete surgical re- section, few large retrospective studies published over the past 3 years have confirmed current EANO guidelines giving class III evidence with"
+  },
+  {
+    "id": "8c7fc797-c392-4209-a6f0-4809373c5cdf",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | recommendations] .80,81 In a series of 7811 patients with WHO grade 2 and 1936 patients with WHO grade 3 meningiomas obtained from the US National Cancer Database who un- derwent surgical resection and/or RT from 2004 to 2014, the 5-year overall survival (OS) rate was 75.9% in patients with grade 2, and 55"
+  },
+  {
+    "id": "5f59c24a-e865-41dc-a279-608b2673a601",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[méningiome | recommendations] .9% in patients with grade 2, and 55.4% in patients with grade 3 meningiomas (P < .0001). In patients with meningiomas grade 2, gross total resection and postsurgical fractionated RT were independent predictors of improved survival.81"
+  },
+  {
+    "id": "0c14251f-63a1-4766-86d9-02bdddf3df7a",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical outcomes report from the same trial, Rogers et al83 showed PFS of 58.8%, local control of 68.9%, and OS of 78.6% after 3 years with a median follow-up of 4.0 years in 53 patients who were treated with intensity modified radiotherapy (60 Gy/30 fractions) for high-risk meningioma, defined by new or recurrent WHO grade 3 or recurrent WHO grade 2 menin- gioma of any resection extent or newly diagnosed WHO grade 2 tumor after subtotal resection"
+  },
+  {
+    "id": "78936a00-99f4-4bc8-b16a-0d5685ef21d8",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Combined acute and late adverse events occurred in about 40% of pa- tients and were limited to CTCAE (Common Terminology Criteria for Adverse Events) grades 1-3, except for 1 single necrosis-related death. Downloaded from by guest on 04 May 2026 1827 Goldbrunner et al"
+  },
+  {
+    "id": "6073de71-8b36-4912-b74d-e783f68b25b9",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Downloaded from by guest on 04 May 2026 1827 Goldbrunner et al. EANO guideline on meningioma Neuro- Oncology Using the same primary endpoint of 3-year PFS >70%, 56 patients with newly diagnosed WHO grade 2 meningioma who underwent gross total resection followed by fraction- ated RT were evaluated in the EORTC 22042-26042 phase II study.84 The estimated 3-year PFS, OS, and local failure were 88.7%, 98%, and 14.3%, respectively, with a late toxicity of grade 3 or more observed in 14% of patients"
+  },
+  {
+    "id": "b6325b3d-10cb-4442-a745-ec8fe382c17f",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .3%, respectively, with a late toxicity of grade 3 or more observed in 14% of patients. Noteworthy, patients accrued in this trial were treated with a higher radiation dose, 60 Gy delivered in 2.0 Gy fractions, compared with NRG/RTOG trial"
+  },
+  {
+    "id": "f958c992-d61b-48f2-ab97-9aa7b2abfa63",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .0 Gy fractions, compared with NRG/RTOG trial. Both US and European trials suggest potential bene- fits of fractionated RT for patients with intermediate and high-risk meningiomas with acceptable toxicity; however, the question of whether early adjuvant RT reduces the risk of tumor recurrence after gross total surgical resec- tion of WHO grade 2 meningiomas remains unanswered"
+  },
+  {
+    "id": "6d40b4d3-eb0b-4acf-b9e6-4d8c646a192d",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Additionally, in the area of DNA methylation22 and molec- ular profiling85 it may be possible to predict patient’s in- dividual outcome based on clinicopathological features which could predict the probability of recurrence and to identify high-risk tumors who could benefit from adjuvant"
+  },
+  {
+    "id": "5271d2b4-1d94-4dc3-8b08-9938e21d4319",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment.86 The use of RT may avoid the need for further surgical procedures but must be balanced against the po- tential risks of long-term toxicity, which include but are not limited to neurocognitive impairment, hypopituita- rism, and secondary, radiation-induced tumors. A phase III intergroup trial (ROAM/EORTC 1308, ISRCTN71502099) was activated in 2016 for these patients, randomizing them between observation and adjuvant RT"
+  },
+  {
+    "id": "e9915ee5-eab2-4821-8582-c7a644cf1bd5",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .87 This active study has an accrual target of 190 patients and over 60% of the patients have been currently accrued in the UK, Ireland, Spain, Switzerland, Italy, Belgium, France, and Australia/New Zealand. The primary outcome measure is PFS (ie, time to MRI evidence of tumor recurrence) and secondary outcome measures include assessing the tox- icity of RT, quality of life, neurocognitive function, time to second-line"
+  },
+  {
+    "id": "91a0f4a8-385d-4dc1-a3e3-54aede8dd4d4",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment, OS, and incremental cost per quality-adjusted life year (QALY) gained.88 A similar trial, NRG-BN003 (NCT03180268) is currently enrolling in the US. The role of any type of RT in spinal meningiomas was addressed in a recent review using the US National Cancer Database. Among 10 458 patients with spinal meningioma between 2004 and 2015, 268 patients had received any type of RT; 131 patients had surgery plus R, 137 patients had received radiation alone (in 61% radiosurgery). Large tumor size and “borderline” or “malignant” histology were associated with increased use of RT"
+  },
+  {
+    "id": "66d9c1e0-c522-4221-ba16-8efc08267418",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . There appeared to be no association with OS, but RT was associated with a re- duction of mortality in the subset of borderline and “malig- nant” tumors.89 Pharmacotherapy The role of pharmacotherapy in meningioma remains ill-de- fined and there are no positive controlled"
+  },
+  {
+    "id": "9f373bfb-9ebd-4b33-b696-780765513449",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | recommendations] recommendations on. Still, systemic salvage therapy of meningiomas is commonly considered for pa- tients in whom surgical resection or RT are no longer fea- sible. Classical cytotoxic agents are commonly not active"
+  },
+  {
+    "id": "8e7435f5-a8ec-4aed-8eba-e1d8e9bb4733",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | recommendations] . This was also seen with trabectedin that was not superior to best physician’s choice in patients with WHO grade 2 or 3 tumors who had their local"
+  },
+  {
+    "id": "260daad1-c6ea-42ff-a5b2-1d29b7f40cd6",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment options exhausted in the EORTC 1320 trial.90 Partial responses of meningiomas to drugs have occasionally been described, notably with multikinase inhibitors.91 Furthermore, a slowing effect on the growth dynamics of meningiomas has been described using bevacizumab, thus indicating that in principle, systemic therapy targeting VEGF (vascular endothelial growth factor) and other kinase-dependent pathways may be useful"
+  },
+  {
+    "id": "b70b12bc-2b32-4f77-974d-a5924e594fd4",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .92 However, the interpretation of most of the available studies is limited by several factors, in particular small patient num- bers, the retrospective design of most studies, the heteroge- neity of patient populations with regard to tumor type and prior therapies, the lack of comparator"
+  },
+  {
+    "id": "6e782a25-338c-4c17-a64a-9ceec58003e0",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment arms or re- liable historical benchmark activity parameters and the lack of standardized response criteria. Some recurring molecular aberrations indicate potential sensitivity to specific inhibi- tors, but no"
+  },
+  {
+    "id": "60b6ec64-028b-46ff-9954-51e43d0003ec",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical trials on targeted therapy of meningiomas have been completed.93 WHO grade 1 meningiomas Hydroxyurea, temozolomide, irinotecan, interferon-alpha, Sandostatin LAR, pasireotide LAR, imatinib, erlotinib, and gefitinib have been studied in retrospective and single-arm phase II studies in WHO grade 1 meningiomas that have failed surgical resection and RT, without relevant activity. Mifepristone failed to show an advantage in failure-free or OS in a randomized phase III trial"
+  },
+  {
+    "id": "1c8760fa-a9f6-4c69-bf17-4759c6993f60",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Mifepristone failed to show an advantage in failure-free or OS in a randomized phase III trial.94 The PFS-6 rates and OS times in the available studies range from 0% to 67% and from 7 to 13 months, respectively. None of the studied drugs showed clear signs of"
+  },
+  {
+    "id": "9b3e0e1e-1136-4572-82b7-c0f9b02ca19e",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .32 WHO grade 2 and 3 meningiomas A variety of drugs including hydroxyurea, cyclophospha- mide/adriamycin/vincristine chemotherapy, interferon- alpha, megestrol acetate, medroxyprogesterone acetate, octreotide, Sandostatin LAR, pasireotide LAR, imatinib, erlotinib, gefitinib, vatalanib, sunitinib, and bevacizumab have been evaluated in retrospective studies and small prospective studies in patients with WHO grade 2 and 3 meningiomas"
+  },
+  {
+    "id": "68d7f64e-2d6f-467c-904a-51dc0b3d5ab0",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . PFS-6 rates ranged from 0% to 64% and me- dian OS times from 6 to 33 months in patients recurring or progressing after surgery and RT. The most promising"
+  },
+  {
+    "id": "8f10fbe8-e098-43a4-a2ce-26bf5dd3f3db",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] diagnosis, age of 50 years or more, more posttraumatic stress, personality changes, confusion, and left hemispheric tumor location, headache, seizures were all associated with lower HRQoL.107,110,111 This long- term impact of the disease on the quality of life should be assessed during follow-up and appropriate interventions should be considered. Future Directions Radioimmunotherapy The expression of receptors for somatostatin has been employed as a target for radionuclide therapy of menin- gioma using ligands, such as DOTATOC or DOTATATE"
+  },
+  {
+    "id": "e6431be5-3fe3-4e43-944e-afe4e718cc52",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . Several small studies indicate a limited activity of such MRI: suspected meningioma surgery no mass effect, no symptoms observation SRS or RT poor"
+  },
+  {
+    "id": "e80b8f6b-7b3b-4036-8406-acc52a589e8c",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical condition histology, degree of resection Histology, degree of resection WHO grade 1, GTR WHO grade 1, no GTR WHO grade 2, GTR WHO grade 3 observation observation or RT mass effect, symptoms, patient wish observation or SRS or RT RT, experimental therapy WHO grade 2, no GTR RT observation GTR = gross total resection SRS = radiosurgery RT = fractionated radiotherapy Downloaded from by guest on 04 May 2026 1829 Goldbrunner et al"
+  },
+  {
+    "id": "b2fc5d0f-b8ae-41aa-a9e7-cfd914ff08f9",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] diagnosis of meningiomas should be made by MRI 4 GPP \u0007Somatostatin receptor II directed PET offers detection of meningioma with high sensitivity and specificity and should be obtained if tumor extension or the"
+  },
+  {
+    "id": "27f85aec-ba00-4462-8bc2-f650f0d4eb12",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] diagnosis of recurrence is uncleara 3 C Tissue should be gained for molecular analysis, which has proven to be prognostically relevant and offers potential for future targeted therapyb 4 GPP Therapy Observation should be selected as the first therapeutic option in asymptomatic patients with newly diagnosed or slow growing meningiomas 3 C Neurocognition addressing memory, attention, and executive functions should be assessed and integrated in decision makinga 3 C HRQoL might be compromised after therapy and should be respected for any therapeutic indicationa 4 GPP Surgery should be considered"
+  },
+  {
+    "id": "310c0625-d927-4f46-810c-455f61afe8b0",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] therapy and should be respected for any therapeutic indicationa 4 GPP Surgery should be considered as the first therapeutic option in tumors of all WHO grades if therapy is indicated 3 over- whelming B Goal of surgery is gross total resection according to Simpson Grade I whenever safely feasible 3 over- whelming B \u0007Radiosurgery should be considered as an alternative to surgery in small tumors, in specific locations, and in specific"
+  },
+  {
+    "id": "1e2c4a19-fc35-4401-b7cb-5e09327fadec",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | clinical] clinical situations, if tissue collec- tion seems not mandatory 3 C WHO grade 1 meningiomas should be treated by radiosurgery or fractionated radiosurgery, if surgery is not possible and"
+  },
+  {
+    "id": "4bd1f31f-f661-4ba7-898b-fcad75e594d3",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | treatment] treatment is needed 2 B Patients with incompletely resected WHO grade 1 meningiomas without neurological deficits may be managed by a watch-and-scan strategya 3 C Patients with recurrent or atypical meningiomas should receive fractionated radiotherapy 2 B \u0007The combination of intended subtotal surgery and radiosurgery or fractionated radiotherapy in WHO grade 1 meningiomas should be considered for comprehensive tumor"
+  },
+  {
+    "id": "11553891-29f1-4bde-8d26-919da3916729",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | treatment] treatment with reduced risk of tumor progression 3 C Radical surgery and fractionated radiotherapy should be performed in WHO grade 3 meningiomas 3 over- whelming B \u0007Pharmacotherapy using bevacizumab or multikinase inhibitors targeting VEGF receptors should only be considered if no further local"
+  },
+  {
+    "id": "98ac73bc-ab7b-417d-b319-fb24bd5ba5e9",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | treatment] treatment option existsb 3 C Follow-up Follow-up of WHO grade 1 meningiomas should be performed by MRI every 12 months, after 5 years every 2 years 4 GPP Follow-up of WHO grade 2 meningiomas should be performed by MRI every 6 months, after 5 years every 12 months 4 GPP Follow-up of WHO grade 3 meningiomas depend on"
+  },
+  {
+    "id": "db348406-66f1-4e4f-a699-b6a9d2926ce4",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | clinical] clinical progression and should be done at least every 3-6 months 4 GPP Abbreviations: GPP, good practice point; HRQoL, health-related quality of life; MRI, magnetic resonance"
+  },
+  {
+    "id": "6f4090a7-78c5-4f7a-bfef-38bb367df09c",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatments, expectedly, local control seems to be better in lower grade tumors that also exhibit higher target gene expression. However, controlled data are missing, and most patients in all series had undergone multiple prior interventions, including RT, rendering major benefit a priori unlikely.112,113 Neuropathology In order to evaluate the potential impact of therapeutic tar- gets especially in aggressive meningiomas, appropriate in vitro and in vivo models need to be established"
+  },
+  {
+    "id": "01e1d6d9-52a9-4f5f-ae1b-6393da9e4126",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . Various meningioma cell lines have been characterized in de- tail including their molecular features, and their different growth characteristics may at least partly reflect the range from slowly growing ordinary meningioma to the highly aggressive atypical or anaplastic variants.114–116 These cells can be used to model somatic mutations, either by using overexpression constructs containing either wild-type or mutant variants31 or by base substitution using Crisp-Cas- mediated gene editing approaches"
+  },
+  {
+    "id": "db115f5f-1ae2-459d-b39a-96c5fd00fc53",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[méningiome | treatment] .114–117 Generated cells can be used for drug testing to select candidate drugs with superior efficacy in mutant cells compared to wild-type cells.31 The next step to test in vivo efficacy of selected drugs should be either xenotransplantation of genetically en- gineered cells into nude mice (xenotransplants), or treat- ment of genetically engineered mice (GEM) harboring meningioma-relevant mutations with subsequent devel- opment of meningeal tumors"
+  },
+  {
+    "id": "94fe7779-c587-43d3-bf17-238919f27636",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . Xenotransplants of menin- gioma cells have been used for several years, and some meningioma cell lines have been confirmed to grow orthotopically in mice.118,119 Recently, xenotransplantation of meningioma cells containing the KLF4K409Q mutation characteristic for secretory meningioma has been demon- strated as a tool to model the sensitivity of mTOR inhibi- tors based on the presence of the specific mutation.31 In contrast, xenografts derived from patient tumor material have limited feasibility because of slow growth and small fraction of successfully grafted tumors"
+  },
+  {
+    "id": "14bd9d8d-4c5a-4a35-9199-f230ca809f55",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[méningiome | treatment] .119 No studies using patient-derived orthotopic xenografts characterized by meningioma-typical mutations have been available so far. Pharmacotherapy Future therapeutic approaches in pharmacotherapy are mainly based on the identification of potential therapeutic targets such as NF2/merlin loss, AKT1, SMO, but also PIK3CA, VEGF/VEGFR2, BRAF, telomerase activity, or PD-1/ PD-L1.25,93 Yet, molecular testing is not part of routine neuro- pathology and"
+  },
+  {
+    "id": "78c68958-4175-45e2-a837-6e4e455da18f",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical data on the feasibility of addressing these targets are very limited. A prolonged response (more than 12 months) to AZD5363, currently under development for various cancers including breast cancer, has been re- ported in a single patient with the AKT1E17K mutation.32 An efficacy of dabrafenib was also noted in a patient with a V600E mutation, CDKN2A/2B loss, and APC I13970K.120 Immune checkpoint inhibition is currently being explored (NCT03279692, NCT02648997)"
+  },
+  {
+    "id": "df0bad02-b614-42ab-b959-6fc02e06897b",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] .120 Immune checkpoint inhibition is currently being explored (NCT03279692, NCT02648997). Prospective trials with ad- equate methodology are mandatory to validate these new potential approaches. A list of candidate targets is stated in Special"
+  },
+  {
+    "id": "3c59cf56-445a-488b-8087-74d29b0da1bb",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical constellations sum- marized above (Figure 2). In case of incidentally diagnosed and asymptomatic tumors observation by annual MRI initially is the"
+  },
+  {
+    "id": "d4083c5a-ae2b-440f-ba23-4da41addf537",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical condition (good practice point). Somatostatin receptor II-directed PET helps detecting meningioma tissue with high sensitivity and specificity. WHO grade 2 meningiomas If a radiologically assumed meningioma shows rapid growth during observation, a higher grade meningioma (or metastasis in particular cases) has to be suspected. In meningioma WHO grade 2, therapy is mandatory. To gain tissue for the"
+  },
+  {
+    "id": "d9813ae3-63c4-4554-8955-25e96629431e",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] diagnosis and remove mass effect, surgery is the first option. Resection according to Simpson grade I should be achieved. Because of increased risk for recurrence, the follow-up interval should be 6 months for 5 years; thereafter, 1-year intervals are recom- mended. There are increasing data on fractionated RT in WHO grade 2 meningiomas. However, no randomized trials have been completed, allowing only level IV evidence regarding the Downloaded from by guest on 04 May 2026 1831 Goldbrunner et al"
+  },
+  {
+    "id": "1f564a35-acdb-4057-85a7-e57613bbb6a2",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] . EANO guideline on meningioma Neuro- Oncology question whether WHO grade 2 meningiomas should be irradi- ated after resection Simpson I-III. For WHO grade 2 meningioma with a Simpson IV-V resection, RT is recommended. There is no established pharmacotherapy for these tumors. WHO grade 3 meningiomas These tumors are characterized by rapid growth, early recur- rence, risk of systemic metastasis, and particular molecular features on genetic and epigenetic levels. Radical surgery as feasible is recommended, followed by fractionated RT. No role for pharmacotherapy has been defined"
+  },
+  {
+    "id": "dbe98fde-3125-463e-a0bd-87a7347bc52a",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 2,
+    "priority": "high",
+    "text": "[méningiome | diagnosis] . No role for pharmacotherapy has been defined. Spinal meningioma Surgical resection is the therapy of choice for patients with spinal meningiomas. Resection should be according to Simpson grade I or II to decompress the spinal cord and remove the tumor. Gross total resection should also be attempted in elderly patients. There are little data about RT in spinal meningiomas. Keywords meningioma | molecular pathology | neuropathology | radiosurgery | surgery Funding None received. Conflict of interest statement. There is no COI for all authors as a task force or consortium. M.D.J"
+  },
+  {
+    "id": "dc911328-cc86-4176-a20f-d74439bce5c9",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . There is no COI for all authors as a task force or consortium. M.D.J.—no commercial COI. National Institute for Health Research Health Technology Assessment pro- gram for the Radiation vs Observation for Atypical Meningioma trial [NIHR HTA: 12/173/14 and Surgeon’s Trial of Prophylaxis for Epilepsy in Meningioma trial [NIHR HTA: 129748]. F.S.—honoraria (speaker and/or advisory): Agilent, Illumina, Medac, Roche, and AbbVie. M.P"
+  },
+  {
+    "id": "82ebb110-8fa4-4d81-a389-0e7a625d0bf7",
+    "tumor_type": "méningiome",
+    "section": "diagnosis",
+    "chunk_index": 4,
+    "priority": "normal",
+    "text": "[méningiome | diagnosis] . F.S.—honoraria (speaker and/or advisory): Agilent, Illumina, Medac, Roche, and AbbVie. M.P.—honoraria for lectures, consultation, or advisory board participation from the following for-profit companies: Bayer, Bristol-Myers Squibb, Novartis, Gerson Lehrman Group (GLG), CMC Contrast, GlaxoSmithKline, Mundipharma, Roche, BMJ Journals, MedMedia, AstraZeneca, AbbVie, Lilly, Medahead, Daiichi Sankyo, Sanofi, Merck Sharp & Dome, and Tocagen. The following for-profit companies have supported"
+  },
+  {
+    "id": "bb9abad4-0268-4320-ada5-0599004da2ba",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical trials and contracted research conducted by MP with payments made to his institution: Böhringer- Ingelheim, Bristol-Myers Squibb, Roche, Daiichi Sankyo, Merck Sharp & Dome, Novocure, GlaxoSmithKline, and AbbVie. E.L.R.— honoraria for lectures or advisory board from AbbVie, Adastra, Daiichi Sankyo, Leo Pharmaceuticals, Seattle Genetics, and Tocagen. G.T"
+  },
+  {
+    "id": "3e4b44d4-9c6b-40f1-8799-c81b1bdbecf8",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . G.T.—personal fees (advisory board, speaker’s fees) from AbbVie, Bayer, Bristol-Myers-Squibb, Medac, Novocure, travel grants from Bristol-Myers-Squibb, educational and travel grants from Novocure, research grants from Roche Diagnostics, research and travel grants from Medac. M.W"
+  },
+  {
+    "id": "160e61b3-1395-4fe9-9871-1eb94b78bd37",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . M.W.—research grants from Abbvie, Adastra, Merck, Sharp & Dohme (MSD), Merck (EMD), Novocure, and Quercis, and honoraria for lectures or advisory board participation or consulting from Abbvie, Bristol Meyer Squibb (BMS), Celgene, Medac, Merck, Sharp & Dohme (MSD), Merck (EMD), Nerviano Medical Sciences, Novartis, Orbus, Philogen, Roche, and Tocagen. All other authors have no conflicts to report. Authorship statement"
+  },
+  {
+    "id": "5d5e33c9-c0e6-4ce4-8767-0512ad5a792d",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . All other authors have no conflicts to report. Authorship statement. Each author contributed to the text ac- cording to his/her specialty and each author reviewed and ap- proved the final version of the manuscript. References 1. Goldbrunner R, Minniti G, Preusser M, et al. EANO guidelines for the"
+  },
+  {
+    "id": "72da48c2-637b-462f-9903-e177a2a2c816",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment of meningiomas. Lancet Oncol. 2016;17(9):e383–e391. 2. Brainin M, Barnes M, Baron JC, et al.; Guideline Standards Subcommittee of the EFNS Scientific Committee. Guidance for the preparation of neurological"
+  },
+  {
+    "id": "e3bc6c37-f08b-45e4-a560-4f8dc2c868c4",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 0,
+    "priority": "high",
+    "text": "[méningiome | recommendations] recommendations 2004. Eur J Neurol. 2004;11(9):577–581. 3. Ostrom QT, Cioffi G, Gittleman H, et al. CBTRUS statistical report: pri- mary brain and other central nervous system tumors diagnosed in the United States in 2012–2016. Neuro Oncol. 2019;21(Suppl 5):v1–v100. 4"
+  },
+  {
+    "id": "66b0edd7-5c15-4e93-be23-c74f3c8852c4",
+    "tumor_type": "méningiome",
+    "section": "recommendations",
+    "chunk_index": 1,
+    "priority": "high",
+    "text": "[méningiome | recommendations] . Neuro Oncol. 2019;21(Suppl 5):v1–v100. 4. Kshettry VR, Ostrom QT, Kruchko C, Al-Mefty O, Barnett GH, Barnholtz- Sloan JS. Descriptive"
+  },
+  {
+    "id": "97633c61-36c8-4014-ac95-b558bed97bc7",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical variables and prognosis. World Neurosurg. 2016;93:346–354. 21. Baumgarten P, Gessler F, Schittenhelm J, et al. Brain invasion in oth- erwise benign meningiomas does not predict tumor recurrence. Acta Neuropathol. 2016;132(3):479–481. 22. Sahm F, Schrimpf D, Stichel D, et al. DNA methylation-based classifi- cation and grading system for meningioma: a multicentre, retrospective analysis. Lancet Oncol. 2017;18(5):682–694. 23. Mawrin C, Perry A"
+  },
+  {
+    "id": "433c94d4-9d20-4a01-8c21-305d8e868af6",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Nat Genet. 2013;45(3):285–289. 26. Youngblood MW, Miyagishima DF, Jin L, et al. Associations of me- ningioma molecular subgroup and tumor recurrence. Neuro Oncol. 2020;23(5):783–794. 27. Williams SR, Juratli TA, Castro BA, et al. Genomic analysis of pos- terior fossa meningioma demonstrates frequent AKT1 E17K muta- tions in foramen magnum meningiomas. J Neurol Surg B Skull Base. 2019;80(6):562–567. 28. Williams EA, Santagata S, Wakimoto H, et al"
+  },
+  {
+    "id": "60e6982b-871c-448d-8ec0-76f4cd45d1d0",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . J Neurol Surg B Skull Base. 2019;80(6):562–567. 28. Williams EA, Santagata S, Wakimoto H, et al. Distinct genomic sub- classes of high-grade/progressive meningiomas: NF2-associated, NF2- exclusive, and NF2-agnostic. Acta Neuropathol Commun. 2020;8(1):171. 29. Abedalthagafi M, Bi WL, Aizer AA, et al. Oncogenic PI3K mutations are as common as AKT1 and SMO mutations in meningioma. Neuro Oncol. 2016;18(5):649–655. 30. Yuzawa S, Nishihara H, Yamaguchi S, et al."
+  },
+  {
+    "id": "8e62a83a-555a-4091-8ee5-2cc29a3e59e1",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical-sequencing system. Mod Pathol. 2016;29(7):708–716. 31. von Spreckelsen N, Waldt N, Poetschke R, et al. KLF4K409Q-mutated meningiomas show enhanced hypoxia signaling and respond to mTORC1 inhibitor"
+  },
+  {
+    "id": "e8dede99-121e-410c-9eb8-f70b66e2943b",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . Neuro Oncol. 2017;19(4):535–545. 35. Williams EA, Wakimoto H, Shankar GM, et al. Frequent inactivating mu- tations of the PBAF complex gene PBRM1 in meningioma with papillary features. Acta Neuropathol. 2020;140(1):89–93. 36. Sahm F, Schrimpf D, Olar A, et al. TERT promoter mutations and risk of recurrence in meningioma. J Natl Cancer Inst. 2016;108(5):djv377. 37. Mirian C, Duun-Henriksen AK, Juratli T, et al. Poor prognosis associ- ated with TERT gene alterations in meningioma is independent of the WHO classification: an individual patient data meta-analysis. J Neurol Neurosurg Psychiatry"
+  },
+  {
+    "id": "3e4c72a3-ac5a-416b-b0cc-9a3164406849",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . YAP1-fusions in pediatric NF2- wildtype meningioma. Acta Neuropathol. 2020;139(1):215–218. 41. Nassiri F, Mamatjan Y, Suppiah S, et al. DNA methylation profiling to predict recurrence risk in meningioma: development and valida- tion of a nomogram to optimize"
+  },
+  {
+    "id": "fbd61059-d186-4879-b9a1-6a6d3ab3e4a9",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical impact; the HUNT MRI study in a general Downloaded from by guest on 04 May 2026 1833 Goldbrunner et al. EANO guideline on meningioma Neuro- Oncology population of 1006 participants between 50-66 years. PLoS One. 2016;11(3):e0151080. 55. Behbahani M, Skeie GO, Eide GE, Hausken A, Lund-Johansen M, Skeie BS. A prospective study of the natural history of incidental menin- gioma—hold your horses! Neurooncol Pract. 2019;6(6):438–450. 56. Lee EJ, Kim JH, Park ES, et al"
+  },
+  {
+    "id": "017c0062-5c79-4853-b9d5-1bb73f121ebf",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . 2019;6(6):438–450. 56. Lee EJ, Kim JH, Park ES, et al. A novel weighted scoring system for estimating the risk of rapid growth in untreated intracranial meningiomas. J Neurosurg. 2017;127(5):971–980. 57. Islim AI, Kolamunnage-Dona R, Mohan M, et al. A prognostic model to personalize monitoring regimes for patients with incidental asympto- matic meningiomas. Neuro Oncol. 2020;22(2):278–289. 58. Moreau JT, Hankinson TC, Baillet S, Dudley RWR"
+  },
+  {
+    "id": "fc76fb53-8df0-4b04-9dd6-0d5ea28409ca",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Neuro Oncol. 2020;22(2):278–289. 58. Moreau JT, Hankinson TC, Baillet S, Dudley RWR. Individual-patient pre- diction of meningioma malignancy and survival using the Surveillance,"
+  },
+  {
+    "id": "5e0b4e6a-7ad4-4382-9c33-a5a1dbf89199",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment. J Neurol Neurosurg Psychiatry. 1957;20(1):22–39. 62. Vogelbaum MA, Leland Rogers C, Linskey MA, Mehta MP. Opportunities for"
+  },
+  {
+    "id": "2ad026a0-502a-4caf-9462-50d4ce511202",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical research in meningioma. J Neurooncol. 2010;99(3):417–422. 63. Bommakanti K, Somayajula S, Suvarna A, et al. Pre-operative and post- operative cognitive deficits in patients with supratentorial meningiomas. Clin Neurol Neurosurg. 2016;143:150–158. 64. Meskal I, Gehring K, Rutten GJ, Sitskoorn MM. Cognitive func- tioning in meningioma patients: a systematic review. J Neurooncol. 2016;128(2):195–205. 65. Hendrix P, Hans E, Griessenauer CJ, Simgen A, Oertel J, Karbach J"
+  },
+  {
+    "id": "b487cd02-8a40-400f-a09f-10f71213f9c5",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] clinical relevance of computerized testing. J Neurooncol. 2015;121(3):617–625. 67. Barani IJ, Parsa AT. Adaptive hybrid surgery: feasibility of planned sub- total resection of benign skull base tumors followed by radiosurgery to minimize morbidity without compromising tumor control. Int J Radiat Oncol Biol Phys. 2012;84(3):S278–S279. 68. Muskens IS, Briceno V, Ouwehand TL, et al"
+  },
+  {
+    "id": "815ff810-9969-481e-a0cd-c9eff390dc83",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Int J Radiat Oncol Biol Phys. 2012;84(3):S278–S279. 68. Muskens IS, Briceno V, Ouwehand TL, et al. The endoscopic endonasal approach is not superior to the microscopic transcranial approach for anterior skull base meningiomas—a meta-analysis. Acta Neurochir (Wien). 2018;160(1):59–75. 69. Engel DC, Gawellek L, Peraio S, Stanojevic M, Tatagiba M, Ebner FH. Spinal meningioma surgery in the elderly: who benefits? [published online ahead of print]. J Neurosurg Sci. 2018. 70"
+  },
+  {
+    "id": "f7d20455-c309-4250-9c32-10eb9bcae665",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment of parasellar meningiomas: long-term vol- umetric evaluation. J Neurosurg. 2018;128(2):362–372. 77. Alfredo C, Carolin S, Güliz A, et al. Normofractionated stereotactic radi- otherapy versus CyberKnife-based hypofractionation in skull base me- ningioma: a German and Italian pooled cohort analysis. Radiat Oncol. 2019;14(1):201. 78. Marchetti M, Conti A, Beltramo G, et al. Multisession radiosurgery for perioptic meningiomas: medium-to-long term"
+  },
+  {
+    "id": "18de6652-2dfe-4dcc-9b95-51efb7e0c61e",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | clinical] Clinical outcome after high- precision radiotherapy for skull base meningiomas: pooled data from three large German centers for radiation oncology. Radiother Oncol. 2018;127(2):274–279. 81. Rydzewski NR, Lesniak MS, Chandler JP, et al. Gross total resection and adjuvant radiotherapy most significant predictors of improved survival in patients with atypical meningioma. Cancer. 2018;124(4):734–742. 82. Rogers L, Zhang P, Vogelbaum MA, et al"
+  },
+  {
+    "id": "98aabf7e-2f20-4470-814e-622883d1858b",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 1,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Cancer. 2018;124(4):734–742. 82. Rogers L, Zhang P, Vogelbaum MA, et al. Intermediate-risk menin- gioma: initial outcomes from NRG Oncology RTOG 0539. J Neurosurg. 2018;129(1):35–47. 83. Rogers CL, Won M, Vogelbaum MA, et al. High-risk meningioma: initial outcomes from NRG Oncology/RTOG 0539. Int J Radiat Oncol Biol Phys. 2020;106(4):790–799. 84. Weber DC, Ares C, Villa S, et al"
+  },
+  {
+    "id": "783a6830-cc96-4447-abdf-e172395e426f",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Int J Radiat Oncol Biol Phys. 2020;106(4):790–799. 84. Weber DC, Ares C, Villa S, et al. Adjuvant postoperative high-dose radio- therapy for atypical and malignant meningioma: a phase-II parallel non- randomized and observation study (EORTC 22042–26042). Radiother Oncol. 2018;128(2):260–265. 85. Vasudevan HN, Braunstein SE, Phillips JJ, et al. Comprehensive molec- ular profiling identifies FOXM1 as a key transcription factor for menin- gioma proliferation. Cell Rep. 2018;22(13):3672–3683. 86"
+  },
+  {
+    "id": "eb2efd2f-f981-46c2-b793-a7f1a56121aa",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 3,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Cell Rep. 2018;22(13):3672–3683. 86. Fioravanzo A, Caffo M, Di Bonaventura R, et al. A risk score based on 5 clinico-pathological variables predicts recurrence of atypical meningiomas. J Neuropathol Exp Neurol. 2020;79(5):500–507. 87. Jenkinson MD, Javadpour M, Haylock BJ, et al. The ROAM/EORTC-1308 trial: radiation versus observation following surgical resection of atyp- ical Meningioma: study protocol for a randomised controlled trial. Trials. 2015;16:519. 88"
+  },
+  {
+    "id": "c7dcdf43-b3ad-47cf-8614-17bc8c69cd30",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 5,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Neurosurg Focus. 2019;46(6):E6. 90. Preusser M, Silvani A, Rhun EL, et al. PL3.2 Trabectedin for recur- rent WHO grade II or III meningioma: a randomized phase II study of the EORTC Brain Tumor Group (EORTC-1320-BTG). Neuro Oncol. 2019;21(suppl_3):iii2–iii3. 91. Kaley T, Barani I, Chamberlain M, et al. Historical benchmarks for med- ical therapy trials in surgery- and radiation-refractory meningioma: a RANO review. Neuro Oncol. 2014;16(6):829–840. 92. Furtner J, Schöpf V, Seystahl K, et al"
+  },
+  {
+    "id": "8e987073-f256-4521-a289-d6f3d99616d1",
+    "tumor_type": "méningiome",
+    "section": "clinical",
+    "chunk_index": 7,
+    "priority": "normal",
+    "text": "[méningiome | clinical] . Nat Rev Neurol. 2018;14(2):106–115. 94. Ji Y, Rankin C, Grunberg S, et al. Double-blind phase III randomized trial of the antiprogestin agent mifepristone in the"
+  },
+  {
+    "id": "4863f2c9-42cc-4862-8354-e4c8dace7657",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment of unresectable meningioma: SWOG S9005. J Clin Oncol. 2015;33(34):4093–4098. 95. Lou E, Sumrall AL, Turner S, et al. Bevacizumab therapy for adults with recurrent/progressive meningioma: a retrospective series. J Neurooncol. 2012;109(1):63–70. 96. Nayak L, Iwamoto FM, Rudnick JD, et al. Atypical and anaplastic meningiomas treated with bevacizumab. J Neurooncol. 2012;109(1):187–193. 97. van Nieuwenhuizen D, Ambachtsheer N, Heimans JJ, Reijneveld JC, Peerdeman SM, Klein M"
+  },
+  {
+    "id": "819d99d9-1ab6-4de4-97b9-f64e61fec145",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 2,
+    "priority": "normal",
+    "text": "[méningiome | treatment] . Acta Neurochir (Wien). 2019;161(3):579–588. 99. Yoshii Y, Tominaga D, Sugimoto K, et al. Cognitive function of pa- tients with brain tumor in pre- and postoperative stage. Surg Neurol. 2008;69(1):51–61;"
+  },
+  {
+    "id": "0c45aadc-ac0a-49b6-b482-bd40b24bd191",
+    "tumor_type": "méningiome",
+    "section": "treatment",
+    "chunk_index": 0,
+    "priority": "normal",
+    "text": "[méningiome | treatment] treatment of advanced symptomatic menin- gioma. Clin Transl Radiat Oncol. 2020;22:29–32. 114. Lee WH. Characterization of a newly established malignant me- ningioma cell line of the human brain: IOMM-Lee. Neurosurgery. 1990;27(3):389–395;"
+  }
+]
