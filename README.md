@@ -10,11 +10,11 @@ This project combines multiple AI modules to assist radiologists and healthcare 
 
 The system performs:
 
-- Brain tumor classification
-- Tumor segmentation
-- MRI analysis visualization
-- AI-generated medical reports
-- Context-aware recommendations using RAG + LLMs
+* Brain tumor classification
+* Tumor segmentation
+* MRI analysis visualization
+* AI-generated medical reports
+* Context-aware recommendations using RAG + LLMs
 
 ---
 
@@ -32,11 +32,11 @@ The system performs:
 
 Features showcased:
 
-- MRI scan upload
-- Tumor analysis
-- Structured medical findings
-- AI recommendations
-- PDF report generation
+* MRI scan upload
+* Tumor analysis
+* Structured medical findings
+* AI recommendations
+* PDF report generation
 
 ---
 
@@ -50,11 +50,11 @@ Features showcased:
 
 The architecture is composed of:
 
-- Frontend application
-- AI backend pipeline
-- RAG knowledge module
-- LLM-based medical report generation
-- Supporting infrastructure services
+* Frontend application
+* AI backend pipeline
+* RAG knowledge module
+* LLM-based medical report generation
+* Supporting infrastructure services
 
 ---
 
@@ -65,11 +65,12 @@ The backend pipeline follows these stages:
 1. MRI upload
 2. Tumor classification
 3. Tumor segmentation
-4. Aggregation & analysis
-5. Prompt engineering
-6. RAG retrieval
-7. LLM report generation
-8. Structured medical output
+4. Results aggregation and analysis
+5. Extraction of essential medical findings
+6. Prompt engineering
+7. RAG retrieval
+8. LLM report generation
+9. Structured medical output
 
 ---
 
@@ -87,17 +88,17 @@ Predict the tumor category from MRI scans.
 
 ### Supported Classes
 
-- Glioma
-- Meningioma
-- Pituitary Tumor
-- No Tumor
+* Glioma
+* Meningioma
+* Pituitary Tumor
+* No Tumor
 
 ### Approach
 
-- Transfer Learning
-- Fine-tuning pretrained CNN models
-- MRI preprocessing & augmentation
-- Validation-based model selection
+* Transfer Learning
+* Fine-tuning pretrained CNN models
+* MRI preprocessing & augmentation
+* Validation-based model selection
 
 ---
 
@@ -115,15 +116,48 @@ Precisely localize tumor regions inside MRI images.
 
 ### Features
 
-- Pixel-wise tumor localization
-- Segmentation mask generation
-- Visualization overlay support
+* Pixel-wise tumor localization
+* Segmentation mask generation
+* Visualization overlay support
 
 ### Approach
 
-- U-Net based architecture
-- Fine-tuned segmentation models
-- Medical image preprocessing
+* U-Net based architecture
+* Fine-tuned segmentation models
+* Medical image preprocessing
+
+---
+
+# Analysis & Aggregation Module
+
+## Goal
+
+Aggregate and analyze the outputs of the classification and segmentation modules to produce a unified representation of the MRI analysis.
+
+This module acts as an intermediate processing layer between the AI prediction modules and the RAG-based medical report generation pipeline.
+
+### Responsibilities
+
+* Aggregate classification predictions and tumor segmentation results
+* Analyze the combined outputs to extract relevant findings
+* Structure the essential information required for medical report generation
+* Provide a unified data representation for downstream processing
+* Transfer the relevant analysis results to the RAG & LLM module
+
+### Processing Pipeline
+
+1. Receive classification predictions, including the predicted tumor category.
+2. Receive segmentation outputs, including tumor localization masks.
+3. Aggregate the outputs from both AI modules.
+4. Analyze the combined results to derive relevant findings.
+5. Structure the essential information into a unified data contract.
+6. Pass the structured analysis data to the RAG & LLM module for contextual medical report generation.
+
+### Role in the System
+
+The Analysis & Aggregation Module connects the classification and segmentation components to the medical report generation pipeline.
+
+By consolidating their outputs into a consistent data structure, it ensures that the downstream RAG & LLM module receives the relevant information needed to generate structured medical reports.
 
 ---
 
@@ -141,17 +175,17 @@ Generate contextual and medically structured reports.
 
 ### Pipeline
 
-1. Extract findings from AI predictions
-2. Build medical prompt
+1. Receive structured findings from the Analysis & Aggregation Module
+2. Build medical prompt from the analysis results
 3. Retrieve relevant medical context
 4. Generate enriched report using Llama 3
 
 ### RAG Features
 
-- Hybrid Retrieval
-- FAISS vector database
-- Medical metadata enrichment
-- Prompt engineering pipeline
+* Hybrid Retrieval
+* FAISS vector database
+* Medical metadata enrichment
+* Prompt engineering pipeline
 
 ---
 
@@ -159,9 +193,9 @@ Generate contextual and medically structured reports.
 
 The generated report contains:
 
-- Findings
-- Impression
-- Recommendations
+* Findings
+* Impression
+* Recommendations
 
 Example:
 
@@ -173,15 +207,15 @@ Example:
 
 The project uses BRISC 2025 datasets for:
 
-- Brain tumor classification
-- Brain tumor segmentation
+* Brain tumor classification
+* Brain tumor segmentation
 
 Tumor categories include:
 
-- Glioma
-- Meningioma
-- Pituitary
-- No Tumor
+* Glioma
+* Meningioma
+* Pituitary
+* No Tumor
 
 ---
 
@@ -189,28 +223,28 @@ Tumor categories include:
 
 ## AI & Machine Learning
 
-- Python
-- PyTorch / TensorFlow
-- OpenCV
-- NumPy
-- Scikit-learn
+* Python
+* PyTorch / TensorFlow
+* OpenCV
+* NumPy
+* Scikit-learn
 
 ## LLM & RAG
 
-- Llama 3
-- LangChain
-- FAISS
+* Llama 3
+* LangChain
+* FAISS
 
 ## Backend
 
-- FastAPI
-- REST APIs
+* FastAPI
+* REST APIs
 
 ## Frontend
 
-- React
-- TypeScript
-- Tailwind CSS
+* React
+* TypeScript
+* Tailwind CSS
 
 ---
 
@@ -244,6 +278,7 @@ TumorAI_System/
     ├── package.json
     ├── README.md
     └── vite.config.js
+```
 
 ---
 
